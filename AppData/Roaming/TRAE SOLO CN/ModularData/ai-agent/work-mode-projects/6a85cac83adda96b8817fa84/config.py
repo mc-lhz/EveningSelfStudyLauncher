@@ -1,8 +1,9 @@
 """
 Flask应用配置文件
-使用MongoDB数据库
+使用MongoDB数据库 - 支持mongomock模拟
 """
 import os
+import sys
 
 
 class Config:
@@ -13,6 +14,9 @@ class Config:
     # MongoDB配置
     MONGO_URI = os.environ.get('MONGO_URI') or 'mongodb://localhost:27017/xmyz'
     MONGO_DB = 'xmyz'
+    
+    # 是否使用模拟MongoDB
+    USE_MOCK = os.environ.get('USE_MOCK', '').lower() in ('1', 'true', 'yes')
 
     # 分页配置
     ITEMS_PER_PAGE = 20
@@ -39,7 +43,8 @@ class TestingConfig(Config):
     """测试环境配置"""
     DEBUG = True
     TESTING = True
-    MONGO_URI = 'mongodb://localhost:27017/xmyz_test'
+    MONGO_URI = 'mongomock://localhost'
+    USE_MOCK = True
 
 
 # 配置字典

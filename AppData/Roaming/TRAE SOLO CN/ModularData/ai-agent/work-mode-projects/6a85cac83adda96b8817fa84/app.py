@@ -90,6 +90,8 @@ def create_app(config_name='development'):
     Returns:
         Flask应用实例
     """
+    import os
+    
     app = Flask(__name__)
 
     # 加载配置
@@ -98,8 +100,30 @@ def create_app(config_name='development'):
     # 设置日志
     setup_logging(app)
 
-    # 初始化MongoDB
-    mongo.init_app(app)
+    # 根据配置决定使用真实MongoDB还是mongomock
+    use_mock = app.config.get('USE_MOCK', False)
+    mongo_uri = app.config.get('MONGO_URI', '')
+    global mongo
+    
+    if use_mock or 'mongomock' in mongo_uri:
+        # 使用mongomock模拟MongoDB
+        import mongomock
+        app.config['MONGO_URI'] = 'mongomock://localhost'
+        mongo_client = mongomock.MongoClient()
+        mongo.db = mongo_client[app.config.get('MONGO_DB', 'xmyz')]
+        # 用一个fake的mongo对象
+        class FakePyMongo:
+            def __init__(self, client, db):
+                self.client = client
+                self.db = db
+            def init_app(self, app):
+                pass
+            def __getattr__(self, name):
+                return getattr(self.db, name)
+        mongo = FakePyMongo(mongo_client, mongo_client[app.config.get('MONGO_DB', 'xmyz')])
+    else:
+        # 使用真实MongoDB
+        mongo.init_app(app)
 
     # 将mongo挂载到db上，使其可以在路由中使用 db.voices 等
     db.mongo = mongo
@@ -116,13 +140,14 @@ def create_app(config_name='development'):
     app.register_blueprint(rating_bp)
 
     # 健康检查路由
-    @app.route('/health', methods=['GET'])
+    @app.route('/api/health', methods=['GET'])
     def health_check():
         """健康检查接口"""
         # 测试MongoDB连接
         try:
-            mongo.db.command('ping')
-            db_status = 'connected'
+            if hasattr(mongo, 'db') and hasattr(mongo.db, 'command'):
+                mongo.db.command('ping')
+            db_status = 'connected (mock)' if use_mock else 'connected'
         except Exception as e:
             db_status = f'error: {str(e)}'
 
