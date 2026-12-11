@@ -1,5 +1,5 @@
 # WPS installer type identification (fast .NET string IndexOf, no 7z/innounp dependency)
-# Pure ASCII source to avoid PowerShell encoding problems.
+# Pure ASCII source.
 $file = "C:\Users\admin\AppData\Local\Temp\7ZipSfx.000\WPS365Edu_office_12.1.0.29670_xiezuo_5.57.0_x64_30.12013.exe"
 $out  = "C:\Users\admin\AppData\Local\Temp\reverse\pen\wps_installer_type.txt"
 
@@ -52,13 +52,11 @@ wl("--- Key string scan (chunked read, .NET IndexOf, 787MB) ---")
 
 $enc = [System.Text.Encoding]::ASCII
 $patterns = @(
-    @{ Name="7zSFX";   Pattern="7zSFX"; Desc="7z SFX module marker" }
-    @{ Name="7-Zip";   Pattern="7-Zip"; Desc="7-Zip related string" }
-    @{ Name="7zMagic"; Pattern="7z";    Desc="7z archive magic prefix (0x37 0x7A)" }
-    @{ Name="Inno";    Pattern="Inno Setup"; Desc="Inno Setup installer marker" }
-    @{ Name="NSIS";    Pattern="NSIS";  Desc="NSIS installer marker" }
-    @{ Name="Setup";   Pattern="Setup"; Desc="Setup string" }
-    @{ Name="kernel32";Pattern="kernel32.dll"; Desc="system DLL reference" }
+    @{ Name="7zSFX";   Pattern="7zSFX";   Desc="7z SFX module marker (definitive)" }
+    @{ Name="Inno";    Pattern="Inno Setup"; Desc="Inno Setup installer marker (definitive)" }
+    @{ Name="NSIS";    Pattern="NSIS";    Desc="NSIS installer marker (definitive)" }
+    @{ Name="Setup";   Pattern="Setup";   Desc="Setup string (weak)" }
+    @{ Name="kernel32";Pattern="kernel32.dll"; Desc="system DLL reference (weak)" }
 )
 
 function Scan-Chunks {
@@ -80,10 +78,11 @@ function Scan-Chunks {
             $searchStart = [math]::max(0, $searchStr.Length - $chunkStr.Length - $Overlap)
             foreach ($p in $patterns) {
                 $idx = $searchStr.IndexOf($p.Pattern, $searchStart)
-                if ($idx -ge 0) {
+                while ($idx -ge 0) {
                     $absPos = $pos - ($tail.Length - $idx)
                     if ($absPos -lt 0) { $absPos = 0 }
                     $found.Add([pscustomobject]@{ Name=$p.Name; Desc=$p.Desc; Pos=$absPos; Hex="0x" + $absPos.ToString('X8') })
+                    $idx = $searchStr.IndexOf($p.Pattern, $idx + 1)
                 }
             }
             $tail = $chunkStr.Substring([math]::max(0, $chunkStr.Length - $Overlap))
@@ -119,29 +118,74 @@ if ($uniq.Count -eq 0) {
 
 wl("")
 
+# ---------- Targeted full 7z magic check (first 64 MB only, byte-level) ----------
+wl("--- Targeted full 7z magic check (0x37 0x7A 0xBC 0xAF 0x27 0x1C, first 64MB) ---")
+$fullMagic = (0x37,0x7A,0xBC,0xAF,0x27,0x1C)
+$magicFound = $false
+$magicPos = -1
+$fs2 = [System.IO.File]::OpenRead($file)
+try {
+    $scanLen = [math]::min([int64]64MB, $fs2.Length)
+    $buf = New-Object byte[] 4096
+    $pos = [int64]0
+    while ($pos -lt $scanLen) {
+        $remain = $scanLen - $pos
+        $read = [math]::min($buf.Length, $remain)
+        $n = $fs2.Read($buf, 0, $read)
+        if ($n -le 0) { break }
+        # find 0x37 0x7A in this chunk, then verify full magic
+        for ($i = 0; $i -lt $n - 1; $i++) {
+            if ($buf[$i] -eq 0x37 -and $buf[$i + 1] -eq 0x7A) {
+                # verify bytes 2-5: BC AF 27 1C
+                if ($i + 5 -lt $n) {
+                    if ($buf[$i+2] -eq 0xBC -and $buf[$i+3] -eq 0xAF -and $buf[$i+4] -eq 0x27 -and $buf[$i+5] -eq 0x1C) {
+                        $magicFound = $true
+                        $magicPos = $pos + $i
+                        break
+                    }
+                } else {
+                    # need to read more bytes to verify
+                }
+            }
+        }
+        if ($magicFound) { break }
+        $pos += [int64]$n
+    }
+} finally {
+    $fs2.Close()
+}
+if ($magicFound) {
+    wl("Full 7z archive magic found at offset 0x$($magicPos.ToString('X8'))")
+} else {
+    wl("Full 7z archive magic NOT found in first 64MB (no definitive 7z archive header).")
+}
+
+wl("")
+
 # ---------- Conclusion ----------
 wl("--- Type conclusion ---")
 $has7zSFX   = ($uniq | Where-Object { $_.Name -eq "7zSFX" }).Count -gt 0
-$has7zArc   = ($uniq | Where-Object { $_.Name -eq "7zMagic" }).Count -gt 0
-$has7Zip    = ($uniq | Where-Object { $_.Name -eq "7-Zip" }).Count -gt 0
 $hasInno    = ($uniq | Where-Object { $_.Name -eq "Inno" }).Count -gt 0
 $hasNSIS    = ($uniq | Where-Object { $_.Name -eq "NSIS" }).Count -gt 0
 
 $conclusion = "unknown / undetermined"
 $basis = ""
 
-if ($has7zSFX -or $has7zArc) {
+if ($has7zSFX) {
     $conclusion = "7z SFX (self-extracting)"
-    $basis = "Detected 7zSFX module marker and/or 7z archive magic. Recommend `7z x -o<outdir>` for extraction."
+    $basis = "Definitive '7zSFX' module marker detected. Recommend `7z x -o<outdir>` for extraction."
 } elseif ($hasInno) {
     $conclusion = "Inno Setup"
-    $basis = "Detected 'Inno Setup' marker. Recommend innounp for extraction, or try `7z x`."
+    $basis = "Definitive 'Inno Setup' marker detected. Recommend innounp for extraction, or try `7z x`."
 } elseif ($hasNSIS) {
     $conclusion = "NSIS"
-    $basis = "Detected 'NSIS' marker. Recommend `7z x` for direct extraction."
+    $basis = "Definitive 'NSIS' marker detected. Recommend `7z x` for direct extraction."
+} elseif ($magicFound) {
+    $conclusion = "7z archive (embedded)"
+    $basis = "Full 7z archive magic detected but no 7zSFX module marker; may contain embedded 7z data."
 } elseif ($isPE -and $isPESig) {
-    $conclusion = "PE executable (no clear 7z/Inno/NSIS marker match)"
-    $basis = "File is a valid PE but no known installer marker string matched. May be a custom installer or obfuscated; further inspect resource section and import table."
+    $conclusion = "PE executable (no clear installer marker match)"
+    $basis = "File is a valid PE but no known installer marker string matched. May be a custom installer or obfuscated."
 } else {
     $conclusion = "not a PE file"
     $basis = "No MZ/PE header signature."
@@ -159,6 +203,10 @@ if ($conclusion -eq "7z SFX (self-extracting)") {
     wl("  2) Or use installer non-install flags like /NOICONS /DIR=... /SILENT")
 } elseif ($conclusion -eq "NSIS") {
     wl("  1) 7z x ""<target file>"" -o""C:\...\wps_extracted\""")
+} else {
+    wl("  1) 7z and innounp are unavailable in this environment.")
+    wl("  2) Try .NET-based PE resource parsing or manual extraction commands.")
+    wl("  3) Manual: 7z x ""<target file>"" -o""<outdir>"" (after installing 7-Zip)")
 }
 
 $lines | Out-File -FilePath $out -Encoding utf8

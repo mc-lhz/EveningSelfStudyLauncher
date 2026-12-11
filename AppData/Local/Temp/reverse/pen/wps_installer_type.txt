@@ -1,4 +1,4 @@
-=== WPS Education Edition Installer Type Identification ===
+﻿=== WPS Education Edition Installer Type Identification ===
 Target file: C:\Users\admin\AppData\Local\Temp\7ZipSfx.000\WPS365Edu_office_12.1.0.29670_xiezuo_5.57.0_x64_30.12013.exe
 File size: 787.25 MB (825486736 bytes)
 
@@ -11,37 +11,16 @@ COFF machine type: x86 (32-bit)
 --- Key string scan (chunked read, .NET IndexOf, 787MB) ---
 Scanning key strings (fast .NET IndexOf per chunk)...
 Detected markers:
-  [NSIS] 0x00007CF9 - NSIS installer marker
-  [7zMagic] 0x0001B0E4 - 7z archive magic prefix (0x37 0x7A)
-  [7zMagic] 0x02012F37 - 7z archive magic prefix (0x37 0x7A)
-  [7zMagic] 0x04000B37 - 7z archive magic prefix (0x37 0x7A)
-  [7zMagic] 0x0600ABBA - 7z archive magic prefix (0x37 0x7A)
-  [7zMagic] 0x08014A0E - 7z archive magic prefix (0x37 0x7A)
-  [7zMagic] 0x0A077609 - 7z archive magic prefix (0x37 0x7A)
-  [7zMagic] 0x0C009A69 - 7z archive magic prefix (0x37 0x7A)
-  [7zMagic] 0x0E0027CD - 7z archive magic prefix (0x37 0x7A)
-  [7zMagic] 0x1002398E - 7z archive magic prefix (0x37 0x7A)
-  [7zMagic] 0x12010BC5 - 7z archive magic prefix (0x37 0x7A)
-  [7zMagic] 0x1401524B - 7z archive magic prefix (0x37 0x7A)
-  [7zMagic] 0x1600A778 - 7z archive magic prefix (0x37 0x7A)
-  [7zMagic] 0x180044CE - 7z archive magic prefix (0x37 0x7A)
-  [7zMagic] 0x1A00AD60 - 7z archive magic prefix (0x37 0x7A)
-  [7zMagic] 0x1BFFFD3F - 7z archive magic prefix (0x37 0x7A)
-  [7zMagic] 0x1E00126E - 7z archive magic prefix (0x37 0x7A)
-  [7zMagic] 0x2001D79E - 7z archive magic prefix (0x37 0x7A)
-  [7zMagic] 0x2200EFA4 - 7z archive magic prefix (0x37 0x7A)
-  [7zMagic] 0x2400340D - 7z archive magic prefix (0x37 0x7A)
-  [7zMagic] 0x26003071 - 7z archive magic prefix (0x37 0x7A)
-  [7zMagic] 0x28000FAD - 7z archive magic prefix (0x37 0x7A)
-  [7zMagic] 0x2A004CC9 - 7z archive magic prefix (0x37 0x7A)
-  [7zMagic] 0x2C00FF55 - 7z archive magic prefix (0x37 0x7A)
-  [7zMagic] 0x2E005847 - 7z archive magic prefix (0x37 0x7A)
-  [7zMagic] 0x30000254 - 7z archive magic prefix (0x37 0x7A)
+  [NSIS] 0x00007CF9 - NSIS installer marker (definitive)
+  [NSIS] 0x00007D88 - NSIS installer marker (definitive)
+  [NSIS] 0x00043435 - NSIS installer marker (definitive)
+
+--- Targeted full 7z magic check (0x37 0x7A 0xBC 0xAF 0x27 0x1C, first 64MB) ---
+Full 7z archive magic found at offset 0x00E8076D
 
 --- Type conclusion ---
-Conclusion: 7z SFX (self-extracting)
-Basis: Detected 7zSFX module marker and/or 7z archive magic. Recommend `7z x -o<outdir>` for extraction.
+Conclusion: NSIS
+Basis: Definitive 'NSIS' marker detected. Recommend 7z x for direct extraction.
 
 Recommended next steps:
-  1) 7z x "<target file>" -o"C:\Users\admin\AppData\Local\Temp\reverse\pen\wps_extracted\"
-  2) Look for wpp.exe / wps.exe / et.exe under wps_extracted\
+  1) 7z x "<target file>" -o"C:\...\wps_extracted\"
