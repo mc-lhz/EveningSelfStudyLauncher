@@ -1,26 +1,21 @@
 ﻿=== WPS Education Edition Installer Type Identification ===
 Target file: C:\Users\admin\AppData\Local\Temp\7ZipSfx.000\WPS365Edu_office_12.1.0.29670_xiezuo_5.57.0_x64_30.12013.exe
-File size: 787.25 MB (825486736 bytes)
+File size: 0 MB (0 bytes)
 
 --- PE header check ---
-DOS header 'MZ' marker: True (first bytes 0x4D 0x5A)
-PE header offset e_lfanew: 0x000000C8
-PE signature 'PE\0\0': True
-COFF machine type: x86 (32-bit)
 
 --- Key string scan (chunked read, .NET IndexOf, 787MB) ---
 Scanning key strings (fast .NET IndexOf per chunk)...
-Detected markers:
-  [NSIS] 0x00007CF9 - NSIS installer marker (definitive)
-  [NSIS] 0x00007D88 - NSIS installer marker (definitive)
-  [NSIS] 0x00043435 - NSIS installer marker (definitive)
+No known installer marker strings detected in the file.
 
 --- Targeted full 7z magic check (0x37 0x7A 0xBC 0xAF 0x27 0x1C, first 64MB) ---
-Full 7z archive magic found at offset 0x00E8076D
+Full 7z archive magic NOT found in first 64MB (no definitive 7z archive header).
 
 --- Type conclusion ---
-Conclusion: NSIS
-Basis: Definitive 'NSIS' marker detected. Recommend 7z x for direct extraction.
+Conclusion: not a PE file
+Basis: No MZ/PE header signature.
 
 Recommended next steps:
-  1) 7z x "<target file>" -o"C:\...\wps_extracted\"
+  1) 7z and innounp are unavailable in this environment.
+  2) Try .NET-based PE resource parsing or manual extraction commands.
+  3) Manual: 7z x "<target file>" -o"<outdir>" (after installing 7-Zip)
