@@ -1,0 +1,277 @@
+# Recv Svr Packet / SvrMsgToAss   samples=27
+
+--- 2025-08-12 14:48:32.001 [IsaManage.dll] type=CslReqstAgt serial=58303985 len=142
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>TokenRecovery</WhatToDo>
+	<Msg></Msg>
+</ASM>
+
+--- 2025-08-12 14:48:32.001 [IsaManage.dll] type=CslReqstAgt serial=58303985 len=142
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>TokenRecovery</WhatToDo>
+	<Msg></Msg>
+</ASM>
+
+--- 2026-01-22 08:19:09.144 [IsaManage.dll] type=CslReqstAgt serial=27678950 len=142
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>TokenRecovery</WhatToDo>
+	<Msg></Msg>
+</ASM>
+
+--- 2026-01-22 08:19:09.195 [IsaManage.dll] type=CslReqstAgt serial=27678955 len=223
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>ShowUserOneMsg</WhatToDo>
+	<Msg>设备[10.110.138.5]已在其他电脑[10.128.225.69]被下线,您的电脑稍后将会断网！</Msg>
+	<EnMsg></EnMsg>
+</ASM>
+
+--- 2026-01-22 08:19:09.195 [IsaManage.dll] type=CslReqstAgt serial=27678955 len=223
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>ShowUserOneMsg</WhatToDo>
+	<Msg>设备[10.110.138.5]已在其他电脑[10.128.225.69]被下线,您的电脑稍后将会断网！</Msg>
+	<EnMsg></EnMsg>
+</ASM>
+
+--- 2026-01-22 08:19:09.195 [IsaManage.dll] type=CslReqstAgt serial=27678955 len=236
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>ShutdownNetwork</WhatToDo>
+	<ShutdownType>ForceShutdown</ShutdownType>
+	<Msg>设备[10.110.138.5]已在其他电脑[10.128.225.69]被下线,您的电脑稍后将会断网！</Msg>
+</ASM>
+
+--- 2026-01-22 08:19:09.195 [IsaManage.dll] type=CslReqstAgt serial=27678955 len=236
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>ShutdownNetwork</WhatToDo>
+	<ShutdownType>ForceShutdown</ShutdownType>
+	<Msg>设备[10.110.138.5]已在其他电脑[10.128.225.69]被下线,您的电脑稍后将会断网！</Msg>
+</ASM>
+
+--- 2026-01-22 08:19:09.257 [IsaManage.dll] type=CslReqstAgt serial=27678955 len=217
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>IpRenew</WhatToDo>
+	<Msg>设备[10.110.138.5]已在其他电脑[10.128.225.69]被下线,您的电脑稍后将会断网！</Msg>
+	<EnMsg></EnMsg>
+</ASM>
+
+--- 2026-01-22 08:19:09.257 [IsaManage.dll] type=CslReqstAgt serial=27678955 len=217
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>IpRenew</WhatToDo>
+	<Msg>设备[10.110.138.5]已在其他电脑[10.128.225.69]被下线,您的电脑稍后将会断网！</Msg>
+	<EnMsg></EnMsg>
+</ASM>
+
+--- 2026-08-07 15:52:25.111 [IsaManage.dll] type=CslReqstAgt serial=36537104 len=142
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>TokenRecovery</WhatToDo>
+	<Msg></Msg>
+</ASM>
+
+--- 2026-08-07 15:52:25.111 [IsaManage.dll] type=CslReqstAgt serial=36537104 len=142
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>TokenRecovery</WhatToDo>
+	<Msg></Msg>
+</ASM>
+
+--- 2026-09-23 16:07:26.694 [IsaManage.dll] type=CslReqstAgt serial=34951352 len=223
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>ShowUserOneMsg</WhatToDo>
+	<Msg>设备[10.110.138.5]已在其他电脑[10.128.225.26]被下线,您的电脑稍后将会断网！</Msg>
+	<EnMsg></EnMsg>
+</ASM>
+
+--- 2026-09-23 16:07:26.694 [IsaManage.dll] type=CslReqstAgt serial=34951352 len=223
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>ShowUserOneMsg</WhatToDo>
+	<Msg>设备[10.110.138.5]已在其他电脑[10.128.225.26]被下线,您的电脑稍后将会断网！</Msg>
+	<EnMsg></EnMsg>
+</ASM>
+
+--- 2026-09-23 16:07:26.757 [IsaManage.dll] type=CslReqstAgt serial=34951352 len=236
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>ShutdownNetwork</WhatToDo>
+	<ShutdownType>ForceShutdown</ShutdownType>
+	<Msg>设备[10.110.138.5]已在其他电脑[10.128.225.26]被下线,您的电脑稍后将会断网！</Msg>
+</ASM>
+
+--- 2026-09-23 16:07:26.757 [IsaManage.dll] type=CslReqstAgt serial=34951352 len=236
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>ShutdownNetwork</WhatToDo>
+	<ShutdownType>ForceShutdown</ShutdownType>
+	<Msg>设备[10.110.138.5]已在其他电脑[10.128.225.26]被下线,您的电脑稍后将会断网！</Msg>
+</ASM>
+
+--- 2026-09-23 16:07:26.757 [IsaManage.dll] type=CslReqstAgt serial=34951352 len=217
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>IpRenew</WhatToDo>
+	<Msg>设备[10.110.138.5]已在其他电脑[10.128.225.26]被下线,您的电脑稍后将会断网！</Msg>
+	<EnMsg></EnMsg>
+</ASM>
+
+--- 2026-09-23 16:07:26.757 [IsaManage.dll] type=CslReqstAgt serial=34951352 len=217
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>IpRenew</WhatToDo>
+	<Msg>设备[10.110.138.5]已在其他电脑[10.128.225.26]被下线,您的电脑稍后将会断网！</Msg>
+	<EnMsg></EnMsg>
+</ASM>
+
+--- 2026-09-24 11:22:00.905 [IsaManage.dll] type=CslReqstAgt serial=38688663 len=239
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>ShutdownNetwork</WhatToDo>
+	<ShutdownType>ForceShutdown</ShutdownType>
+	<Msg>用户[13625948139]将您的终端[10.110.138.51,10.110.138.5,10.110.138.9]注销登录,您的终端稍后将会断网！</Msg>
+</ASM>
+
+--- 2026-09-24 11:22:00.969 [IsaManage.dll] type=CslReqstAgt serial=38688663 len=227
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>ShowUserOneMsg</WhatToDo>
+	<Msg>用户[13625948139]将您的终端[10.110.138.51,10.110.138.5,10.110.138.9]注销登录,您的终端稍后将会断网！</Msg>
+	<EnMsg></EnMsg>
+</ASM>
+
+--- 2026-09-24 11:22:00.969 [IsaManage.dll] type=CslReqstAgt serial=38688663 len=221
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>IpRenew</WhatToDo>
+	<Msg>用户[13625948139]将您的终端[10.110.138.51,10.110.138.5,10.110.138.9]注销登录,您的终端稍后将会断网！</Msg>
+	<EnMsg></EnMsg>
+</ASM>
+
+--- 2026-09-24 11:24:21.915 [IsaManage.dll] type=CslReqstAgt serial=38829619 len=229
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<AgentID>78709</AgentID>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>OfflineNotice</WhatToDo>
+	<Title>断网提醒</Title>
+	<Msg>您的计算机已失去网络访问权限!</Msg>
+	<TimeOut>300</TimeOut>
+</ASM>
+
+--- 2026-09-24 11:24:21.915 [IsaManage.dll] type=CslReqstAgt serial=38829619 len=229
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<AgentID>78709</AgentID>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>OfflineNotice</WhatToDo>
+	<Title>断网提醒</Title>
+	<Msg>您的计算机已失去网络访问权限!</Msg>
+	<TimeOut>300</TimeOut>
+</ASM>
+
+--- 2026-10-14 16:39:48.726 [IsaManage.dll] type=CslReqstAgt serial=16258305 len=220
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>ShowUserOneMsg</WhatToDo>
+	<Msg>用户[13606006285]将您的终端[10.110.138.5]注销登录,您的终端稍后将会断网！</Msg>
+	<EnMsg></EnMsg>
+</ASM>
+]]
+TRA 2026-10-14 16:39:48.726 6344(7192) [IsaManage.dll] IsaNetwork.c(SvrReqstAgtThread:1348) Get CslReqstAgt Packet, TradeCode: SvrMsgToAss Serial: 16258305
+TRA 2026-10-14 16:39:48.726 7492(13456) [IsaManage.dll] IsaNetwork.c(SvrReqstAgtThread:1348) Get CslReqstAgt Packet, TradeCode: SvrMsgToAss Serial: 16258305
+DBG 2026-10-14 16:39:48.726 7492(13456) [IsaHelp.exe] MsacAssAutoCheck.cpp(PacketRecvCallBack:2072) 收到管理员消息: 用户[13606006285]将您的终端[10.110.138.5]注销登录,您的终端稍后将会断网！
+DBG 2026-10-14 16:39:48.726 7492(13456) [IsaManage.dll] If_Common.c(IsiIsDisturb:1051) 启动免打扰模式 [1]
+DBG 2026-10-14 16:39:48.726 7492(13456) [IsaManage.dll] If_Tray.c(IsiShowBalloonMsgEx:643) 免打扰模式，不弹出气泡式消息: [提示] [用户[13606006285]将您的终端[10.110.138.5]注销登录,您的终端稍后将会断网！]
+
+--- 2026-10-14 16:39:48.789 [IsaManage.dll] type=CslReqstAgt serial=16258305 len=214
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>IpRenew</WhatToDo>
+	<Msg>用户[13606006285]将您的终端[10.110.138.5]注销登录,您的终端稍后将会断网！</Msg>
+	<EnMsg></EnMsg>
+</ASM>
+
+--- 2026-10-14 16:39:48.789 [IsaManage.dll] type=CslReqstAgt serial=16258305 len=214
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>IpRenew</WhatToDo>
+	<Msg>用户[13606006285]将您的终端[10.110.138.5]注销登录,您的终端稍后将会断网！</Msg>
+	<EnMsg></EnMsg>
+</ASM>
+
+--- 2026-10-14 16:39:48.789 [IsaManage.dll] type=CslReqstAgt serial=16258305 len=233
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>ShutdownNetwork</WhatToDo>
+	<ShutdownType>ForceShutdown</ShutdownType>
+	<Msg>用户[13606006285]将您的终端[10.110.138.5]注销登录,您的终端稍后将会断网！</Msg>
+</ASM>
+
+--- 2026-10-14 16:39:48.790 [IsaManage.dll] type=CslReqstAgt serial=16258305 len=233
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>ShutdownNetwork</WhatToDo>
+	<ShutdownType>ForceShutdown</ShutdownType>
+	<Msg>用户[13606006285]将您的终端[10.110.138.5]注销登录,您的终端稍后将会断网！</Msg>
+</ASM>
+

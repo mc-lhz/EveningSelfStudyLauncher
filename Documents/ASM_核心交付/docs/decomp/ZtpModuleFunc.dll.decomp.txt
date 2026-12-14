@@ -1,0 +1,2296 @@
+=== ZtpModuleFunc.dll : 6 targets ===
+
+==============================================================================
+// SetLoginRet  0x10063bb0  (log function name)
+// range 0x10063bb0 - 0x100645e3  size=2611
+char __stdcall SetLoginRet(const char *a1, char **a2)
+{
+  const void *v2; // edi
+  void *v3; // esi
+  const void *v4; // esi
+  int v5; // eax
+  const char *v6; // eax
+  int v7; // eax
+  const void *v8; // esi
+  int v9; // eax
+  int (__cdecl *v10)(const char *, const char *); // esi
+  const char *v11; // eax
+  const char *v12; // edx
+  const char *v13; // eax
+  char *v14; // esi
+  const char *v15; // eax
+  const char *v16; // edx
+  int v17; // eax
+  const char *v18; // eax
+  const char *v19; // edx
+  const char *v20; // eax
+  const char *v21; // eax
+  const char *v22; // edx
+  const char *v23; // eax
+  const char *v24; // edx
+  unsigned int v25; // ecx
+  int v26; // eax
+  void **v27; // eax
+  const char *v28; // eax
+  bool v29; // cl
+  size_t *v30; // esi
+  int v31; // eax
+  _Thrd_id_t v32; // eax
+  _Thrd_id_t Id; // ecx
+  _Thrd_id_t v34; // eax
+  int v35; // eax
+  const char *v36; // eax
+  void **v37; // eax
+  char *v38; // eax
+  char *v39; // esi
+  void *v40; // ecx
+  char v42; // [esp-14h] [ebp-90h]
+  char v43; // [esp-14h] [ebp-90h]
+  char v44; // [esp-14h] [ebp-90h]
+  char v45; // [esp-14h] [ebp-90h]
+  char v46; // [esp-14h] [ebp-90h]
+  char v47; // [esp-Ch] [ebp-88h]
+  char v48; // [esp-8h] [ebp-84h]
+  unsigned int v49; // [esp-4h] [ebp-80h]
+  char v50; // [esp+0h] [ebp-7Ch]
+  char v51; // [esp+0h] [ebp-7Ch]
+  char v52; // [esp+0h] [ebp-7Ch]
+  char v53; // [esp+0h] [ebp-7Ch]
+  char v54; // [esp+0h] [ebp-7Ch]
+  char v55; // [esp+0h] [ebp-7Ch]
+  char v56; // [esp+0h] [ebp-7Ch]
+  char v57; // [esp+0h] [ebp-7Ch]
+  int v58; // [esp+0h] [ebp-7Ch]
+  char v59; // [esp+0h] [ebp-7Ch]
+  int v60; // [esp+0h] [ebp-7Ch]
+  char v61; // [esp+0h] [ebp-7Ch]
+  size_t v62; // [esp+10h] [ebp-6Ch]
+  int v63; // [esp+10h] [ebp-6Ch]
+  _Mtx_t v64; // [esp+18h] [ebp-64h]
+  _Mtx_t v65; // [esp+18h] [ebp-64h]
+  _Mtx_t v66; // [esp+18h] [ebp-64h]
+  struct _Mtx_internal_imp_t *v67; // [esp+18h] [ebp-64h]
+  int v68; // [esp+1Ch] [ebp-60h]
+  size_t Size; // [esp+20h] [ebp-5Ch]
+  _Cnd_t v70; // [esp+24h] [ebp-58h]
+  struct _Cnd_internal_imp_t *v71; // [esp+24h] [ebp-58h]
+  char v72; // [esp+29h] [ebp-53h]
+  bool v73; // [esp+2Ah] [ebp-52h]
+  char v74; // [esp+2Bh] [ebp-51h]
+  unsigned __int8 v75; // [esp+2Bh] [ebp-51h]
+  void *Block[5]; // [esp+2Ch] [ebp-50h] BYREF
+  unsigned int v77; // [esp+40h] [ebp-3Ch]
+  _Thrd_t v78; // [esp+44h] [ebp-38h] BYREF
+  char String1[32]; // [esp+4Ch] [ebp-30h] BYREF
+  int v80; // [esp+78h] [ebp-4h]
+
+  v2 = nullptr;
+  v74 = 0;
+  Block[4] = nullptr;
+  v77 = 15;
+  LOBYTE(Block[0]) = 0;
+  sub_10004720(Block, &unk_1008E02C, 4u);
+  v3 = &unk_10085F55;
+  v80 = 0;
+  if ( a1 )
+    LOBYTE(v3) = (_BYTE)a1;
+  sub_1006A300(2, "ZtpLoginRetFunc.cpp", (int)"SetLoginRet", 100, aSetloginret_1, (char)v3);
+  sub_1006A8D0(2, (int)"ZtpLoginRetFunc.cpp", (int)"SetLoginRet", 100, aSetloginret_1, (char)v3);
+  v4 = (const void *)sub_1006CBE0("ASM", 0, "ZtpLoginRetFunc.cpp", "SetLoginRet", 102);
+  v68 = (int)v4;
+  if ( !v4 )
+  {
+    sub_10004720(Block, &unk_1008E058, 0x1Au);
+    goto LABEL_81;
+  }
+  if ( strlen(a1) )
+  {
+    v5 = sub_1006C900(a1, "ZtpLoginRetFunc.cpp", "SetLoginRet", 115);
+    v2 = (const void *)v5;
+    if ( !v5 )
+    {
+      sub_10004720(Block, &unk_1008E08C, 0x16u);
+      goto LABEL_80;
+    }
+    if ( sub_1006CDD0(v5, "ASM/id", v50) )
+      IsiDeleteDb(&unk_10085F55, "NeedSetLoginRet");
+    v6 = (const char *)sub_1006CDD0((int)v2, "ASM/TokenReNew", v51);
+    if ( v6 && *v6 && atoi(v6) == 1 )
+    {
+      v64 = nullptr;
+      v70 = (_Cnd_t)IsiBuildRequestWebHead("AgtReqstAui", "SrvMsgNotice");
+      if ( !v70 )
+      {
+        sub_1006A300(
+          1,
+          "ZtpLoginRetFunc.cpp",
+          (int)"NotifyTokenReNewToAssUI",
+          64,
+          "IsiBuildRequestWebHead failed.",
+          v52);
+        sub_1006A8D0(
+          1,
+          (int)"ZtpLoginRetFunc.cpp",
+          (int)"NotifyTokenReNewToAssUI",
+          64,
+          "IsiBuildRequestWebHead failed.",
+          v42);
+LABEL_23:
+        sub_1006A300(1, "ZtpLoginRetFunc.cpp", (int)"SetLoginRet", 135, "NotifyTokenReNewToAssUI Failed.", v52);
+        sub_1006A8D0(1, (int)"ZtpLoginRetFunc.cpp", (int)"SetLoginRet", 135, "NotifyTokenReNewToAssUI Failed.", v45);
+        goto LABEL_24;
+      }
+      v7 = sub_1006CBE0("ASM", 0, "ZtpLoginRetFunc.cpp", "NotifyTokenReNewToAssUI", 67);
+      v8 = (const void *)v7;
+      if ( v7 )
+      {
+        sub_1006C980(v7, (int)"TokenReNew", "ASM/WhatToDo", v52);
+        v64 = (_Mtx_t)IsiSendWebPacket(v70, v8, 0);
+        if ( !v64 )
+        {
+          sub_1006A300(
+            1,
+            "ZtpLoginRetFunc.cpp",
+            (int)"NotifyTokenReNewToAssUI",
+            79,
+            "IsiSendWebPacket To AssUI Failed.",
+            v52);
+          sub_1006A8D0(
+            1,
+            (int)"ZtpLoginRetFunc.cpp",
+            (int)"NotifyTokenReNewToAssUI",
+            79,
+            "IsiSendWebPacket To AssUI Failed.",
+            v44);
+        }
+      }
+      else
+      {
+        sub_1006A300(1, "ZtpLoginRetFunc.cpp", (int)"NotifyTokenReNewToAssUI", 70, "cutil_xml_new failed.", v52);
+        sub_1006A8D0(1, (int)"ZtpLoginRetFunc.cpp", (int)"NotifyTokenReNewToAssUI", 70, "cutil_xml_new failed.", v43);
+      }
+      sub_1006C720(v70);
+      if ( v8 )
+        sub_1006C720(v8);
+      if ( !v64 )
+        goto LABEL_23;
+    }
+LABEL_24:
+    v9 = sub_1006CE70((int)v2, "ASM/LoginRet", v52);
+    v10 = stricmp;
+    v62 = v9;
+    v72 = 0;
+    v75 = 1;
+    v73 = 0;
+    if ( v9 == 1 )
+    {
+      v11 = (const char *)sub_1006CDD0((int)v2, "ASM/UserID", v53);
+      v12 = v11;
+      if ( v11 && strlen(v11) )
+        IsiWriteDb_s(&unk_10085F55, "UserID", v12, strlen(v12));
+      v13 = (const char *)sub_1006CDD0((int)v2, "ASM/token", v54);
+      v14 = (char *)v13;
+      v65 = (_Mtx_t)v13;
+      if ( v13 && strlen(v13) )
+      {
+        if ( dword_100A0868 )
+        {
+          v49 = strlen(v14);
+          v14 = (char *)v65;
+          if ( !(unsigned __int8)sub_1000F680(v65, v49) )
+          {
+            sub_1006A300(2, "ZtpLoginRetFunc.cpp", (int)"SetLoginRet", 156, (char *)&byte_1008E104, (char)v65);
+            sub_1006A8D0(2, (int)"ZtpLoginRetFunc.cpp", (int)"SetLoginRet", 156, (char *)&byte_1008E104, (char)v65);
+            v72 = 1;
+          }
+        }
+        sub_10004720(&dword_100A0858, v14, strlen(v14));
+        IsiWriteDb_s(&unk_10085F55, "Token", v14, strlen(v14));
+      }
+      v15 = (const char *)sub_1006CDD0((int)v2, "ASM/PriorLink", v55);
+      v16 = v15;
+      if ( v15 && strlen(v15) )
+      {
+        v17 = atoi(v16);
+        IsiWriteDb_l(&unk_10085F55, "PriorLink", v17);
+      }
+      v18 = (const char *)sub_1006CDD0((int)v2, "ASM/VpnType", v56);
+      v19 = v18;
+      if ( v18 && strlen(v18) )
+        IsiWriteDb_s(&unk_10085F55, "VpnType", v19, strlen(v19));
+      v20 = (const char *)sub_1006CDD0((int)v2, "ASM/ZtpUser", v57);
+      if ( v20 )
+      {
+        v73 = atoi(v20) != 0;
+        IsiWriteDb_l(&unk_10085F55, "ZtpUserByServer", v73);
+      }
+      else if ( IsiReadDb_l(&unk_10085F55, "ZtpUserByServer") == -1 )
+      {
+        v73 = sub_1000DCA0(v58) != 0;
+        IsiWriteDb_l(&unk_10085F55, "ZtpUserByServer", v73);
+        IsiDeleteDb(&unk_10085F55, "ZtpUser");
+      }
+      else
+      {
+        v73 = IsiReadDb_l(&unk_10085F55, "ZtpUserByServer") == 1;
+      }
+      v21 = (const char *)sub_1006CDD0((int)v2, "ASM/IPIsInException", v58);
+      v22 = v21;
+      if ( v21 && strlen(v21) )
+      {
+        v75 = atoi(v22) == 0;
+        IsiWriteDb_l(&unk_10085F55, "NeedSPA", v75);
+      }
+      else
+      {
+        v75 = IsiReadDb_l(&unk_10085F55, "NeedSPA") != 0;
+        sub_1006A300(2, "ZtpLoginRetFunc.cpp", (int)"SetLoginRet", 206, (char *)&byte_1008E184, v75);
+        sub_1006A8D0(2, (int)"ZtpLoginRetFunc.cpp", (int)"SetLoginRet", 206, (char *)&byte_1008E184, v75);
+      }
+      v23 = (const char *)sub_1006CDD0((int)v2, "ASM/SwitchMode", v59);
+      v24 = v23;
+      if ( v23 )
+      {
+        v25 = strlen(v23);
+        v10 = stricmp;
+        if ( v25 )
+        {
+          v26 = stricmp(v24, "InternalFirst");
+          IsiWriteDb_l(&unk_10085F55, "PriorLink", -(v26 != 0));
+        }
+        goto LABEL_57;
+      }
+    }
+    else
+    {
+      if ( v9 )
+      {
+LABEL_57:
+        Size = sub_1006CE70((int)v2, "ASM/WaitResult", v53);
+        v28 = (const char *)sub_1006CDD0((int)v2, "ASM/VpnType", v48);
+        if ( v28 )
+        {
+          v29 = v10(v28, "vpn") == 0;
+        }
+        else
+        {
+          memset(String1, 0, sizeof(String1));
+          v29 = IsiReadDb_s(&unk_10085F55, "VpnType", String1, 16) > 0 && !v10(String1, "vpn");
+        }
+        LOBYTE(v66) = v75;
+        BYTE2(v66) = v73;
+        BYTE1(v66) = v29;
+        HIBYTE(v66) = v72;
+        v30 = (size_t *)operator new(8u);
+        *v30 = v62;
+        v30[1] = (size_t)v66;
+        LOBYTE(v80) = 1;
+        memset(&String1[12], 0, 20);
+        sub_1000F3B0(v60);
+        *(_DWORD *)&String1[12] = &std::_LaunchPad<std::unique_ptr<std::tuple<_lambda_8f4f1183b7d81fbb968f0df53053d774_>>>::`vftable';
+        *(_DWORD *)&String1[28] = v30;
+        LOBYTE(v80) = 2;
+        sub_1000F510(&String1[12], &v78);
+        if ( *(_DWORD *)&String1[28] )
+          sub_100692F6(*(void **)&String1[28]);
+        LOBYTE(v80) = 3;
+        v71 = *(struct _Cnd_internal_imp_t **)&String1[16];
+        v67 = *(struct _Mtx_internal_imp_t **)&String1[20];
+        v31 = Mtx_unlock(*(_Mtx_t *)&String1[20]);
+        if ( v31 )
+          std::_Throw_C_error(v31);
+        Mtx_destroy(v67);
+        Cnd_destroy(v71);
+        LOBYTE(v80) = 4;
+        if ( Size == 1 )
+        {
+          if ( !v78._Id )
+          {
+            std::_Throw_Cpp_error(1);
+            if ( !v78._Id )
+              std::_Throw_Cpp_error(1);
+          }
+          v32 = Thrd_id();
+          Id = v78._Id;
+          if ( v78._Id == v32 )
+          {
+            std::_Throw_Cpp_error(5);
+            Id = v78._Id;
+          }
+          if ( Thrd_join((_Thrd_t)__PAIR64__(Id, (unsigned int)v78._Hnd), nullptr) )
+            std::_Throw_Cpp_error(2);
+        }
+        else
+        {
+          v34 = v78._Id;
+          if ( !v78._Id )
+          {
+            std::_Throw_Cpp_error(1);
+            v34 = v78._Id;
+          }
+          v35 = Thrd_detach((_Thrd_t)__PAIR64__(v34, (unsigned int)v78._Hnd));
+          if ( v35 )
+            std::_Throw_C_error(v35);
+        }
+        v78._Id = 0;
+        v78._Hnd = nullptr;
+        v74 = 1;
+        goto LABEL_80;
+      }
+      IsiDeleteDb(&unk_10085F55, "UserID");
+      IsiDeleteDb(&unk_10085F55, "Token");
+      IsiDeleteDb(&unk_10085F55, "PriorLink");
+      IsiDeleteDb(&unk_10085F55, "VpnType");
+      IsiDeleteDb("AsmAssistant", "VirtualIP");
+      dword_100A0868 = 0;
+      v27 = &dword_100A0858;
+      if ( (unsigned int)dword_100A086C >= 0x10 )
+        v27 = (void **)dword_100A0858;
+      *(_BYTE *)v27 = 0;
+    }
+    v10 = stricmp;
+    goto LABEL_57;
+  }
+  sub_10004720(Block, &unk_1008E074, 0x14u);
+LABEL_80:
+  v4 = (const void *)v68;
+LABEL_81:
+  v36 = "true";
+  if ( !v74 )
+    v36 = "false";
+  sub_1006C980((int)v4, (int)v36, "ASM/Result", v50);
+  v37 = Block;
+  if ( v77 >= 0x10 )
+    v37 = (void **)Block[0];
+  sub_1006C980((int)v4, (int)v37, "ASM/ResultMsg", v47);
+  if ( a2 )
+  {
+    v63 = sub_1006C810((int)v4, nullptr, 0);
+    v38 = (char *)GlobalAlloc(0, v63 + 1);
+    v39 = v38;
+    if ( v38 )
+    {
+      memset(v38, 0, v63 + 1);
+      sub_1006C810(v68, v39, v63);
+      *a2 = v39;
+    }
+    else
+    {
+      sub_1006A300(1, "ZtpLoginRetFunc.cpp", (int)"SetLoginRet", 370, "SetLoginRet-maybe no more memory", v61);
+      sub_1006A8D0(1, (int)"ZtpLoginRetFunc.cpp", (int)"SetLoginRet", 370, "SetLoginRet-maybe no more memory", v46);
+      *a2 = nullptr;
+    }
+    v4 = (const void *)v68;
+  }
+  if ( v2 )
+    sub_1006C720(v2);
+  if ( v4 )
+    sub_1006C720(v4);
+  if ( v77 >= 0x10 )
+  {
+    v40 = Block[0];
+    if ( v77 + 1 >= 0x1000 )
+    {
+      v40 = *((void **)Block[0] - 1);
+      if ( (unsigned int)((char *)Block[0] - (char *)v40 - 4) > 0x1F )
+        invalid_parameter_noinfo_noreturn();
+    }
+    sub_100692F6(v40);
+  }
+  return v74;
+}
+
+
+==============================================================================
+// PostSPAToServer  0x10067830  (log function name)
+// range 0x10067830 - 0x100681ee  size=2494
+bool __stdcall PostSPAToServer(int ArgList, _DWORD *a2)
+{
+  int v2; // eax
+  void *v3; // esi
+  int v4; // esi
+  int v5; // edi
+  int v6; // eax
+  bool v7; // cl
+  int v8; // eax
+  void *v9; // esi
+  void *v10; // edx
+  int v11; // eax
+  void *v12; // edx
+  int v13; // eax
+  void *WebPortIn; // eax
+  _DWORD *v15; // edi
+  int v16; // esi
+  _DWORD *v17; // esi
+  void *ASMServerPortIn; // eax
+  char v19; // al
+  void *v20; // edx
+  const char *v21; // eax
+  void **v22; // eax
+  int (*v23)(void); // edi
+  int Error; // esi
+  const char *v25; // ecx
+  unsigned int v26; // eax
+  void *v27; // eax
+  _DWORD *v28; // esi
+  char *v29; // ecx
+  int AgentID; // eax
+  int v31; // esi
+  int v32; // eax
+  int v33; // edi
+  HGLOBAL v34; // esi
+  const void *v35; // edi
+  void *v36; // ecx
+  int v37; // eax
+  int v39; // [esp-38h] [ebp-1E8h]
+  char v40; // [esp-14h] [ebp-1C4h]
+  char v41; // [esp-14h] [ebp-1C4h]
+  size_t v42; // [esp-10h] [ebp-1C0h]
+  char v43; // [esp-Ch] [ebp-1BCh]
+  char v44; // [esp+0h] [ebp-1B0h]
+  char v45; // [esp+0h] [ebp-1B0h]
+  char v46; // [esp+0h] [ebp-1B0h]
+  char v47; // [esp+0h] [ebp-1B0h]
+  char TickCount; // [esp+Ch] [ebp-1A4h]
+  LPCVOID lpMem; // [esp+14h] [ebp-19Ch]
+  LPCVOID v50; // [esp+18h] [ebp-198h]
+  HANDLE IcmpHandle; // [esp+1Ch] [ebp-194h] BYREF
+  bool v52; // [esp+23h] [ebp-18Dh]
+  _BYTE Src[56]; // [esp+24h] [ebp-18Ch] BYREF
+  _DWORD v54[4]; // [esp+5Ch] [ebp-154h] BYREF
+  _BYTE v55[24]; // [esp+74h] [ebp-13Ch] BYREF
+  _BYTE v56[144]; // [esp+8Ch] [ebp-124h] BYREF
+  IPAddr DestinationAddress[2]; // [esp+11Ch] [ebp-94h]
+  void *Block[4]; // [esp+124h] [ebp-8Ch] BYREF
+  int v59; // [esp+134h] [ebp-7Ch]
+  unsigned int v60; // [esp+138h] [ebp-78h]
+  char *cp[3]; // [esp+13Ch] [ebp-74h] BYREF
+  int v62[2]; // [esp+148h] [ebp-68h] BYREF
+  unsigned int v63; // [esp+150h] [ebp-60h]
+  LPVOID ReplyBuffer; // [esp+154h] [ebp-5Ch] BYREF
+  char Str[16]; // [esp+158h] [ebp-58h] BYREF
+  __int128 v66; // [esp+168h] [ebp-48h]
+  __int64 v67; // [esp+178h] [ebp-38h]
+  char RequestData[15]; // [esp+180h] [ebp-30h] BYREF
+  __int128 v69; // [esp+18Fh] [ebp-21h]
+  char v70; // [esp+19Fh] [ebp-11h]
+  int v71; // [esp+1ACh] [ebp-4h]
+
+  if ( dword_100AB910 > *(_DWORD *)(*((_DWORD *)NtCurrentTeb()->ThreadLocalStoragePointer + TlsIndex) + 4) )
+  {
+    _Init_thread_header(&dword_100AB910);
+    if ( dword_100AB910 == -1 )
+    {
+      Mtx_init_in_situ((_Mtx_t)&unk_100AB914, 2);
+      atexit(sub_100806D0);
+      _Init_thread_footer(&dword_100AB910);
+    }
+  }
+  DestinationAddress[1] = 0;
+  DestinationAddress[0] = (IPAddr)&unk_100AB914;
+  v2 = Mtx_lock((_Mtx_t)&unk_100AB914);
+  if ( v2 )
+    std::_Throw_C_error(v2);
+  LOBYTE(DestinationAddress[1]) = 1;
+  v71 = 0;
+  TickCount = GetTickCount();
+  sub_1006A300(2, "ZtpSPAFunc.cpp", (int)"PostSPAToServer", 419, "PostSPAToServer-----%d Enter", TickCount);
+  sub_1006A8D0(2, (int)"ZtpSPAFunc.cpp", (int)"PostSPAToServer", 419, "PostSPAToServer-----%d Enter", TickCount);
+  lpMem = nullptr;
+  v59 = 0;
+  v60 = 15;
+  LOBYTE(Block[0]) = 0;
+  sub_10004720(Block, &unk_1008E02C, 4u);
+  LOBYTE(v71) = 1;
+  v67 = 0;
+  *(_OWORD *)Str = 0;
+  v66 = 0;
+  sub_10050A10();
+  LOBYTE(v71) = 2;
+  v3 = &unk_10085F55;
+  v52 = 0;
+  if ( ArgList )
+    LOBYTE(v3) = ArgList;
+  sub_1006A300(2, "ZtpSPAFunc.cpp", (int)"PostSPAToServer", 431, (char *)&byte_1008E88C, (char)v3);
+  sub_1006A8D0(2, (int)"ZtpSPAFunc.cpp", (int)"PostSPAToServer", 431, (char *)&byte_1008E88C, (char)v3);
+  v4 = sub_1006CBE0("ASM", 0, "ZtpSPAFunc.cpp", "PostSPAToServer", 433);
+  v50 = (LPCVOID)v4;
+  if ( !v4 )
+  {
+    sub_10004720(Block, byte_1008E898, 0xEu);
+    goto LABEL_42;
+  }
+  v5 = sub_1006C900(ArgList, "ZtpSPAFunc.cpp", "PostSPAToServer", 440);
+  lpMem = (LPCVOID)v5;
+  if ( !v5 )
+  {
+    sub_10004720(Block, byte_1008E8A8, 0xAu);
+    goto LABEL_42;
+  }
+  IsiGetServerIP(Str);
+  if ( !sub_1006B5B0(Str) )
+  {
+    v8 = sub_1006CDD0(v5, "ASM/SPAType", v44);
+    v9 = &unk_10085F55;
+    v10 = &unk_10085F55;
+    if ( v8 )
+      v10 = (void *)v8;
+    sub_10004720(v54, v10, strlen((const char *)v10));
+    v11 = sub_1006CDD0((int)lpMem, "ASM/AuthData", v45);
+    v12 = &unk_10085F55;
+    if ( v11 )
+      v12 = (void *)v11;
+    sub_10004720(v55, v12, strlen((const char *)v12));
+    v13 = sub_1006CDD0((int)lpMem, "ASM/DevData", v46);
+    if ( v13 )
+      v9 = (void *)v13;
+    sub_10004720(v56, v9, strlen((const char *)v9));
+    v62[0] = 0;
+    v62[1] = 0;
+    v63 = 0;
+    LOBYTE(v71) = 3;
+    WebPortIn = (void *)IsiGetWebPortIn();
+    ReplyBuffer = WebPortIn;
+    if ( !WebPortIn || WebPortIn == (void *)-1 )
+    {
+      IcmpHandle = (HANDLE)443;
+      sub_10052300(0, &IcmpHandle);
+      v15 = (_DWORD *)v63;
+      v16 = v62[1];
+      IcmpHandle = (HANDLE)80;
+      if ( v63 != v62[1] )
+      {
+        *(_DWORD *)v62[1] = 80;
+        v17 = (_DWORD *)(v16 + 4);
+        v62[1] = (int)v17;
+LABEL_28:
+        ASMServerPortIn = (void *)IsiGetASMServerPortIn();
+        ReplyBuffer = ASMServerPortIn;
+        if ( !ASMServerPortIn || ASMServerPortIn == (void *)-1 )
+        {
+          IcmpHandle = (HANDLE)37527;
+          if ( v15 == v17 )
+          {
+            sub_10052300(v17, &IcmpHandle);
+          }
+          else
+          {
+            *v17 = 37527;
+            v62[1] = (int)(v17 + 1);
+          }
+        }
+        else if ( v15 == v17 )
+        {
+          sub_10052300(v17, &ReplyBuffer);
+        }
+        else
+        {
+          *v17 = ASMServerPortIn;
+          v62[1] = (int)(v17 + 1);
+        }
+        ReplyBuffer = (LPVOID)sub_10066CE0(Src, (int)v62, (int)Block);
+        if ( IsiGetUseEx() )
+        {
+          if ( ((unsigned __int8)ReplyBuffer & 2) == 0 )
+          {
+LABEL_38:
+            v19 = 0;
+LABEL_39:
+            v52 = v19;
+            v20 = &unk_1008E02C;
+            if ( !v19 )
+              v20 = &unk_1008E8F0;
+            sub_10004720(Block, v20, strlen((const char *)v20));
+            sub_1006A300(2, "ZtpSPAFunc.cpp", (int)"PostSPAToServer", 499, aPostspa_0, (char)ReplyBuffer);
+            sub_1006A8D0(2, (int)"ZtpSPAFunc.cpp", (int)"PostSPAToServer", 499, aPostspa_0, (char)ReplyBuffer);
+            v4 = (int)v50;
+            sub_100672B0((char)v50, v39);
+            LOBYTE(v71) = 2;
+            sub_1000F610(v62);
+            goto LABEL_42;
+          }
+        }
+        else if ( ((unsigned __int8)ReplyBuffer & 1) == 0 )
+        {
+          goto LABEL_38;
+        }
+        v19 = 1;
+        goto LABEL_39;
+      }
+      sub_10052300(v62[1], &IcmpHandle);
+    }
+    else
+    {
+      sub_10052300(0, &ReplyBuffer);
+    }
+    v17 = (_DWORD *)v62[1];
+    v15 = (_DWORD *)v63;
+    goto LABEL_28;
+  }
+  v6 = sub_1006F720((char)Str);
+  v7 = v6 != 0;
+  v52 = v6 != 0;
+  if ( v6 )
+    goto LABEL_43;
+  sub_10004720(Block, &unk_1008E8B4, 0x12u);
+  sub_10004120(Block, Str);
+  sub_10004120(Block, "]");
+LABEL_42:
+  v7 = v52;
+LABEL_43:
+  v21 = "true";
+  if ( !v7 )
+    v21 = "false";
+  sub_1006C980(v4, (int)v21, "ASM/Result", v44);
+  v22 = Block;
+  if ( v60 >= 0x10 )
+    v22 = (void **)Block[0];
+  sub_1006C980(v4, (int)v22, "ASM/ResultMsg", v43);
+  v23 = IsiIsOnline;
+  if ( !v52 )
+  {
+    v62[1] = 0;
+    v63 = 15;
+    LOBYTE(cp[0]) = 0;
+    sub_10004720(cp, Str, strlen(Str));
+    ReplyBuffer = nullptr;
+    Error = 0;
+    IcmpHandle = IcmpCreateFile();
+    if ( IcmpHandle != (HANDLE)-1 )
+    {
+      v25 = (const char *)cp;
+      if ( v63 >= 0x10 )
+        v25 = cp[0];
+      v26 = inet_addr(v25);
+      strcpy(RequestData, "ABCDEFGHIJKLMN");
+      DestinationAddress[1] = v26;
+      v69 = 0;
+      v70 = 0;
+      v27 = malloc(0x100u);
+      ReplyBuffer = v27;
+      if ( v27 )
+      {
+        memset(v27, 0, 0x100u);
+        v28 = ReplyBuffer;
+        if ( IcmpSendEcho(
+               IcmpHandle,
+               DestinationAddress[1],
+               RequestData,
+               strlen(RequestData),
+               nullptr,
+               ReplyBuffer,
+               0x100u,
+               0x1F4u) )
+        {
+          Error = v28[1];
+        }
+        else
+        {
+          Error = WSAGetLastError();
+        }
+      }
+      if ( IcmpHandle )
+        IcmpCloseHandle(IcmpHandle);
+    }
+    free(ReplyBuffer);
+    if ( v63 >= 0x10 )
+    {
+      v29 = cp[0];
+      if ( v63 + 1 >= 0x1000 )
+      {
+        v29 = *((char **)cp[0] - 1);
+        if ( (unsigned int)(cp[0] - v29 - 4) > 0x1F )
+          invalid_parameter_noinfo_noreturn();
+      }
+      sub_100692F6(v29);
+    }
+    v62[1] = 0;
+    v63 = 15;
+    LOBYTE(cp[0]) = 0;
+    if ( Error == 1231 || Error == 11050 )
+    {
+      v4 = (int)v50;
+      sub_1006C980((int)v50, (int)"false", "ASM/IsPrepared", v47);
+      goto LABEL_76;
+    }
+    goto LABEL_75;
+  }
+  AgentID = IsiGetAgentID();
+  if ( (!AgentID || AgentID == 0xFFFFFFF) && (unsigned __int8)sub_1000F680("Auth", 4) )
+  {
+    v31 = 0;
+    if ( !IsiIsOnline() )
+    {
+      do
+      {
+        v32 = v31++;
+        if ( v32 >= 60 )
+          break;
+        Sleep(0x1F4u);
+      }
+      while ( !IsiIsOnline() );
+      v23 = IsiIsOnline;
+    }
+    IsiUpdateAgentInfo();
+LABEL_75:
+    v4 = (int)v50;
+  }
+LABEL_76:
+  if ( (v23() != 0) == v52 )
+    IsiNotifyAgentStateToAssUI();
+  if ( !a2 )
+    goto LABEL_81;
+  v33 = sub_1006C810(v4, nullptr, 0);
+  v34 = GlobalAlloc(0, v33 + 1);
+  if ( !v34 )
+  {
+    sub_1006A300(1, "ZtpSPAFunc.cpp", (int)"PostSPAToServer", 550, "maybe no more memory", v47);
+    sub_1006A8D0(1, (int)"ZtpSPAFunc.cpp", (int)"PostSPAToServer", 550, "maybe no more memory", v40);
+    *a2 = 0;
+LABEL_81:
+    v35 = v50;
+    goto LABEL_82;
+  }
+  memset(v34, 0, v33 + 1);
+  v42 = v33;
+  v35 = v50;
+  sub_1006C810((int)v50, (char *)v34, v42);
+  *a2 = v34;
+LABEL_82:
+  if ( lpMem )
+    sub_1006C720(lpMem);
+  if ( v35 )
+    sub_1006C720(v35);
+  if ( byte_100AB770 && v52 )
+  {
+    sub_1006A300(2, "ZtpSPAFunc.cpp", (int)"PostSPAToServer", 572, (char *)&byte_1008E94C, v47);
+    sub_1006A8D0(2, (int)"ZtpSPAFunc.cpp", (int)"PostSPAToServer", 572, (char *)&byte_1008E94C, v41);
+    byte_100A07C4 = 1;
+  }
+  sub_1006A300(2, "ZtpSPAFunc.cpp", (int)"PostSPAToServer", 576, "PostSPAToServer-----%d Leave", TickCount);
+  sub_1006A8D0(2, (int)"ZtpSPAFunc.cpp", (int)"PostSPAToServer", 576, "PostSPAToServer-----%d Leave", TickCount);
+  sub_10053640(Src);
+  LOBYTE(v71) = 0;
+  if ( v60 >= 0x10 )
+  {
+    v36 = Block[0];
+    if ( v60 + 1 >= 0x1000 )
+    {
+      v36 = *((void **)Block[0] - 1);
+      if ( (unsigned int)((char *)Block[0] - (char *)v36 - 4) > 0x1F )
+        invalid_parameter_noinfo_noreturn();
+    }
+    sub_100692F6(v36);
+  }
+  v59 = 0;
+  v60 = 15;
+  LOBYTE(Block[0]) = 0;
+  v71 = 4;
+  v37 = Mtx_unlock((_Mtx_t)&unk_100AB914);
+  if ( v37 )
+    std::_Throw_C_error(v37);
+  return v52;
+}
+
+
+==============================================================================
+// TestServerLinkable  0x10065790  (log function name)
+// range 0x10065790 - 0x10066773  size=4067
+int __thiscall sub_10065790(char *Src)
+{
+  int v2; // eax
+  int v3; // ecx
+  int *v4; // esi
+  int v5; // eax
+  int v6; // ecx
+  void **v7; // ecx
+  size_t v8; // eax
+  char *v9; // ecx
+  int v10; // ecx
+  void **v11; // ecx
+  size_t v12; // eax
+  int v13; // ecx
+  int v14; // ecx
+  _DWORD *v15; // esi
+  unsigned int v16; // edi
+  char v17; // bl
+  void **v18; // eax
+  void **v19; // eax
+  void **v20; // eax
+  unsigned int v21; // esi
+  char v22; // di
+  void **v23; // eax
+  void **v24; // eax
+  void **v25; // eax
+  HANDLE *v26; // ebx
+  char *v27; // edi
+  _DWORD *ThreadLocalStoragePointer; // eax
+  int v29; // ecx
+  void **v30; // eax
+  size_t v31; // esi
+  int v32; // eax
+  void *v33; // eax
+  HANDLE *v34; // edi
+  void *v35; // eax
+  HANDLE *v36; // esi
+  void **v37; // eax
+  _DWORD *v38; // eax
+  void *v39; // eax
+  HANDLE *v40; // esi
+  void **v41; // eax
+  _DWORD *v42; // eax
+  void **v43; // eax
+  void *v44; // eax
+  HANDLE *v45; // esi
+  void **v46; // eax
+  _DWORD *v47; // esi
+  void *v48; // eax
+  HANDLE *v49; // esi
+  void **v50; // eax
+  _DWORD *v51; // eax
+  void *v52; // eax
+  void **v53; // eax
+  _DWORD *v54; // eax
+  char LastError; // al
+  char v56; // al
+  int v57; // esi
+  unsigned int v58; // eax
+  bool v59; // cc
+  HANDLE *v60; // edi
+  unsigned int v61; // ebx
+  int v62; // esi
+  HANDLE *v63; // eax
+  void *v64; // ecx
+  void *v65; // ecx
+  _BYTE v67[24]; // [esp+10h] [ebp-2D8h] BYREF
+  int v68; // [esp+28h] [ebp-2C0h]
+  int v69; // [esp+2Ch] [ebp-2BCh]
+  int v70; // [esp+30h] [ebp-2B8h]
+  int v71; // [esp+34h] [ebp-2B4h]
+  int Db_l; // [esp+38h] [ebp-2B0h]
+  PVOID WebPortIn; // [esp+3Ch] [ebp-2ACh]
+  PVOID Context; // [esp+40h] [ebp-2A8h]
+  char *v75; // [esp+44h] [ebp-2A4h]
+  void *Block[2]; // [esp+48h] [ebp-2A0h]
+  void *v77[4]; // [esp+50h] [ebp-298h] BYREF
+  size_t v78; // [esp+60h] [ebp-288h]
+  unsigned int v79; // [esp+64h] [ebp-284h]
+  void *Srca[4]; // [esp+68h] [ebp-280h] BYREF
+  size_t Size; // [esp+78h] [ebp-270h]
+  unsigned int v82; // [esp+7Ch] [ebp-26Ch]
+  char v83[4]; // [esp+80h] [ebp-268h] BYREF
+  char *v84; // [esp+84h] [ebp-264h] BYREF
+  __int64 v85; // [esp+88h] [ebp-260h] BYREF
+  char *v86; // [esp+90h] [ebp-258h]
+  char v87; // [esp+94h] [ebp-254h] BYREF
+  char v88; // [esp+95h] [ebp-253h] BYREF
+  char v89; // [esp+96h] [ebp-252h] BYREF
+  char v90; // [esp+97h] [ebp-251h] BYREF
+  char String2[256]; // [esp+98h] [ebp-250h] BYREF
+  char String1[256]; // [esp+198h] [ebp-150h] BYREF
+  char v93[64]; // [esp+298h] [ebp-50h] BYREF
+  int v94; // [esp+2E4h] [ebp-4h]
+
+  memset(v93, 0, sizeof(v93));
+  memset(String1, 0, 0xFEu);
+  memset(String2, 0, 0xFEu);
+  IsiGetServerDomainIPv4In(v93);
+  WebPortIn = (PVOID)IsiGetWebPortIn();
+  Context = (PVOID)IsiGetWebPortEx();
+  Db_l = IsiReadDb_l(&unk_10085F55, "ServerPortIn");
+  v71 = IsiReadDb_l(&unk_10085F55, "ServerPortEx");
+  IsiReadDb_s(&unk_10085F55, "WebProtocolIn", String1, 254);
+  IsiReadDb_s(&unk_10085F55, "WebProtocolEx", String2, 254);
+  Size = 0;
+  v82 = 15;
+  LOBYTE(Srca[0]) = 0;
+  v94 = 1;
+  v78 = 0;
+  v79 = 15;
+  LOBYTE(v77[0]) = 0;
+  Block[1] = nullptr;
+  Block[0] = (void *)sub_10068A50();
+  LOBYTE(v94) = 3;
+  sub_100042F0(Src);
+  v68 = 0;
+  v69 = 0;
+  v70 = 0;
+  v85 = 0;
+  v86 = nullptr;
+  LOBYTE(v94) = 4;
+  v2 = sub_10068B20(v67);
+  sub_10068BB0(v83, v3, v2 + 16, v2);
+  sub_10066C80(v67);
+  sub_10006670(&v85);
+  v85 = 0;
+  v86 = nullptr;
+  v4 = (int *)(Src + 24);
+  LOBYTE(v94) = 5;
+  v75 = Src + 24;
+  sub_100042F0(Src + 24);
+  v68 = 0;
+  v69 = 0;
+  v70 = 0;
+  v85 = 0;
+  v86 = nullptr;
+  LOBYTE(v94) = 6;
+  v5 = sub_10068B20(v67);
+  sub_10068BB0(v83, v6, v5 + 16, v5);
+  sub_10066C80(v67);
+  LOBYTE(v94) = 2;
+  sub_10006670(&v85);
+  if ( (unsigned __int8)sub_1000EB00() )
+  {
+    sub_1000EF60(&v84, Src);
+    if ( v84 != Block[0] )
+    {
+      v7 = *((void ***)v84 + 10);
+      if ( v7 != *((void ***)v84 + 11) )
+      {
+        if ( Srca != v7 )
+        {
+          v8 = (size_t)v7[4];
+          if ( (unsigned int)v7[5] >= 0x10 )
+            v7 = (void **)*v7;
+          sub_10004720(Srca, v7, v8);
+        }
+        LOBYTE(v9) = (_BYTE)Src;
+        if ( *((_DWORD *)Src + 5) >= 0x10u )
+          v9 = *(char **)Src;
+        sub_1006A300(2, "ZtpSPAFunc.cpp", (int)"TestServerLinkable", 35, aTestserverlink_5, (char)v9);
+        LOBYTE(v10) = (_BYTE)Src;
+        if ( *((_DWORD *)Src + 5) >= 0x10u )
+          v10 = *(_DWORD *)Src;
+        sub_1006A8D0(2, (int)"ZtpSPAFunc.cpp", (int)"TestServerLinkable", 35, aTestserverlink_5, v10);
+      }
+    }
+    sub_1000EF60(&v84, Src + 24);
+    if ( v84 != Block[0] )
+    {
+      v11 = *((void ***)v84 + 10);
+      if ( v11 != *((void ***)v84 + 11) )
+      {
+        if ( v77 != v11 )
+        {
+          v12 = (size_t)v11[4];
+          if ( (unsigned int)v11[5] >= 0x10 )
+            v11 = (void **)*v11;
+          sub_10004720(v77, v11, v12);
+        }
+        LOBYTE(v13) = (_BYTE)Src + 24;
+        if ( *((_DWORD *)Src + 11) >= 0x10u )
+          v13 = *v4;
+        sub_1006A300(2, "ZtpSPAFunc.cpp", (int)"TestServerLinkable", 42, aTestserverlink_6, v13);
+        LOBYTE(v14) = (_BYTE)Src + 24;
+        if ( *((_DWORD *)Src + 11) >= 0x10u )
+          v14 = *v4;
+        sub_1006A8D0(2, (int)"ZtpSPAFunc.cpp", (int)"TestServerLinkable", 42, aTestserverlink_6, v14);
+      }
+    }
+  }
+  sub_1006A300(
+    2,
+    "ZtpSPAFunc.cpp",
+    (int)"TestServerLinkable",
+    46,
+    "TestServerLinkable-Start-NeedTestWeb:%d, NeedTestServer:%d, ServerIPIn:%s[%s], ServerIPEx:%s[%s], ServerDomainIPv4In:%s",
+    1);
+  sub_1006A8D0(
+    2,
+    (int)"ZtpSPAFunc.cpp",
+    (int)"TestServerLinkable",
+    46,
+    "TestServerLinkable-Start-NeedTestWeb:%d, NeedTestServer:%d, ServerIPIn:%s[%s], ServerIPEx:%s[%s], ServerDomainIPv4In:%s",
+    1);
+  v15 = v75;
+  if ( &v93[strlen(v93) + 1] != &v93[1] )
+  {
+    if ( *((_DWORD *)Src + 5) >= 0x10u )
+      Src = *(char **)Src;
+    if ( !sub_1006B4D0(Src) )
+    {
+      v16 = v82;
+      v17 = (char)Srca[0];
+      if ( !(unsigned __int8)sub_1000F680(v93, strlen(v93)) )
+      {
+        v18 = Srca;
+        if ( v16 >= 0x10 )
+          LOBYTE(v18) = v17;
+        sub_1006A300(2, "ZtpSPAFunc.cpp", (int)"TestServerLinkable", 54, (char *)&byte_1008E5A8, (char)v18);
+        v19 = Srca;
+        if ( v82 >= 0x10 )
+          LOBYTE(v19) = Srca[0];
+        sub_1006A8D0(2, (int)"ZtpSPAFunc.cpp", (int)"TestServerLinkable", 54, (char *)&byte_1008E5A8, (char)v19);
+        Size = 0;
+        v20 = Srca;
+        if ( v82 >= 0x10 )
+          v20 = (void **)Srca[0];
+        *(_BYTE *)v20 = 0;
+      }
+    }
+    if ( v15[5] >= 0x10u )
+      v15 = (_DWORD *)*v15;
+    if ( !sub_1006B4D0(v15) )
+    {
+      v21 = v79;
+      v22 = (char)v77[0];
+      if ( (unsigned __int8)sub_1000F680(v93, strlen(v93)) )
+      {
+        v23 = v77;
+        if ( v21 >= 0x10 )
+          LOBYTE(v23) = v22;
+        sub_1006A300(2, "ZtpSPAFunc.cpp", (int)"TestServerLinkable", 61, (char *)&byte_1008E610, (char)v23);
+        v24 = v77;
+        if ( v79 >= 0x10 )
+          LOBYTE(v24) = v77[0];
+        sub_1006A8D0(2, (int)"ZtpSPAFunc.cpp", (int)"TestServerLinkable", 61, (char *)&byte_1008E610, (char)v24);
+        v78 = 0;
+        v25 = v77;
+        if ( v79 >= 0x10 )
+          v25 = (void **)v77[0];
+        *(_BYTE *)v25 = 0;
+      }
+    }
+  }
+  v26 = nullptr;
+  v75 = nullptr;
+  v27 = nullptr;
+  v85 = 0;
+  v86 = nullptr;
+  LOBYTE(v94) = 7;
+  ThreadLocalStoragePointer = NtCurrentTeb()->ThreadLocalStoragePointer;
+  v89 = 0;
+  v87 = 0;
+  v90 = 0;
+  v29 = ThreadLocalStoragePointer[TlsIndex];
+  v88 = 0;
+  if ( dword_100AB8FC > *(_DWORD *)(v29 + 4) )
+  {
+    _Init_thread_header(&dword_100AB8FC);
+    if ( dword_100AB8FC == -1 )
+    {
+      byte_100AB900 = 0;
+      _Init_thread_footer(&dword_100AB8FC);
+    }
+  }
+  v30 = v77;
+  if ( v79 >= 0x10 )
+    v30 = (void **)v77[0];
+  v31 = Size;
+  if ( (unsigned __int8)sub_1000F680(v30, v78) )
+  {
+    if ( WebPortIn == Context )
+    {
+      v32 = stricmp(String1, String2);
+      v31 = Size;
+      if ( !v32 )
+      {
+        if ( !Size )
+          goto LABEL_79;
+        v33 = operator new(0x48u);
+        v34 = (HANDLE *)sub_10066C00(v33);
+        *v34 = CreateEventA(nullptr, 1, 0, nullptr);
+        v34[1] = nullptr;
+        sub_10004720(v34 + 2, String1, strlen(String1));
+        sub_10004210(v34 + 8, Srca);
+        v34[14] = WebPortIn;
+        v84 = &v89;
+        sub_10068890(&v84);
+        v84 = &v87;
+        sub_10068890(&v84);
+        sub_1000F0A0(0, v34);
+        QueueUserWorkItem(sub_10066BF0, v34, 0);
+        v27 = (char *)HIDWORD(v85);
+        v26 = (HANDLE *)v85;
+        v75 = (char *)v85;
+        goto LABEL_78;
+      }
+    }
+  }
+  if ( v31 )
+  {
+    v35 = operator new(0x48u);
+    v36 = (HANDLE *)sub_10066C00(v35);
+    *v36 = CreateEventA(nullptr, 1, 0, nullptr);
+    v36[1] = nullptr;
+    sub_10004720(v36 + 2, String1, strlen(String1));
+    v37 = Srca;
+    if ( v36 + 8 != Srca )
+    {
+      if ( v82 >= 0x10 )
+        v37 = (void **)Srca[0];
+      sub_10004720(v36 + 8, v37, Size);
+    }
+    v36[14] = WebPortIn;
+    v84 = &v89;
+    v38 = v36[16];
+    if ( v36[17] == v38 )
+    {
+      sub_1000F0A0(v38, &v84);
+    }
+    else
+    {
+      *v38 = &v89;
+      v36[16] = (char *)v36[16] + 4;
+    }
+    sub_1000F0A0(0, v36);
+    QueueUserWorkItem(sub_10066BF0, v36, 0);
+    v26 = (HANDLE *)v85;
+    v31 = Size;
+    v27 = (char *)HIDWORD(v85);
+    v75 = (char *)v85;
+  }
+  if ( v78 )
+  {
+    v39 = operator new(0x48u);
+    v40 = (HANDLE *)sub_10066C00(v39);
+    *v40 = CreateEventA(nullptr, 1, 0, nullptr);
+    v40[1] = nullptr;
+    sub_10004720(v40 + 2, String2, strlen(String2));
+    v41 = v77;
+    if ( v40 + 8 != v77 )
+    {
+      if ( v79 >= 0x10 )
+        v41 = (void **)v77[0];
+      sub_10004720(v40 + 8, v41, v78);
+    }
+    v40[14] = Context;
+    v84 = &v87;
+    v42 = v40[16];
+    if ( v40[17] == v42 )
+    {
+      sub_1000F0A0(v42, &v84);
+    }
+    else
+    {
+      *v42 = &v87;
+      v40[16] = (char *)v40[16] + 4;
+    }
+    if ( v86 == v27 )
+    {
+      sub_1000F0A0(v27, v40);
+      v27 = (char *)HIDWORD(v85);
+      v26 = (HANDLE *)v85;
+      v75 = (char *)v85;
+    }
+    else
+    {
+      *(_DWORD *)v27 = *v40;
+      v27 += 4;
+      HIDWORD(v85) = v27;
+    }
+    QueueUserWorkItem(sub_10066BF0, v40, 0);
+LABEL_78:
+    v31 = Size;
+  }
+LABEL_79:
+  v43 = v77;
+  if ( v79 >= 0x10 )
+    v43 = (void **)v77[0];
+  if ( (unsigned __int8)sub_1000F680(v43, v78) && Db_l == v71 )
+  {
+    if ( !v31 )
+      goto LABEL_113;
+    v44 = operator new(0x48u);
+    v45 = (HANDLE *)sub_10066C00(v44);
+    Context = v45;
+    *v45 = CreateEventA(nullptr, 1, 0, nullptr);
+    v46 = Srca;
+    v45[1] = HANDLE_FLAG_INHERIT;
+    if ( v45 + 8 != Srca )
+    {
+      if ( v82 >= 0x10 )
+        v46 = (void **)Srca[0];
+      sub_10004720(v45 + 8, v46, Size);
+    }
+    v45[14] = (HANDLE)Db_l;
+    v84 = &v90;
+    sub_10068890(&v84);
+    v84 = &v88;
+    sub_10068890(&v84);
+    v47 = Context;
+    goto LABEL_109;
+  }
+  if ( v31 )
+  {
+    v48 = operator new(0x48u);
+    v49 = (HANDLE *)sub_10066C00(v48);
+    *v49 = CreateEventA(nullptr, 1, 0, nullptr);
+    v50 = Srca;
+    v49[1] = HANDLE_FLAG_INHERIT;
+    if ( v49 + 8 != Srca )
+    {
+      if ( v82 >= 0x10 )
+        v50 = (void **)Srca[0];
+      sub_10004720(v49 + 8, v50, Size);
+    }
+    v49[14] = (HANDLE)Db_l;
+    v84 = &v90;
+    v51 = v49[16];
+    if ( v49[17] == v51 )
+    {
+      sub_1000F0A0(v51, &v84);
+    }
+    else
+    {
+      *v51 = &v90;
+      v49[16] = (char *)v49[16] + 4;
+    }
+    if ( v86 == v27 )
+    {
+      sub_1000F0A0(v27, v49);
+      v27 = (char *)HIDWORD(v85);
+      v26 = (HANDLE *)v85;
+      v75 = (char *)v85;
+    }
+    else
+    {
+      *(_DWORD *)v27 = *v49;
+      v27 += 4;
+      HIDWORD(v85) = v27;
+    }
+    QueueUserWorkItem(sub_10066BF0, v49, 0);
+  }
+  if ( v78 )
+  {
+    v52 = operator new(0x48u);
+    v47 = (_DWORD *)sub_10066C00(v52);
+    *v47 = CreateEventA(nullptr, 1, 0, nullptr);
+    v53 = v77;
+    v47[1] = 1;
+    if ( v47 + 8 != v77 )
+    {
+      if ( v79 >= 0x10 )
+        v53 = (void **)v77[0];
+      sub_10004720(v47 + 8, v53, v78);
+    }
+    v47[14] = v71;
+    v84 = &v88;
+    v54 = (_DWORD *)v47[16];
+    if ( (_DWORD *)v47[17] == v54 )
+    {
+      sub_1000F0A0(v54, &v84);
+    }
+    else
+    {
+      *v54 = &v88;
+      v47[16] += 4;
+    }
+LABEL_109:
+    if ( v86 == v27 )
+    {
+      sub_1000F0A0(v27, v47);
+      v27 = (char *)HIDWORD(v85);
+      v26 = (HANDLE *)v85;
+      v75 = (char *)v85;
+    }
+    else
+    {
+      *(_DWORD *)v27 = *v47;
+      v27 += 4;
+    }
+    QueueUserWorkItem(sub_10066BF0, v47, 0);
+  }
+LABEL_113:
+  v84 = (char *)(v27 - (char *)v26);
+  if ( WaitForMultipleObjects((v27 - (char *)v26) >> 2, v26, 1, 0xFFFFFFFF) == -1 )
+  {
+    LastError = GetLastError();
+    sub_1006A300(1, "ZtpSPAFunc.cpp", (int)"TestServerLinkable", 227, (char *)&byte_10087154, LastError);
+    v56 = GetLastError();
+    sub_1006A8D0(1, (int)"ZtpSPAFunc.cpp", (int)"TestServerLinkable", 227, (char *)&byte_10087154, v56);
+  }
+  v57 = 0;
+  v58 = (unsigned int)(v84 + 3) >> 2;
+  v59 = v26 <= (HANDLE *)v27;
+  v60 = v26;
+  if ( !v59 )
+    v58 = 0;
+  v84 = (char *)v58;
+  if ( v58 )
+  {
+    v61 = v58;
+    do
+    {
+      CloseHandle(*v60);
+      ++v57;
+      ++v60;
+    }
+    while ( v57 != v61 );
+    v26 = (HANDLE *)v75;
+  }
+  sub_1006A300(
+    2,
+    "ZtpSPAFunc.cpp",
+    (int)"TestServerLinkable",
+    235,
+    "TestServerLinkable-Finish-bWebInConn:%d, bServInConn:%d, bWebExConn:%d, bServExConn:%d",
+    v89);
+  sub_1006A8D0(
+    2,
+    (int)"ZtpSPAFunc.cpp",
+    (int)"TestServerLinkable",
+    235,
+    "TestServerLinkable-Finish-bWebInConn:%d, bServInConn:%d, bWebExConn:%d, bServExConn:%d",
+    v89);
+  v62 = 0;
+  if ( v90 )
+    v62 = v89 != 0;
+  if ( v88 && v87 )
+    v62 |= 2u;
+  if ( v26 )
+  {
+    v63 = v26;
+    if ( ((v86 - (char *)v26) & 0xFFFFFFFC) >= 0x1000 )
+    {
+      v26 = (HANDLE *)*(v26 - 1);
+      if ( (unsigned int)((char *)v63 - (char *)v26 - 4) > 0x1F )
+        invalid_parameter_noinfo_noreturn();
+    }
+    sub_100692F6(v26);
+  }
+  sub_100688C0(&v84, *(_DWORD *)Block[0], Block[0]);
+  sub_100692F6(Block[0]);
+  if ( v79 >= 0x10 )
+  {
+    v64 = v77[0];
+    if ( v79 + 1 >= 0x1000 )
+    {
+      v64 = *((void **)v77[0] - 1);
+      if ( (unsigned int)((char *)v77[0] - (char *)v64 - 4) > 0x1F )
+        invalid_parameter_noinfo_noreturn();
+    }
+    sub_100692F6(v64);
+  }
+  v78 = 0;
+  v79 = 15;
+  LOBYTE(v77[0]) = 0;
+  if ( v82 >= 0x10 )
+  {
+    v65 = Srca[0];
+    if ( v82 + 1 >= 0x1000 )
+    {
+      v65 = *((void **)Srca[0] - 1);
+      if ( (unsigned int)((char *)Srca[0] - (char *)v65 - 4) > 0x1F )
+        invalid_parameter_noinfo_noreturn();
+    }
+    sub_100692F6(v65);
+  }
+  return v62;
+}
+
+
+==============================================================================
+// GetAdaptersAddr  0x1005fe00  (log function name)
+// range 0x1005fe00 - 0x100601b4  size=948
+char __thiscall sub_1005FE00(void *this)
+{
+  IP_ADAPTER_ADDRESSES_LH *v1; // ebx
+  ULONG AdaptersAddresses; // eax
+  char v3; // si
+  IP_ADAPTER_ADDRESSES_LH *v5; // esi
+  IFTYPE IfType; // eax
+  PIP_ADAPTER_UNICAST_ADDRESS_LH FirstUnicastAddress; // ebx
+  char *v8; // edx
+  unsigned int v9; // esi
+  int v10; // ecx
+  void **v11; // eax
+  char *v12; // edi
+  void **v13; // esi
+  _BYTE *v14; // esi
+  PWCHAR Description; // edx
+  void **v16; // eax
+  void **v17; // eax
+  void *v18; // eax
+  int v19; // ecx
+  _BYTE *v20; // ecx
+  void *v21; // ecx
+  void *v22; // ecx
+  int v23; // [esp+10h] [ebp-94h] BYREF
+  IF_INDEX IfIndex; // [esp+18h] [ebp-8Ch] BYREF
+  void *Block; // [esp+1Ch] [ebp-88h]
+  unsigned int v26; // [esp+30h] [ebp-74h]
+  WCHAR WideCharStr[8]; // [esp+34h] [ebp-70h] BYREF
+  int v28; // [esp+44h] [ebp-60h]
+  int v29; // [esp+48h] [ebp-5Ch]
+  IP_ADAPTER_ADDRESSES_LH *v30; // [esp+4Ch] [ebp-58h]
+  void *v31; // [esp+50h] [ebp-54h]
+  int v32; // [esp+54h] [ebp-50h]
+  int v33; // [esp+58h] [ebp-4Ch]
+  IP_ADAPTER_ADDRESSES_LH *v34; // [esp+5Ch] [ebp-48h]
+  ULONG SizePointer; // [esp+60h] [ebp-44h] BYREF
+  void *v36[5]; // [esp+64h] [ebp-40h] BYREF
+  unsigned int v37; // [esp+78h] [ebp-2Ch]
+  void *Src[4]; // [esp+7Ch] [ebp-28h] BYREF
+  int v39; // [esp+8Ch] [ebp-18h]
+  unsigned int v40; // [esp+90h] [ebp-14h]
+  int v41; // [esp+A0h] [ebp-4h]
+
+  v31 = this;
+  SizePointer = 0;
+  GetAdaptersAddresses(2u, 6u, nullptr, nullptr, &SizePointer);
+  v1 = (IP_ADAPTER_ADDRESSES_LH *)malloc(SizePointer);
+  v30 = v1;
+  AdaptersAddresses = GetAdaptersAddresses(2u, 6u, nullptr, v1, &SizePointer);
+  v3 = AdaptersAddresses;
+  if ( AdaptersAddresses )
+  {
+    sub_1006A300(1, "dllmain.cpp", (int)"GetAdaptersAddr", 305, aNotifyadapterc_23, AdaptersAddresses);
+    sub_1006A8D0(1, (int)"dllmain.cpp", (int)"GetAdaptersAddr", 305, aNotifyadapterc_23, v3);
+    return 0;
+  }
+  else
+  {
+    v34 = v1;
+    v5 = v1;
+    if ( v1 )
+    {
+      do
+      {
+        IfType = v5->IfType;
+        if ( IfType == 6 || IfType == 71 )
+        {
+          v39 = 0;
+          v40 = 15;
+          LOBYTE(Src[0]) = 0;
+          v41 = 0;
+          FirstUnicastAddress = v5->FirstUnicastAddress;
+          if ( FirstUnicastAddress )
+          {
+            do
+            {
+              v8 = inet_ntoa(*(struct in_addr *)&FirstUnicastAddress->Address.lpSockaddr->sa_data[2]);
+              v9 = strlen(v8);
+              v10 = v39;
+              if ( v9 > v40 - v39 )
+              {
+                LOBYTE(v33) = 0;
+                sub_10004EA0(Src, v9, v33, (int)v8, v9);
+              }
+              else
+              {
+                v39 += v9;
+                v11 = Src;
+                if ( v40 >= 0x10 )
+                  v11 = (void **)Src[0];
+                v12 = (char *)v11 + v10;
+                memmove((char *)v11 + v10, v8, v9);
+                v12[v9] = 0;
+              }
+              if ( v40 == v39 )
+              {
+                LOBYTE(v32) = 0;
+                sub_10004EA0(Src, 1, v32, (int)"|", 1u);
+              }
+              else
+              {
+                v13 = Src;
+                if ( v40 >= 0x10 )
+                  v13 = (void **)Src[0];
+                v14 = (char *)v13 + v39++;
+                memmove(v14, "|", 1u);
+                v14[1] = 0;
+              }
+              FirstUnicastAddress = FirstUnicastAddress->Next;
+            }
+            while ( FirstUnicastAddress );
+            v5 = v34;
+          }
+          Description = v5->Description;
+          v28 = 0;
+          v29 = 7;
+          WideCharStr[0] = 0;
+          sub_1005EB20(WideCharStr, Description, wcslen(Description));
+          LOBYTE(v41) = 1;
+          sub_10061EC0(v36, WideCharStr);
+          LOBYTE(v41) = 3;
+          sub_1000D450(WideCharStr);
+          v16 = v36;
+          if ( v37 >= 0x10 )
+            LOBYTE(v16) = v36[0];
+          sub_1006A300(2, "dllmain.cpp", (int)"GetAdaptersAddr", 325, aNotifyadapterc_24, (char)v16);
+          v17 = v36;
+          if ( v37 >= 0x10 )
+            LOBYTE(v17) = v36[0];
+          sub_1006A8D0(2, (int)"dllmain.cpp", (int)"GetAdaptersAddr", 325, aNotifyadapterc_24, (char)v17);
+          IfIndex = v5->IfIndex;
+          sub_100042F0(Src);
+          LOBYTE(v41) = 4;
+          v18 = (void *)sub_10061A10(&IfIndex);
+          sub_10061A60((int)&v23, v19, (int)v18 + 16, v18);
+          LOBYTE(v41) = 3;
+          if ( v26 >= 0x10 )
+          {
+            v20 = Block;
+            if ( v26 + 1 >= 0x1000 )
+            {
+              v20 = *((_BYTE **)Block - 1);
+              if ( (unsigned int)((_BYTE *)Block - v20 - 4) > 0x1F )
+LABEL_38:
+                invalid_parameter_noinfo_noreturn();
+            }
+            sub_100692F6(v20);
+          }
+          LOBYTE(v41) = 0;
+          if ( v37 >= 0x10 )
+          {
+            v21 = v36[0];
+            if ( v37 + 1 >= 0x1000 )
+            {
+              v21 = *((void **)v36[0] - 1);
+              if ( (unsigned int)((char *)v36[0] - (char *)v21 - 4) > 0x1F )
+                goto LABEL_38;
+            }
+            sub_100692F6(v21);
+          }
+          v41 = -1;
+          v36[4] = nullptr;
+          v37 = 15;
+          LOBYTE(v36[0]) = 0;
+          if ( v40 >= 0x10 )
+          {
+            v22 = Src[0];
+            if ( v40 + 1 >= 0x1000 )
+            {
+              v22 = *((void **)Src[0] - 1);
+              if ( (unsigned int)((char *)Src[0] - (char *)v22 - 4) > 0x1F )
+                goto LABEL_38;
+            }
+            sub_100692F6(v22);
+          }
+        }
+        v5 = v5->Next;
+        v34 = v5;
+      }
+      while ( v5 );
+      v1 = v30;
+    }
+    free(v1);
+    return 1;
+  }
+}
+
+
+==============================================================================
+// DealAdapterAddrChangeEvent  0x10060210  (log function name)
+// range 0x10060210 - 0x10060ba6  size=2454
+void __noreturn sub_10060210()
+{
+  DWORD v0; // ecx
+  unsigned int v1; // ebx
+  DWORD v2; // esi
+  unsigned int v3; // eax
+  unsigned int v4; // ebx
+  DWORD TickCount; // ebx
+  int i; // edi
+  IPAddr v7; // eax
+  void *v8; // ecx
+  _DWORD *v9; // edx
+  _DWORD *v10; // ecx
+  HANDLE v11; // esi
+  int *v12; // eax
+  void **v13; // ecx
+  size_t v14; // eax
+  HANDLE v15; // edi
+  int *v16; // eax
+  _DWORD *v17; // ecx
+  _DWORD *v18; // ecx
+  size_t v19; // eax
+  bool v20; // cl
+  bool v21; // al
+  char v22; // bl
+  char v23; // si
+  _DWORD *v24; // eax
+  void **v25; // eax
+  void **v26; // ecx
+  void *v27; // ecx
+  char v28; // si
+  char v29; // [esp-14h] [ebp-42Ch]
+  char v30; // [esp-14h] [ebp-42Ch]
+  char v31; // [esp-14h] [ebp-42Ch]
+  char v32; // [esp-14h] [ebp-42Ch]
+  char v33; // [esp-14h] [ebp-42Ch]
+  char v34; // [esp-14h] [ebp-42Ch]
+  int v35; // [esp+0h] [ebp-418h]
+  int v36; // [esp+0h] [ebp-418h]
+  int v37; // [esp+0h] [ebp-418h]
+  int v38; // [esp+4h] [ebp-414h]
+  char v39[4]; // [esp+10h] [ebp-408h] BYREF
+  char v40[4]; // [esp+14h] [ebp-404h]
+  unsigned int v41; // [esp+18h] [ebp-400h]
+  int v42; // [esp+1Ch] [ebp-3FCh]
+  char ArgList[4]; // [esp+20h] [ebp-3F8h]
+  HANDLE hObject; // [esp+24h] [ebp-3F4h] BYREF
+  struct _MIB_IFROW pIfRow; // [esp+28h] [ebp-3F0h] BYREF
+  __int64 v46; // [esp+384h] [ebp-94h] BYREF
+  int v47; // [esp+38Ch] [ebp-8Ch]
+  _DWORD v48[4]; // [esp+390h] [ebp-88h] BYREF
+  int v49; // [esp+3A0h] [ebp-78h]
+  unsigned int v50; // [esp+3A4h] [ebp-74h]
+  void *v51[2]; // [esp+3A8h] [ebp-70h] BYREF
+  void *Block[4]; // [esp+3B0h] [ebp-68h] BYREF
+  size_t Size; // [esp+3C0h] [ebp-58h]
+  unsigned int v54; // [esp+3C4h] [ebp-54h]
+  char cp[64]; // [esp+3C8h] [ebp-50h] BYREF
+  int v56; // [esp+414h] [ebp-4h]
+
+  v49 = 0;
+  v50 = 15;
+  LOBYTE(v48[0]) = 0;
+  v56 = 0;
+  v0 = 60000;
+  *(_DWORD *)ArgList = -1;
+  v42 = 60000;
+  v1 = 0;
+  while ( 1 )
+  {
+    v2 = WaitForSingleObject(hEvent, v0);
+    if ( v2 )
+    {
+      v3 = v1;
+      v4 = v1 + 1;
+      v41 = v4;
+      if ( v3 >= 5 )
+      {
+        sub_1006A300(2, "dllmain.cpp", (int)"DealAdapterAddrChangeEvent", 370, aNotifyadapterc_28, v2);
+        sub_1006A8D0(2, (int)"dllmain.cpp", (int)"DealAdapterAddrChangeEvent", 370, aNotifyadapterc_28, v2);
+        v42 = 60000;
+      }
+      else
+      {
+        sub_1006A300(2, "dllmain.cpp", (int)"DealAdapterAddrChangeEvent", 366, aNotifyadapterc_27, v4);
+        sub_1006A8D0(2, (int)"dllmain.cpp", (int)"DealAdapterAddrChangeEvent", 366, aNotifyadapterc_27, v4);
+      }
+    }
+    else
+    {
+      sub_1006A300(2, "dllmain.cpp", (int)"DealAdapterAddrChangeEvent", 348, aNotifyadapterc_25, v35);
+      sub_1006A8D0(2, (int)"dllmain.cpp", (int)"DealAdapterAddrChangeEvent", 348, aNotifyadapterc_25, v29);
+      v41 = 0;
+      v42 = 5000;
+      v46 = 0;
+      v47 = 0;
+      LOBYTE(v56) = 1;
+      sub_100557C0(v36, v38);
+      if ( (_DWORD)v46 == HIDWORD(v46) )
+      {
+        sub_1006A300(2, "dllmain.cpp", (int)"DealAdapterAddrChangeEvent", 357, aNotifyadapterc_26, v35);
+        sub_1006A8D0(2, (int)"dllmain.cpp", (int)"DealAdapterAddrChangeEvent", 357, aNotifyadapterc_26, v30);
+        hObject = nullptr;
+        if ( sub_1006DA70("isaproxy.exe", "-restapi http://127.0.0.1:36666 -reset", 0, &hObject) && hObject )
+        {
+          sub_1006A300(
+            2,
+            "CZtpVPNHelper.cpp",
+            (int)"CZtpVPNHelper::InvokeIsaProxy",
+            551,
+            (char *)&byte_1008BCB8,
+            (char)"isaproxy.exe");
+          sub_1006A8D0(
+            2,
+            (int)"CZtpVPNHelper.cpp",
+            (int)"CZtpVPNHelper::InvokeIsaProxy",
+            551,
+            (char *)&byte_1008BCB8,
+            (char)"isaproxy.exe");
+          CloseHandle(hObject);
+        }
+        else
+        {
+          GetLastError();
+          sub_1006A300(
+            1,
+            "CZtpVPNHelper.cpp",
+            (int)"CZtpVPNHelper::InvokeIsaProxy",
+            546,
+            (char *)&byte_1008BC70,
+            (char)"isaproxy.exe");
+          GetLastError();
+          sub_1006A8D0(
+            1,
+            (int)"CZtpVPNHelper.cpp",
+            (int)"CZtpVPNHelper::InvokeIsaProxy",
+            546,
+            (char *)&byte_1008BC70,
+            (char)"isaproxy.exe");
+        }
+        Sleep(0xC8u);
+      }
+      ResetEvent(hEvent);
+      LOBYTE(v56) = 0;
+      sub_1005CDD0(&v46);
+    }
+    TickCount = GetTickCount();
+    *(_DWORD *)v40 = TickCount;
+    sub_1006A300(2, "dllmain.cpp", (int)"DealAdapterAddrChangeEvent", 375, aNotifyadapterc_29, TickCount);
+    sub_1006A8D0(2, (int)"dllmain.cpp", (int)"DealAdapterAddrChangeEvent", 375, aNotifyadapterc_29, TickCount);
+    v51[0] = nullptr;
+    v51[1] = nullptr;
+    v51[0] = (void *)sub_10061750();
+    LOBYTE(v56) = 2;
+    sub_1005FE00(v51);
+    for ( i = 0; ; ++i )
+    {
+      hObject = nullptr;
+      Size = 0;
+      v54 = 15;
+      LOBYTE(Block[0]) = 0;
+      LOBYTE(v56) = 3;
+      memset(cp, 0, sizeof(cp));
+      IsiGetServerIP(cp);
+      v7 = inet_addr(cp);
+      if ( !GetBestInterface(v7, (PDWORD)&hObject) )
+        break;
+      if ( !(i % 10) )
+      {
+        sub_1006A300(2, "dllmain.cpp", (int)"DealAdapterAddrChangeEvent", 398, aNotifyadapterc_30, (char)cp);
+        sub_1006A8D0(2, (int)"dllmain.cpp", (int)"DealAdapterAddrChangeEvent", 398, aNotifyadapterc_30, (char)cp);
+      }
+      LOBYTE(v56) = 2;
+      if ( v54 >= 0x10 )
+      {
+        v8 = Block[0];
+        if ( v54 + 1 >= 0x1000 )
+        {
+          v8 = *((void **)Block[0] - 1);
+          if ( (unsigned int)((char *)Block[0] - (char *)v8 - 4) > 0x1F )
+            goto LABEL_81;
+        }
+        sub_100692F6(v8);
+      }
+      Sleep(0xBB8u);
+    }
+    v9 = v51[0];
+    v10 = v51[0];
+    v11 = hObject;
+    v12 = *((int **)v51[0] + 1);
+    if ( *((_BYTE *)v12 + 13) )
+      goto LABEL_29;
+    do
+    {
+      if ( v12[4] >= (int)hObject )
+      {
+        v10 = v12;
+        v12 = (int *)*v12;
+      }
+      else
+      {
+        v12 = (int *)v12[2];
+      }
+    }
+    while ( !*((_BYTE *)v12 + 13) );
+    if ( v10 == v51[0] || (int)hObject < v10[4] )
+LABEL_29:
+      v10 = v51[0];
+    if ( v10 != v51[0] )
+    {
+      v13 = (void **)(v10 + 5);
+      if ( Block != v13 )
+      {
+        v14 = (size_t)v13[4];
+        if ( (unsigned int)v13[5] >= 0x10 )
+          v13 = (void **)*v13;
+        sub_10004720(Block, v13, v14);
+        v9 = v51[0];
+        v11 = hObject;
+      }
+    }
+    v15 = *(HANDLE *)ArgList;
+    if ( *(_DWORD *)ArgList == -1 )
+    {
+      v16 = (int *)v9[1];
+      v15 = v11;
+      *(_DWORD *)ArgList = v11;
+      v17 = v9;
+      if ( *((_BYTE *)v16 + 13) )
+        goto LABEL_43;
+      do
+      {
+        if ( v16[4] >= (int)v11 )
+        {
+          v17 = v16;
+          v16 = (int *)*v16;
+        }
+        else
+        {
+          v16 = (int *)v16[2];
+        }
+      }
+      while ( !*((_BYTE *)v16 + 13) );
+      if ( v17 == v9 || (int)v11 < v17[4] )
+LABEL_43:
+        v17 = v9;
+      if ( v17 != v9 )
+      {
+        v18 = v17 + 5;
+        if ( v48 != v18 )
+        {
+          v19 = v18[4];
+          if ( v18[5] >= 0x10u )
+            v18 = (_DWORD *)*v18;
+          sub_10004720(v48, v18, v19);
+        }
+      }
+      sub_1006A300(2, "dllmain.cpp", (int)"DealAdapterAddrChangeEvent", 419, aNotifyadapterc_31, (char)v11);
+      sub_1006A8D0(2, (int)"dllmain.cpp", (int)"DealAdapterAddrChangeEvent", 419, aNotifyadapterc_31, (char)v11);
+      v11 = hObject;
+    }
+    memset(&pIfRow, 0, sizeof(pIfRow));
+    pIfRow.dwIndex = (IF_INDEX)v11;
+    GetIfEntry(&pIfRow);
+    sub_1006A300(2, "dllmain.cpp", (int)"DealAdapterAddrChangeEvent", 426, aNotifyadapterc_32, (char)cp);
+    sub_1006A8D0(2, (int)"dllmain.cpp", (int)"DealAdapterAddrChangeEvent", 426, aNotifyadapterc_32, (char)cp);
+    v20 = pIfRow.dwType == 6 || pIfRow.dwType == 71;
+    v21 = pIfRow.dwOperStatus == IF_OPER_STATUS_CONNECTED || pIfRow.dwOperStatus == IF_OPER_STATUS_OPERATIONAL;
+    v22 = 1;
+    if ( v20 )
+    {
+      if ( v21 )
+      {
+        v23 = (char)hObject;
+        if ( v15 == hObject )
+        {
+          v24 = v48;
+          if ( v50 >= 0x10 )
+            v24 = (_DWORD *)v48[0];
+          if ( (unsigned __int8)sub_1000F680(v24, v49) )
+          {
+            sub_1006A300(2, "dllmain.cpp", (int)"DealAdapterAddrChangeEvent", 449, aNotifyadapterc_35, v35);
+            sub_1006A8D0(2, (int)"dllmain.cpp", (int)"DealAdapterAddrChangeEvent", 449, aNotifyadapterc_35, v33);
+            goto LABEL_76;
+          }
+        }
+        LOBYTE(v15) = ArgList[0];
+        sub_1006A300(2, "dllmain.cpp", (int)"DealAdapterAddrChangeEvent", 445, aNotifyadapterc_36, v23);
+        sub_1006A8D0(2, (int)"dllmain.cpp", (int)"DealAdapterAddrChangeEvent", 445, aNotifyadapterc_36, (char)hObject);
+      }
+      else
+      {
+        sub_1006A300(2, "dllmain.cpp", (int)"DealAdapterAddrChangeEvent", 440, aNotifyadapterc_34, v35);
+        sub_1006A8D0(2, (int)"dllmain.cpp", (int)"DealAdapterAddrChangeEvent", 440, aNotifyadapterc_34, v32);
+      }
+    }
+    else
+    {
+      sub_1006A300(2, "dllmain.cpp", (int)"DealAdapterAddrChangeEvent", 435, aNotifyadapterc_33, v35);
+      sub_1006A8D0(2, (int)"dllmain.cpp", (int)"DealAdapterAddrChangeEvent", 435, aNotifyadapterc_33, v31);
+      v22 = 0;
+    }
+    sub_1006A300(2, "dllmain.cpp", (int)"DealAdapterAddrChangeEvent", 453, aNotifyadapterc_37, (char)v15);
+    sub_1006A8D0(2, (int)"dllmain.cpp", (int)"DealAdapterAddrChangeEvent", 453, aNotifyadapterc_37, (char)v15);
+    *(_DWORD *)ArgList = hObject;
+    v25 = Block;
+    if ( v54 >= 0x10 )
+      v25 = (void **)Block[0];
+    sub_10004720(v48, v25, Size);
+    if ( dword_100AB76C && v22 )
+    {
+      sub_1006A300(2, "dllmain.cpp", (int)"DealAdapterAddrChangeEvent", 461, aNotifyadapterc_38, v35);
+      sub_1006A8D0(2, (int)"dllmain.cpp", (int)"DealAdapterAddrChangeEvent", 461, aNotifyadapterc_38, v34);
+      sub_10053EA0(v37, v38);
+    }
+    v26 = Block;
+    if ( v54 >= 0x10 )
+      v26 = (void **)Block[0];
+    sub_1005F0D0(v26, v35, v38);
+LABEL_76:
+    LOBYTE(v56) = 2;
+    if ( v54 >= 0x10 )
+    {
+      v27 = Block[0];
+      if ( v54 + 1 >= 0x1000 )
+      {
+        v27 = *((void **)Block[0] - 1);
+        if ( (unsigned int)((char *)Block[0] - (char *)v27 - 4) > 0x1F )
+LABEL_81:
+          invalid_parameter_noinfo_noreturn();
+      }
+      sub_100692F6(v27);
+    }
+    v28 = v40[0];
+    sub_1006A300(2, "dllmain.cpp", (int)"DealAdapterAddrChangeEvent", 477, aNotifyadapterc_39, v40[0]);
+    sub_1006A8D0(2, (int)"dllmain.cpp", (int)"DealAdapterAddrChangeEvent", 477, aNotifyadapterc_39, v28);
+    LOBYTE(v56) = 0;
+    sub_100615D0(v39, *(_DWORD *)v51[0], v51[0]);
+    sub_100692F6(v51[0]);
+    v1 = v41;
+    v0 = v42;
+  }
+}
+
+
+==============================================================================
+// CZtpPolicyHelper::PolicyDealingThread  0x10050b80  (log function name)
+// range 0x10050b80 - 0x10051264  size=1764
+HANDLE *__cdecl sub_10050B80(HANDLE *Parameter)
+{
+  HANDLE *v1; // ebx
+  DWORD v2; // esi
+  DWORD v3; // eax
+  DWORD v4; // edi
+  HANDLE *v5; // edi
+  void **v6; // esi
+  _DWORD *v7; // eax
+  _DWORD *v8; // eax
+  _DWORD *v9; // esi
+  _DWORD *v10; // ebx
+  _DWORD *v11; // esi
+  int v12; // eax
+  void *v13; // eax
+  int v14; // ecx
+  LPCVOID v15; // esi
+  HANDLE v16; // eax
+  char v18; // [esp+0h] [ebp-18Ch]
+  char v19; // [esp+0h] [ebp-18Ch]
+  char v20; // [esp+0h] [ebp-18Ch]
+  char v21; // [esp+0h] [ebp-18Ch]
+  char v22; // [esp+0h] [ebp-18Ch]
+  char v23; // [esp+0h] [ebp-18Ch]
+  char v24; // [esp+0h] [ebp-18Ch]
+  char v25; // [esp+0h] [ebp-18Ch]
+  char v26; // [esp+0h] [ebp-18Ch]
+  char v27; // [esp+0h] [ebp-18Ch]
+  char v28; // [esp+0h] [ebp-18Ch]
+  int v29; // [esp+10h] [ebp-17Ch] BYREF
+  _DWORD v30[29]; // [esp+14h] [ebp-178h] BYREF
+  int v31; // [esp+88h] [ebp-104h] BYREF
+  _DWORD v32[2]; // [esp+90h] [ebp-FCh] BYREF
+  int v33; // [esp+98h] [ebp-F4h] BYREF
+  _DWORD *v34; // [esp+9Ch] [ebp-F0h]
+  HANDLE *v35; // [esp+A4h] [ebp-E8h]
+  int v36; // [esp+A8h] [ebp-E4h]
+  LPCVOID lpMem; // [esp+ACh] [ebp-E0h] BYREF
+  char v38; // [esp+B3h] [ebp-D9h]
+  int v39; // [esp+B4h] [ebp-D8h] BYREF
+  _BYTE v40[20]; // [esp+B8h] [ebp-D4h] BYREF
+  int v41; // [esp+CCh] [ebp-C0h]
+  int v42; // [esp+D0h] [ebp-BCh]
+  char v43; // [esp+D4h] [ebp-B8h]
+  int v44; // [esp+E4h] [ebp-A8h]
+  int v45; // [esp+E8h] [ebp-A4h]
+  char v46; // [esp+ECh] [ebp-A0h]
+  int v47; // [esp+FCh] [ebp-90h]
+  int v48; // [esp+100h] [ebp-8Ch]
+  int v49; // [esp+104h] [ebp-88h]
+  int v50; // [esp+108h] [ebp-84h]
+  int v51; // [esp+10Ch] [ebp-80h]
+  _BYTE v52[20]; // [esp+110h] [ebp-7Ch] BYREF
+  int v53; // [esp+124h] [ebp-68h]
+  int v54; // [esp+128h] [ebp-64h]
+  char v55; // [esp+12Ch] [ebp-60h]
+  int v56; // [esp+13Ch] [ebp-50h]
+  int v57; // [esp+140h] [ebp-4Ch]
+  char v58; // [esp+144h] [ebp-48h]
+  int v59; // [esp+154h] [ebp-38h]
+  int v60; // [esp+158h] [ebp-34h]
+  _DWORD *v61; // [esp+15Ch] [ebp-30h]
+  _DWORD *v62; // [esp+160h] [ebp-2Ch]
+  int v63; // [esp+164h] [ebp-28h]
+  int v64; // [esp+16Ch] [ebp-20h] BYREF
+  HANDLE Handles[2]; // [esp+170h] [ebp-1Ch] BYREF
+  int v66; // [esp+188h] [ebp-4h]
+
+  v1 = Parameter;
+  v35 = Parameter;
+  v36 = 0;
+  if ( !CreateTimerQueueTimer(Parameter + 6, nullptr, sub_10050500, Parameter, 0, 0x2BF20u, 0) )
+  {
+    sub_1006A300(
+      1,
+      "CZtpPolicyHelper.cpp",
+      (int)"CZtpPolicyHelper::PolicyDealingThread",
+      735,
+      (char *)&byte_1008B330,
+      v18);
+    sub_1006A8D0(
+      1,
+      (int)"CZtpPolicyHelper.cpp",
+      (int)"CZtpPolicyHelper::PolicyDealingThread",
+      735,
+      (char *)&byte_1008B330,
+      v19);
+  }
+  v33 = 1;
+  v34 = nullptr;
+  sub_100517A0(&v33);
+  v2 = 300000;
+  Handles[0] = Parameter[1];
+  Handles[1] = Parameter[2];
+  while ( 1 )
+  {
+    v38 = 0;
+    v3 = WaitForMultipleObjects(2u, Handles, 0, v2);
+    v4 = v3;
+    if ( !v3 )
+    {
+      sub_1006A300(
+        2,
+        "CZtpPolicyHelper.cpp",
+        (int)"CZtpPolicyHelper::PolicyDealingThread",
+        752,
+        (char *)&byte_1008B370,
+        v18);
+      sub_1006A8D0(
+        2,
+        (int)"CZtpPolicyHelper.cpp",
+        (int)"CZtpPolicyHelper::PolicyDealingThread",
+        752,
+        (char *)&byte_1008B370,
+        v20);
+      v38 = 1;
+      ResetEvent(Handles[0]);
+      goto LABEL_9;
+    }
+    if ( v3 == 1 )
+      break;
+    if ( v3 == 258 )
+    {
+      sub_1006A300(
+        2,
+        "CZtpPolicyHelper.cpp",
+        (int)"CZtpPolicyHelper::PolicyDealingThread",
+        768,
+        (char *)&byte_1008B3A0,
+        v18);
+      sub_1006A8D0(
+        2,
+        (int)"CZtpPolicyHelper.cpp",
+        (int)"CZtpPolicyHelper::PolicyDealingThread",
+        768,
+        (char *)&byte_1008B3A0,
+        v22);
+LABEL_9:
+      sub_1006A300(
+        2,
+        "CZtpPolicyHelper.cpp",
+        (int)"CZtpPolicyHelper::PolicyDealingThread",
+        782,
+        (char *)&byte_1008B3F0,
+        v21);
+      sub_1006A8D0(
+        2,
+        (int)"CZtpPolicyHelper.cpp",
+        (int)"CZtpPolicyHelper::PolicyDealingThread",
+        782,
+        (char *)&byte_1008B3F0,
+        v23);
+      v39 = 0;
+      v64 = 0;
+      IsiGetMultiPolicy("SPolicy_ZtpSafeCheck", &v39, &v64);
+      if ( v39 && v64 > 0 )
+      {
+        v41 = 0;
+        v42 = 15;
+        v40[4] = 0;
+        v44 = 0;
+        v45 = 15;
+        v43 = 0;
+        v47 = 0;
+        v48 = 15;
+        v46 = 0;
+        v49 = 0;
+        v50 = 0;
+        v51 = 0;
+        v66 = 0;
+        sub_1004DAF0(v39, v64, v40);
+        v53 = 0;
+        v54 = 15;
+        v52[4] = 0;
+        v56 = 0;
+        v57 = 15;
+        v55 = 0;
+        v59 = 0;
+        v60 = 15;
+        v58 = 0;
+        v61 = nullptr;
+        v62 = nullptr;
+        v63 = 0;
+        LOBYTE(v66) = 1;
+        sub_1004E290(v1, v40, v52);
+        if ( (unsigned __int8)sub_10050390(v52) )
+        {
+          sub_1006A300(
+            2,
+            "CZtpPolicyHelper.cpp",
+            (int)"CZtpPolicyHelper::PolicyDealingThread",
+            819,
+            (char *)&byte_1008B45C,
+            v18);
+          sub_1006A8D0(
+            2,
+            (int)"CZtpPolicyHelper.cpp",
+            (int)"CZtpPolicyHelper::PolicyDealingThread",
+            819,
+            (char *)&byte_1008B45C,
+            v25);
+          if ( !v38 )
+            goto LABEL_18;
+        }
+        else
+        {
+          sub_1006A300(
+            2,
+            "CZtpPolicyHelper.cpp",
+            (int)"CZtpPolicyHelper::PolicyDealingThread",
+            807,
+            (char *)&byte_1008B438,
+            v18);
+          sub_1006A8D0(
+            2,
+            (int)"CZtpPolicyHelper.cpp",
+            (int)"CZtpPolicyHelper::PolicyDealingThread",
+            807,
+            (char *)&byte_1008B438,
+            v24);
+          v5 = v1 + 9;
+          LOBYTE(v66) = 2;
+          v6 = (void **)v1[9];
+          sub_100515F0(v6[1]);
+          *((_DWORD *)*v5 + 1) = v6;
+          *(_DWORD *)*v5 = v6;
+          v7 = v1[9];
+          LOBYTE(v66) = 1;
+          v7[2] = v6;
+          v8 = v62;
+          v9 = v61;
+          v1[10] = nullptr;
+          lpMem = v8;
+          if ( v9 != v8 )
+          {
+            v10 = lpMem;
+            v34 = v30;
+            v11 = v9 + 14;
+            do
+            {
+              v29 = *(v11 - 14);
+              v30[0] = v29;
+              sub_100042F0(v11 - 13);
+              v30[7] = *(v11 - 7);
+              LOBYTE(v66) = 3;
+              sub_100042F0(v11 - 6);
+              v30[14] = *v11;
+              LOBYTE(v66) = 4;
+              sub_100042F0(v11 + 1);
+              v30[21] = v11[7];
+              LOBYTE(v66) = 5;
+              sub_100042F0(v11 + 8);
+              v12 = v11[14];
+              v36 |= 1u;
+              v30[28] = v12;
+              LOBYTE(v66) = 6;
+              v13 = (void *)sub_10052C80(&v29);
+              sub_10052CB0((int)&v31, v14, (int)v13 + 16, v13);
+              LOBYTE(v66) = 1;
+              sub_1004FC90(v30);
+              v11 += 29;
+            }
+            while ( v11 - 14 != v10 );
+            v1 = v35;
+          }
+        }
+        sub_1006A300(
+          2,
+          "CZtpPolicyHelper.cpp",
+          (int)"CZtpPolicyHelper::PolicyDealingThread",
+          824,
+          (char *)&byte_1008B480,
+          v18);
+        sub_1006A8D0(
+          2,
+          (int)"CZtpPolicyHelper.cpp",
+          (int)"CZtpPolicyHelper::PolicyDealingThread",
+          824,
+          (char *)&byte_1008B480,
+          v26);
+        lpMem = nullptr;
+        sub_1004FE20(v52, &lpMem);
+        v15 = lpMem;
+        IsiSend("ReportPolicyResult", lpMem, 0, 1);
+        sub_1006C720(v15);
+LABEL_18:
+        IsiFreeMemoryMultiPolicy(&v39, v64);
+        v2 = 300000;
+        sub_100513C0(v52);
+        v66 = -1;
+        sub_10051270(v40);
+      }
+      else
+      {
+        v2 = 2000;
+        if ( v4 == 258 )
+          v2 = 300000;
+        sub_1006A300(
+          2,
+          "CZtpPolicyHelper.cpp",
+          (int)"CZtpPolicyHelper::PolicyDealingThread",
+          791,
+          (char *)&byte_1008B404,
+          (char)"SPolicy_ZtpSafeCheck");
+        sub_1006A8D0(
+          2,
+          (int)"CZtpPolicyHelper.cpp",
+          (int)"CZtpPolicyHelper::PolicyDealingThread",
+          791,
+          (char *)&byte_1008B404,
+          (char)"SPolicy_ZtpSafeCheck");
+      }
+    }
+    else if ( *((_BYTE *)v1 + 22) )
+    {
+      sub_1006A300(
+        2,
+        "CZtpPolicyHelper.cpp",
+        (int)"CZtpPolicyHelper::PolicyDealingThread",
+        777,
+        (char *)&byte_1008B3E0,
+        v3);
+      sub_1006A8D0(
+        2,
+        (int)"CZtpPolicyHelper.cpp",
+        (int)"CZtpPolicyHelper::PolicyDealingThread",
+        777,
+        (char *)&byte_1008B3E0,
+        v4);
+      v32[0] = 30;
+      v32[1] = 0;
+      sub_100517A0(v32);
+    }
+    else
+    {
+      sub_1006A300(
+        2,
+        "CZtpPolicyHelper.cpp",
+        (int)"CZtpPolicyHelper::PolicyDealingThread",
+        772,
+        (char *)&byte_1008B3C8,
+        v18);
+      sub_1006A8D0(
+        2,
+        (int)"CZtpPolicyHelper.cpp",
+        (int)"CZtpPolicyHelper::PolicyDealingThread",
+        772,
+        (char *)&byte_1008B3C8,
+        v27);
+    }
+  }
+  sub_1006A300(
+    2,
+    "CZtpPolicyHelper.cpp",
+    (int)"CZtpPolicyHelper::PolicyDealingThread",
+    758,
+    (char *)&byte_1008B38C,
+    v18);
+  sub_1006A8D0(
+    2,
+    (int)"CZtpPolicyHelper.cpp",
+    (int)"CZtpPolicyHelper::PolicyDealingThread",
+    758,
+    (char *)&byte_1008B38C,
+    v28);
+  v16 = v1[6];
+  if ( v16 != (HANDLE)-1 && DeleteTimerQueueTimer(nullptr, v16, nullptr) )
+    v1[6] = (HANDLE)-1;
+  *((_BYTE *)v1 + 20) = 0;
+  return v1 + 5;
+}
+

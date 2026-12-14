@@ -1,0 +1,510 @@
+=== MsacCustomCheck.dll FUNCS=2411 ===
+ENTRY 0x10003be0 AsmRuleEngine
+ENTRY 0x10006a30 CustomCheck
+ENTRY 0x100070c0 CustomRepair
+ENTRY 0x1004aabb DllEntryPoint
+
+==============================================================================
+// AsmRuleEngine @ 0x10003be0
+int __stdcall AsmRuleEngine(int a1, int a2)
+{
+  int v2; // esi
+  char v4; // [esp-14h] [ebp-44h]
+  int v5; // [esp+0h] [ebp-30h]
+  HANDLE hMutex; // [esp+10h] [ebp-20h] BYREF
+  int v7; // [esp+14h] [ebp-1Ch]
+  CPPEH_RECORD ms_exc; // [esp+18h] [ebp-18h]
+
+  v7 = 0;
+  hMutex = nullptr;
+  if ( !sub_1002A410((int)"AsmRuleEngine", 0x7530u, (int)&hMutex) )
+  {
+    sub_1002BEF0(1, "AsmRule.cpp", (int)"AsmRuleEngine", 858, (int)&unk_100996CC, v5);
+    sub_1002C4C0(1, "AsmRule.cpp", "AsmRuleEngine", 858, &unk_100996CC, v4);
+  }
+  ms_exc.registration.TryLevel = 0;
+  v2 = sub_100032D0(v5);
+  v7 = v2;
+  ms_exc.registration.TryLevel = -2;
+  if ( hMutex )
+    sub_1002A510(hMutex);
+  return v2;
+}
+
+
+==============================================================================
+// CustomCheck @ 0x10006a30
+int __stdcall CustomCheck(int a1, _DWORD *a2)
+{
+  const void *v2; // esi
+  const void *v3; // edi
+  HGLOBAL v4; // edi
+  char *v5; // ecx
+  int v6; // edx
+  char v7; // al
+  int v8; // ebx
+  const void *v9; // eax
+  char *v10; // eax
+  int v11; // edx
+  char v12; // cl
+  int v13; // eax
+  int v14; // eax
+  int v15; // eax
+  int v16; // eax
+  char *v17; // eax
+  int v18; // edx
+  char v19; // cl
+  char *v20; // eax
+  char *v21; // ebx
+  char *v22; // eax
+  int v23; // edx
+  char v24; // cl
+  LPCVOID v25; // edi
+  const char *v26; // eax
+  const char *v27; // edi
+  char *v28; // eax
+  int v29; // edx
+  char v30; // cl
+  SIZE_T v31; // esi
+  int v33; // [esp-Ch] [ebp-2A8h]
+  int v34; // [esp-8h] [ebp-2A4h]
+  size_t v35; // [esp-4h] [ebp-2A0h]
+  const CHAR *lpKeyName; // [esp+10h] [ebp-28Ch]
+  LPCVOID v37; // [esp+18h] [ebp-284h]
+  int v38; // [esp+1Ch] [ebp-280h]
+  int v39; // [esp+20h] [ebp-27Ch]
+  int v40; // [esp+24h] [ebp-278h]
+  int v41; // [esp+28h] [ebp-274h]
+  HGLOBAL hMem; // [esp+2Ch] [ebp-270h] BYREF
+  LPCVOID lpMem; // [esp+30h] [ebp-26Ch]
+  int v44; // [esp+34h] [ebp-268h]
+  int v45; // [esp+38h] [ebp-264h]
+  HGLOBAL v46; // [esp+3Ch] [ebp-260h]
+  CHAR ReturnedString[512]; // [esp+40h] [ebp-25Ch] BYREF
+  char String1[64]; // [esp+240h] [ebp-5Ch] BYREF
+  CPPEH_RECORD ms_exc; // [esp+284h] [ebp-18h]
+
+  v2 = nullptr;
+  v46 = nullptr;
+  memset(ReturnedString, 0, sizeof(ReturnedString));
+  ms_exc.registration.TryLevel = 0;
+  v3 = (const void *)sub_10026E80(a1, "CustomCheck.cpp", "CustomCheck", 49);
+  v37 = v3;
+  if ( !v3 )
+  {
+    v4 = GlobalAlloc(0, 0x78u);
+    v46 = v4;
+    if ( v4 )
+    {
+      v5 = (char *)sub_1002D180(&KeyName, ReturnedString, 0x200u);
+      v6 = (_BYTE *)v4 - v5;
+      do
+      {
+        v7 = *v5;
+        v5[v6] = *v5;
+        ++v5;
+      }
+      while ( v7 );
+    }
+    goto LABEL_5;
+  }
+  v9 = (const void *)sub_10027230("Result", 0, "CustomCheck.cpp", "CustomCheck", 59);
+  v2 = v9;
+  v41 = (int)v9;
+  if ( !v9 )
+  {
+    v4 = GlobalAlloc(0, 0x78u);
+    v46 = v4;
+    if ( v4 )
+    {
+      v10 = (char *)sub_1002D180(&byte_1009979C, ReturnedString, 0x200u);
+      v11 = (_BYTE *)v4 - v10;
+      do
+      {
+        v12 = *v10;
+        v10[v11] = *v10;
+        ++v10;
+      }
+      while ( v12 );
+      v8 = 0;
+      v45 = 0;
+      ms_exc.registration.TryLevel = -2;
+      goto LABEL_48;
+    }
+LABEL_5:
+    v8 = 0;
+    v45 = 0;
+    ms_exc.registration.TryLevel = -2;
+    goto LABEL_48;
+  }
+  sub_10026FD0(v9, 0, "Result/CheckType");
+  v13 = sub_100272F0(v3, "CheckType/InsideName");
+  sub_10026FD0(v2, v13, "Result/CheckType/InsideName");
+  v14 = sub_100272F0(v3, "CheckType/OutsideName");
+  sub_10026FD0(v2, v14, "Result/CheckType/OutsideName");
+  v15 = sub_100272F0(v3, "CheckType/Desc");
+  sub_10026FD0(v2, v15, "Result/CheckType/Desc");
+  v16 = sub_10026C80(v3, "CheckType/Option/Check/rule", v33);
+  v44 = v16;
+  if ( !v16 )
+  {
+    v4 = GlobalAlloc(0, 0x78u);
+    v46 = v4;
+    if ( !v4 )
+      goto LABEL_5;
+    v17 = (char *)sub_1002D180(&byte_10099874, ReturnedString, 0x200u);
+    v18 = (_BYTE *)v4 - v17;
+    do
+    {
+      v19 = *v17;
+      v17[v18] = *v17;
+      ++v17;
+    }
+    while ( v19 );
+    v8 = 0;
+    v45 = 0;
+    ms_exc.registration.TryLevel = -2;
+    goto LABEL_48;
+  }
+  lpMem = (LPCVOID)(sub_10026C10(v16, nullptr, 0) + 100);
+  v20 = (char *)calloc((size_t)lpMem, 1u);
+  v21 = v20;
+  if ( !v20 )
+  {
+    v4 = GlobalAlloc(0, 0x78u);
+    v46 = v4;
+    if ( !v4 )
+      goto LABEL_5;
+    v22 = (char *)sub_1002D180(&byte_10099884, ReturnedString, 0x200u);
+    v23 = (_BYTE *)v4 - v22;
+    do
+    {
+      v24 = *v22;
+      v22[v23] = *v22;
+      ++v22;
+    }
+    while ( v24 );
+    v8 = 0;
+    v45 = 0;
+    ms_exc.registration.TryLevel = -2;
+    goto LABEL_48;
+  }
+  strcpy(v20, "<rules>");
+  sub_10026C10(v44, v20 + 7, (size_t)lpMem - 100);
+  strcat(v21, "<rules>");
+  hMem = nullptr;
+  AsmRuleEngine((int)v21, (int)&hMem);
+  j___free_base(v21);
+  v8 = 0;
+  v45 = 0;
+  if ( hMem )
+  {
+    lpMem = (LPCVOID)sub_10026E80(hMem, "CustomCheck.cpp", "CustomCheck", 118);
+    if ( !lpMem )
+    {
+LABEL_41:
+      GlobalFree(hMem);
+      goto LABEL_42;
+    }
+    v44 = sub_100272F0(v3, "CheckType/Message_OK");
+    v38 = sub_100272F0(v3, "CheckType/Message_FAIL");
+    v39 = sub_100272F0(v3, "CheckType/Message_OK_en");
+    v40 = sub_100272F0(v3, "CheckType/Message_FAIL_en");
+    v25 = lpMem;
+    lpKeyName = (const CHAR *)sub_100272F0(lpMem, "results/result/Message");
+    v26 = (const char *)sub_100272F0(v25, "results/result/Result");
+    v27 = v26;
+    if ( v26 )
+    {
+      sub_10026FD0(v2, v26, "Result/CheckType/Result");
+      if ( v44 && v38 && v39 && v40 )
+      {
+        memset(String1, 0, sizeof(String1));
+        sub_1002D2B0((LPBYTE)String1, 64);
+        if ( !_stricmp(String1, "en") )
+        {
+          if ( !_stricmp(v27, "No") )
+          {
+            sub_10026FD0(v2, v40, "Result/CheckType/Message");
+          }
+          else if ( !_stricmp(v27, "Yes") )
+          {
+            sub_10026FD0(v2, v39, "Result/CheckType/Message");
+          }
+        }
+        else if ( !_stricmp(v27, "No") )
+        {
+          sub_10026FD0(v2, v38, "Result/CheckType/Message");
+        }
+        else if ( !_stricmp(v27, "Yes") )
+        {
+          sub_10026FD0(v2, v44, "Result/CheckType/Message");
+        }
+        goto LABEL_39;
+      }
+      if ( lpKeyName )
+      {
+        v34 = sub_1002D180(lpKeyName, ReturnedString, 0x200u);
+        sub_10026FD0(v2, v34, "Result/CheckType/Message");
+LABEL_39:
+        v8 = 1;
+        v45 = 1;
+      }
+    }
+    sub_10026B20(lpMem);
+    goto LABEL_41;
+  }
+LABEL_42:
+  if ( v8 )
+  {
+    v31 = sub_10026C10((int)v2, nullptr, 0);
+    v4 = GlobalAlloc(0, v31);
+    v46 = v4;
+    v35 = v31;
+    v2 = (const void *)v41;
+    sub_10026C10(v41, (char *)v4, v35);
+    ms_exc.registration.TryLevel = -2;
+    goto LABEL_48;
+  }
+  v4 = GlobalAlloc(0, 0x78u);
+  v46 = v4;
+  if ( !v4 )
+    goto LABEL_5;
+  v28 = (char *)sub_1002D180(&byte_1009996C, ReturnedString, 0x200u);
+  v29 = (_BYTE *)v4 - v28;
+  do
+  {
+    v30 = *v28;
+    v28[v29] = *v28;
+    ++v28;
+  }
+  while ( v30 );
+  v8 = 0;
+  v45 = 0;
+  ms_exc.registration.TryLevel = -2;
+LABEL_48:
+  if ( v37 )
+    sub_10026B20(v37);
+  if ( v2 )
+    sub_10026B20(v2);
+  if ( v4 )
+    *a2 = v4;
+  return v8;
+}
+
+
+==============================================================================
+// CustomRepair @ 0x100070c0
+int __stdcall CustomRepair(int a1, _DWORD *a2)
+{
+  HGLOBAL v2; // edi
+  const void *v3; // eax
+  const void *v4; // ebx
+  char *v5; // eax
+  int v6; // edx
+  char v7; // cl
+  int v8; // esi
+  HGLOBAL v9; // eax
+  int i; // esi
+  char *v11; // eax
+  char *v12; // esi
+  char *v13; // eax
+  int v14; // edx
+  char v15; // cl
+  char *v16; // eax
+  int v17; // edx
+  char v18; // cl
+  char *v19; // eax
+  int v20; // edx
+  char v21; // cl
+  char *Block; // [esp+10h] [ebp-23Ch]
+  int v24; // [esp+14h] [ebp-238h]
+  HGLOBAL hMem; // [esp+28h] [ebp-224h] BYREF
+  HGLOBAL v26; // [esp+2Ch] [ebp-220h]
+  CHAR ReturnedString[512]; // [esp+30h] [ebp-21Ch] BYREF
+  CPPEH_RECORD ms_exc; // [esp+234h] [ebp-18h]
+
+  v2 = nullptr;
+  v26 = nullptr;
+  memset(ReturnedString, 0, sizeof(ReturnedString));
+  ms_exc.registration.TryLevel = 0;
+  v3 = (const void *)sub_10026E80(a1, "CustomCheck.cpp", "CustomRepair", 219);
+  v4 = v3;
+  if ( v3 )
+  {
+    v9 = (HGLOBAL)sub_10026D00(v3, "CheckType/Option/Repair/rule");
+    hMem = v9;
+    for ( i = 1; ; ++i )
+    {
+      if ( i > (int)v9 )
+      {
+        v2 = GlobalAlloc(0, 0x78u);
+        v26 = v2;
+        if ( !v2 )
+          goto LABEL_5;
+        v19 = (char *)sub_1002D180(&byte_10099A24, ReturnedString, 0x200u);
+        v20 = (_BYTE *)v2 - v19;
+        do
+        {
+          v21 = *v19;
+          v19[v20] = *v19;
+          ++v19;
+        }
+        while ( v21 );
+        v8 = 0;
+        ms_exc.registration.TryLevel = -2;
+        goto LABEL_26;
+      }
+      if ( sub_10026C80(v4, "CheckType/Option/Repair/rule[%d]/if/then/function", i)
+        || sub_10026C80(v4, "CheckType/Option/Repair/rule[%d]/if/else/function", i) )
+      {
+        break;
+      }
+      v9 = hMem;
+    }
+    v24 = sub_10026C80(v4, "CheckType/Option/Repair/rule");
+    hMem = (HGLOBAL)(sub_10026C10(v24, nullptr, 0) + 100);
+    v11 = (char *)calloc((size_t)hMem, 1u);
+    v12 = v11;
+    Block = v11;
+    if ( !v11 )
+    {
+      v2 = GlobalAlloc(0, 0x78u);
+      v26 = v2;
+      if ( !v2 )
+        goto LABEL_5;
+      v13 = (char *)sub_1002D180(&byte_10099884, ReturnedString, 0x200u);
+      v14 = (_BYTE *)v2 - v13;
+      do
+      {
+        v15 = *v13;
+        v13[v14] = *v13;
+        ++v13;
+      }
+      while ( v15 );
+      v8 = 0;
+      ms_exc.registration.TryLevel = -2;
+      goto LABEL_26;
+    }
+    strcpy(v11, "<rules>");
+    sub_10026C10(v24, v11 + 7, (size_t)hMem - 100);
+    strcat(v12, "</rules>");
+    hMem = nullptr;
+    v8 = AsmRuleEngine((int)v12, (int)&hMem);
+    j___free_base(Block);
+    GlobalFree(hMem);
+    if ( v8 )
+      goto LABEL_6;
+    v2 = GlobalAlloc(0, 0x78u);
+    v26 = v2;
+    if ( v2 )
+    {
+      v16 = (char *)sub_1002D180(&byte_10099A54, ReturnedString, 0x200u);
+      v17 = (_BYTE *)v2 - v16;
+      do
+      {
+        v18 = *v16;
+        v16[v17] = *v16;
+        ++v16;
+      }
+      while ( v18 );
+      v8 = 0;
+      ms_exc.registration.TryLevel = -2;
+      goto LABEL_26;
+    }
+  }
+  else
+  {
+    v2 = GlobalAlloc(0, 0x78u);
+    v26 = v2;
+    if ( v2 )
+    {
+      v5 = (char *)sub_1002D180(&KeyName, ReturnedString, 0x200u);
+      v6 = (_BYTE *)v2 - v5;
+      do
+      {
+        v7 = *v5;
+        v5[v6] = *v5;
+        ++v5;
+      }
+      while ( v7 );
+    }
+  }
+LABEL_5:
+  v8 = 0;
+LABEL_6:
+  ms_exc.registration.TryLevel = -2;
+LABEL_26:
+  if ( v4 )
+    sub_10026B20(v4);
+  if ( v2 )
+    *a2 = v2;
+  return v8;
+}
+
+
+=== xrefs to LuaScript.cpp / RuleFunction.cpp ===
+PAT b'LuaScript.cpp' 0x10099d6c
+   xref from 0x1000c6a5 sub_1000C680
+   xref from 0x1000c6be sub_1000C680
+PAT b'RuleFunction.cpp' 0x10099f08
+   xref from 0x10011183 sub_10011110
+   xref from 0x1001173e sub_10011110
+   xref from 0x10012068 sub_10011F80
+   xref from 0x1001209e sub_10011F80
+   xref from 0x100120db sub_10011F80
+   xref from 0x10012146 sub_10011F80
+   xref from 0x10012258 sub_100121E0
+   xref from 0x100122a6 sub_100121E0
+   xref from 0x10013f7e sub_10013EE0
+   xref from 0x10013f9c sub_10013EE0
+   xref from 0x100140bc sub_10013EE0
+   xref from 0x100140e3 sub_10013EE0
+   xref from 0x10014217 sub_10013EE0
+   xref from 0x10014284 sub_10013EE0
+   xref from 0x1001457c sub_10013EE0
+   xref from 0x100145e9 sub_10013EE0
+   xref from 0x1001eeb0 sub_1001E590
+   xref from 0x1001eecc sub_1001E590
+   xref from 0x1001fd62 sub_1001FB70
+   xref from 0x1001fd8a sub_1001FB70
+   xref from 0x1001fe2c sub_1001FB70
+   xref from 0x1001fe4a sub_1001FB70
+   xref from 0x1001fe87 sub_1001FB70
+   xref from 0x1001fea5 sub_1001FB70
+   xref from 0x100204aa sub_1001FF40
+   xref from 0x100204c6 sub_1001FF40
+   xref from 0x1002064c sub_1001FF40
+   xref from 0x100206f4 sub_1001FF40
+   xref from 0x100212ca sub_10020810
+   xref from 0x100212ec sub_10020810
+   xref from 0x1002160d sub_10020810
+   xref from 0x1002162f sub_10020810
+   xref from 0x1002185d sub_10020810
+   xref from 0x1002187f sub_10020810
+   xref from 0x10021912 sub_10020810
+   xref from 0x10021942 sub_10020810
+   xref from 0x10021a84 sub_10020810
+   xref from 0x10021aa2 sub_10020810
+   xref from 0x10021bc4 sub_10020810
+   xref from 0x10021be2 sub_10020810
+   xref from 0x10021d66 sub_10020810
+   xref from 0x10021d84 sub_10020810
+   xref from 0x10021e53 sub_10020810
+   xref from 0x10021e7d sub_10020810
+   xref from 0x10021f05 sub_10020810
+   xref from 0x10021f2f sub_10020810
+   xref from 0x10021fe2 sub_10020810
+   xref from 0x10022000 sub_10020810
+   xref from 0x100220b2 sub_10020810
+   xref from 0x100220d0 sub_10020810
+   xref from 0x10022172 sub_10020810
+   xref from 0x10022190 sub_10020810
+   xref from 0x10022240 sub_10020810
+   xref from 0x1002226a sub_10020810
+   xref from 0x10022e61 sub_10022330
+   xref from 0x10022eb4 sub_10022330
+PAT b'AsmLib' 0x10099dcc
+   xref from 0x1000335e sub_100032D0
+PAT b'RuleLib' 0x100994c8
+   xref from 0x100033ba sub_100032D0

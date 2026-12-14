@@ -1,0 +1,522 @@
+# Send Svr Packet / GetWebProtocolConfig   samples=430
+
+--- 2025-08-12 14:46:31.492 [IsaManage.dll] type=AgtReqstSvr serial=259637 len=288
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>5986</UserID>
+	<Token>f4f9b8387658559a604732209a1c9d71</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-08-12 14:46:36.962 [IsaManage.dll] type=AgtReqstSvr serial=263989 len=288
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>5986</UserID>
+	<Token>f4f9b8387658559a604732209a1c9d71</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-23 12:01:33.290 [IsaManage.dll] type=AgtReqstSvr serial=6841996 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-23 12:01:38.697 [IsaManage.dll] type=AgtReqstSvr serial=6844847 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-23 23:12:15.893 [IsaManage.dll] type=AgtReqstSvr serial=42042 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-24 07:47:52.228 [IsaManage.dll] type=AgtReqstSvr serial=42298 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-24 10:08:52.162 [IsaManage.dll] type=AgtReqstSvr serial=41199 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-24 11:19:45.736 [IsaManage.dll] type=AgtReqstSvr serial=4288637 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-24 11:19:46.785 [IsaManage.dll] type=AgtReqstSvr serial=4293680 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-24 13:55:34.198 [IsaManage.dll] type=AgtReqstSvr serial=43495 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-24 15:00:29.344 [IsaManage.dll] type=AgtReqstSvr serial=3928251 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-24 15:00:30.268 [IsaManage.dll] type=AgtReqstSvr serial=3930173 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-25 07:42:14.338 [IsaManage.dll] type=AgtReqstSvr serial=44459 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-25 11:07:03.781 [IsaManage.dll] type=AgtReqstSvr serial=38528 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-25 14:48:51.183 [IsaManage.dll] type=AgtReqstSvr serial=44559 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-26 07:49:19.929 [IsaManage.dll] type=AgtReqstSvr serial=46281 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-26 15:47:04.371 [IsaManage.dll] type=AgtReqstSvr serial=39418 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-31 07:42:54.005 [IsaManage.dll] type=AgtReqstSvr serial=45367 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-31 10:12:34.572 [IsaManage.dll] type=AgtReqstSvr serial=45786 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-31 13:56:27.787 [IsaManage.dll] type=AgtReqstSvr serial=44888 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2026-01-03 12:28:41.850 [IsaManage.dll] type=AgtReqstSvr serial=39823 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2026-01-04 07:48:55.844 [IsaManage.dll] type=AgtReqstSvr serial=43495 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2026-01-04 15:44:27.778 [IsaManage.dll] type=AgtReqstSvr serial=34689 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2026-01-05 07:46:06.127 [IsaManage.dll] type=AgtReqstSvr serial=47032 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2026-01-05 10:09:19.468 [IsaManage.dll] type=AgtReqstSvr serial=42544 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2026-01-05 13:56:03.900 [IsaManage.dll] type=AgtReqstSvr serial=44050 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2026-01-05 15:44:24.621 [IsaManage.dll] type=AgtReqstSvr serial=38724 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2026-01-06 07:48:07.332 [IsaManage.dll] type=AgtReqstSvr serial=43955 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2026-01-06 09:50:50.162 [IsaManage.dll] type=AgtReqstSvr serial=7403363 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2026-01-06 10:08:54.037 [IsaManage.dll] type=AgtReqstSvr serial=43486 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2026-01-06 13:56:20.164 [IsaManage.dll] type=AgtReqstSvr serial=45251 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2026-01-06 17:23:22.906 [IsaManage.dll] type=AgtReqstSvr serial=44034 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2026-01-06 18:44:13.839 [IsaManage.dll] type=AgtReqstSvr serial=4894367 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2026-01-06 18:44:14.711 [IsaManage.dll] type=AgtReqstSvr serial=4891998 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2026-01-07 07:47:33.969 [IsaManage.dll] type=AgtReqstSvr serial=46784 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2026-01-07 12:00:11.757 [IsaManage.dll] type=AgtReqstSvr serial=58261 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2026-01-07 16:00:55.788 [IsaManage.dll] type=AgtReqstSvr serial=14499592 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2026-01-07 16:00:56.769 [IsaManage.dll] type=AgtReqstSvr serial=14505297 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2026-01-08 07:50:40.785 [IsaManage.dll] type=AgtReqstSvr serial=47948 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2026-01-08 11:07:07.209 [IsaManage.dll] type=AgtReqstSvr serial=40610 len=290
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44674</UserID>
+	<Token>ac60484df64bc0f5b3a5dbe9eb138f04</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+

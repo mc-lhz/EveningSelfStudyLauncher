@@ -1,0 +1,322 @@
+# Recv Svr Packet / ReportHardware   samples=98
+
+--- 2025-08-12 14:45:42.960 [IsaManage.dll] type=SvrReplyAgt serial=180069 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2025-12-08 20:38:29.926 [IsaManage.dll] type=SvrReplyAgt serial=208192 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2025-12-09 11:04:28.351 [IsaManage.dll] type=SvrReplyAgt serial=4079631 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2025-12-10 08:44:18.708 [IsaManage.dll] type=SvrReplyAgt serial=3474228 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2025-12-11 09:58:37.794 [IsaManage.dll] type=SvrReplyAgt serial=238262 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2025-12-12 08:27:41.568 [IsaManage.dll] type=SvrReplyAgt serial=2396280 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2025-12-15 09:06:56.578 [IsaManage.dll] type=SvrReplyAgt serial=4794487 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2025-12-16 11:19:10.534 [IsaManage.dll] type=SvrReplyAgt serial=13791581 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2025-12-18 09:10:38.508 [IsaManage.dll] type=SvrReplyAgt serial=4855556 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2025-12-19 08:54:56.911 [IsaManage.dll] type=SvrReplyAgt serial=4189963 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2025-12-22 10:17:05.732 [IsaManage.dll] type=SvrReplyAgt serial=533664 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2025-12-23 08:37:59.405 [IsaManage.dll] type=SvrReplyAgt serial=3056956 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2025-12-24 11:26:13.204 [IsaManage.dll] type=SvrReplyAgt serial=4685638 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2025-12-25 15:55:32.254 [IsaManage.dll] type=SvrReplyAgt serial=4015113 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2025-12-26 09:47:01.764 [IsaManage.dll] type=SvrReplyAgt serial=7077135 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2025-12-31 10:14:15.038 [IsaManage.dll] type=SvrReplyAgt serial=140618 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2026-01-04 11:21:40.440 [IsaManage.dll] type=SvrReplyAgt serial=12776366 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2026-01-05 11:12:01.405 [IsaManage.dll] type=SvrReplyAgt serial=3777501 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2026-01-06 11:25:36.059 [IsaManage.dll] type=SvrReplyAgt serial=4616484 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2026-01-07 11:28:18.073 [IsaManage.dll] type=SvrReplyAgt serial=13288677 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2026-01-08 09:38:51.217 [IsaManage.dll] type=SvrReplyAgt serial=6512286 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2026-01-12 11:13:25.661 [IsaManage.dll] type=SvrReplyAgt serial=3659735 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2026-01-13 14:17:41.249 [IsaManage.dll] type=SvrReplyAgt serial=1318445 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2026-01-14 07:50:05.602 [IsaManage.dll] type=SvrReplyAgt serial=142656 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2026-01-15 14:32:55.393 [IsaManage.dll] type=SvrReplyAgt serial=2098942 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2026-01-16 10:42:56.367 [IsaManage.dll] type=SvrReplyAgt serial=10381749 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2026-01-19 09:26:04.769 [IsaManage.dll] type=SvrReplyAgt serial=5880958 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2026-01-20 08:13:16.614 [IsaManage.dll] type=SvrReplyAgt serial=1559731 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2026-01-21 11:16:01.625 [IsaManage.dll] type=SvrReplyAgt serial=3779010 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2026-01-22 10:36:06.636 [IsaManage.dll] type=SvrReplyAgt serial=1437584 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2026-01-23 10:23:42.114 [IsaManage.dll] type=SvrReplyAgt serial=9300689 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2026-01-26 09:16:27.426 [IsaManage.dll] type=SvrReplyAgt serial=5221278 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2026-01-27 15:32:10.352 [IsaManage.dll] type=SvrReplyAgt serial=5759110 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2026-01-28 15:03:47.287 [IsaManage.dll] type=SvrReplyAgt serial=4016303 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2026-01-29 14:05:08.199 [IsaManage.dll] type=SvrReplyAgt serial=539837 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2026-02-04 07:55:43.252 [IsaManage.dll] type=SvrReplyAgt serial=181716 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2026-02-04 16:00:07.935 [IsaManage.dll] type=SvrReplyAgt serial=7372506 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2026-02-05 10:30:23.033 [IsaManage.dll] type=SvrReplyAgt serial=9538882 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2026-08-07 15:14:03.883 [IsaManage.dll] type=SvrReplyAgt serial=165871 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+
+--- 2026-09-02 12:28:55.524 [IsaManage.dll] type=SvrReplyAgt serial=127871 len=166
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportHardware</TradeCode>
+	<AgentID>78709</AgentID>
+</ASM>
+

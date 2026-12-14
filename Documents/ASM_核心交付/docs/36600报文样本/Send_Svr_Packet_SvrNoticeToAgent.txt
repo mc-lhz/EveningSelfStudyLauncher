@@ -1,0 +1,171 @@
+# Send Svr Packet / SvrNoticeToAgent   samples=13
+
+--- 2025-08-12 14:48:33.586 [IsaManage.dll] type=AgtReplySvr serial=266045 len=252
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2026-01-22 08:19:53.048 [IsaManage.dll] type=AgtReplySvr serial=588081 len=252
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2026-01-22 08:22:21.162 [IsaManage.dll] type=AgtReplySvr serial=683269 len=252
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2026-09-09 10:15:56.839 [IsaManage.dll] type=AgtReplySvr serial=283941 len=283
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44576</UserID>
+	<Token>bf738f745876cde3a18660adc42b1d19</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2026-09-09 10:18:42.530 [IsaManage.dll] type=AgtReplySvr serial=962978 len=283
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>44576</UserID>
+	<Token>bf738f745876cde3a18660adc42b1d19</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2026-09-23 16:07:56.946 [IsaManage.dll] type=AgtReplySvr serial=328695 len=252
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2026-09-23 16:08:49.931 [IsaManage.dll] type=AgtReplySvr serial=324592 len=252
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2026-09-23 16:11:10.994 [IsaManage.dll] type=AgtReplySvr serial=369378 len=252
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2026-09-24 11:22:04.410 [IsaManage.dll] type=AgtReplySvr serial=855848 len=252
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2026-09-24 11:24:24.009 [IsaManage.dll] type=AgtReplySvr serial=469948 len=252
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2026-10-14 16:40:29.430 [IsaManage.dll] type=AgtReplySvr serial=755955 len=252
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2026-10-14 16:40:59.195 [IsaManage.dll] type=AgtReplySvr serial=536943 len=252
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2026-10-14 16:43:16.289 [IsaManage.dll] type=AgtReplySvr serial=641956 len=252
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+

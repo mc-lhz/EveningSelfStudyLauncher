@@ -1,0 +1,362 @@
+# Recv Svr Packet / ReportTracertRouteInfo   samples=990
+
+--- 2025-08-12 14:44:17.551 [IsaManage.dll] type=SvrReplyAgt serial=50637 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-08-12 14:44:22.931 [IsaManage.dll] type=SvrReplyAgt serial=56043 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-08-12 14:46:19.045 [IsaManage.dll] type=SvrReplyAgt serial=172652 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-08 20:35:11.013 [IsaManage.dll] type=SvrReplyAgt serial=36650 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-08 20:35:15.452 [IsaManage.dll] type=SvrReplyAgt serial=41119 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-09 07:47:50.599 [IsaManage.dll] type=SvrReplyAgt serial=37503 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-09 07:50:03.649 [IsaManage.dll] type=SvrReplyAgt serial=170534 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-09 09:56:37.603 [IsaManage.dll] type=SvrReplyAgt serial=32584 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-09 09:56:43.286 [IsaManage.dll] type=SvrReplyAgt serial=38256 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-09 09:58:56.324 [IsaManage.dll] type=SvrReplyAgt serial=171334 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-09 13:55:53.905 [IsaManage.dll] type=SvrReplyAgt serial=31506 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-09 13:56:00.258 [IsaManage.dll] type=SvrReplyAgt serial=37928 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-09 13:58:09.467 [IsaManage.dll] type=SvrReplyAgt serial=167115 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-09 13:58:21.137 [IsaManage.dll] type=SvrReplyAgt serial=178818 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-10 07:46:28.391 [IsaManage.dll] type=SvrReplyAgt serial=23691 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-10 07:46:33.657 [IsaManage.dll] type=SvrReplyAgt serial=28910 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-10 07:49:34.146 [IsaManage.dll] type=SvrReplyAgt serial=209426 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-10 10:45:12.347 [IsaManage.dll] type=SvrReplyAgt serial=10747597 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-10 13:55:15.830 [IsaManage.dll] type=SvrReplyAgt serial=33289 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-10 13:55:20.593 [IsaManage.dll] type=SvrReplyAgt serial=38008 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-10 13:57:32.332 [IsaManage.dll] type=SvrReplyAgt serial=169758 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-11 07:49:15.845 [IsaManage.dll] type=SvrReplyAgt serial=31273 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-11 07:49:19.590 [IsaManage.dll] type=SvrReplyAgt serial=35007 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-11 07:51:35.633 [IsaManage.dll] type=SvrReplyAgt serial=171039 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-11 09:54:53.539 [IsaManage.dll] type=SvrReplyAgt serial=36737 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-11 09:56:20.494 [IsaManage.dll] type=SvrReplyAgt serial=123690 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-11 09:56:32.153 [IsaManage.dll] type=SvrReplyAgt serial=135394 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-11 10:17:24.121 [IsaManage.dll] type=SvrReplyAgt serial=33682 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-11 10:17:27.306 [IsaManage.dll] type=SvrReplyAgt serial=36885 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-11 10:18:20.898 [IsaManage.dll] type=SvrReplyAgt serial=90448 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-11 10:18:32.121 [IsaManage.dll] type=SvrReplyAgt serial=101619 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-11 14:48:35.091 [IsaManage.dll] type=SvrReplyAgt serial=34163 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-11 14:48:40.056 [IsaManage.dll] type=SvrReplyAgt serial=39163 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-11 14:50:51.810 [IsaManage.dll] type=SvrReplyAgt serial=170866 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-12 07:47:52.217 [IsaManage.dll] type=SvrReplyAgt serial=33280 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-12 07:47:57.003 [IsaManage.dll] type=SvrReplyAgt serial=38077 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-12 07:50:08.957 [IsaManage.dll] type=SvrReplyAgt serial=169999 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-12 15:22:55.217 [IsaManage.dll] type=SvrReplyAgt serial=34381 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-12 15:22:58.761 [IsaManage.dll] type=SvrReplyAgt serial=37943 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-12 15:25:10.110 [IsaManage.dll] type=SvrReplyAgt serial=169303 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</ASM>
+

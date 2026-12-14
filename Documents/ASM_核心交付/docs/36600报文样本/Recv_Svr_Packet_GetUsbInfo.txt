@@ -1,0 +1,362 @@
+# Recv Svr Packet / GetUsbInfo   samples=243
+
+--- 2026-09-03 11:11:31.386 [IsaManage.dll] type=SvrReplyAgt serial=11816220 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-03 11:11:31.574 [IsaManage.dll] type=SvrReplyAgt serial=11816377 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-03 11:11:31.829 [IsaManage.dll] type=SvrReplyAgt serial=11816610 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-03 11:11:32.015 [IsaManage.dll] type=SvrReplyAgt serial=11816798 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-03 11:11:34.478 [IsaManage.dll] type=SvrReplyAgt serial=11819374 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-04 10:14:08.429 [IsaManage.dll] type=SvrReplyAgt serial=8918663 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-04 10:14:08.550 [IsaManage.dll] type=SvrReplyAgt serial=8918819 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-04 10:14:08.738 [IsaManage.dll] type=SvrReplyAgt serial=8923983 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-04 10:14:08.924 [IsaManage.dll] type=SvrReplyAgt serial=8924124 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-04 10:14:11.506 [IsaManage.dll] type=SvrReplyAgt serial=8921389 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-07 14:50:07.191 [IsaManage.dll] type=SvrReplyAgt serial=3053580 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-07 14:50:07.379 [IsaManage.dll] type=SvrReplyAgt serial=3053721 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-07 14:50:07.631 [IsaManage.dll] type=SvrReplyAgt serial=3051811 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-07 14:50:07.819 [IsaManage.dll] type=SvrReplyAgt serial=3052015 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-07 14:50:11.235 [IsaManage.dll] type=SvrReplyAgt serial=3056547 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-07 14:59:52.703 [IsaManage.dll] type=SvrReplyAgt serial=3638000 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-08 15:45:47.965 [IsaManage.dll] type=SvrReplyAgt serial=6731626 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-08 15:45:48.134 [IsaManage.dll] type=SvrReplyAgt serial=6731767 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-08 15:45:48.366 [IsaManage.dll] type=SvrReplyAgt serial=6740493 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-08 15:45:48.551 [IsaManage.dll] type=SvrReplyAgt serial=6740681 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-08 15:45:51.973 [IsaManage.dll] type=SvrReplyAgt serial=6742858 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-08 15:54:12.621 [IsaManage.dll] type=SvrReplyAgt serial=7243483 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-11 10:13:53.000 [IsaManage.dll] type=SvrReplyAgt serial=9006277 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-11 10:13:53.180 [IsaManage.dll] type=SvrReplyAgt serial=9006418 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-11 10:13:53.372 [IsaManage.dll] type=SvrReplyAgt serial=9002357 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-11 10:13:53.556 [IsaManage.dll] type=SvrReplyAgt serial=9002513 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-11 10:13:56.956 [IsaManage.dll] type=SvrReplyAgt serial=9010318 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-11 10:44:23.472 [IsaManage.dll] type=SvrReplyAgt serial=10836803 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-14 14:52:41.990 [IsaManage.dll] type=SvrReplyAgt serial=3443174 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-14 14:52:42.177 [IsaManage.dll] type=SvrReplyAgt serial=3443330 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-14 14:52:42.367 [IsaManage.dll] type=SvrReplyAgt serial=3441904 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-14 14:52:42.556 [IsaManage.dll] type=SvrReplyAgt serial=3442045 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-14 14:52:45.968 [IsaManage.dll] type=SvrReplyAgt serial=3447306 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-14 14:55:55.129 [IsaManage.dll] type=SvrReplyAgt serial=3636478 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-15 14:00:06.028 [IsaManage.dll] type=SvrReplyAgt serial=31728 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-17 11:10:18.349 [IsaManage.dll] type=SvrReplyAgt serial=12626465 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-17 11:10:18.536 [IsaManage.dll] type=SvrReplyAgt serial=12626637 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-17 11:10:18.789 [IsaManage.dll] type=SvrReplyAgt serial=12629807 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-17 11:10:18.979 [IsaManage.dll] type=SvrReplyAgt serial=12629995 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+
+--- 2026-09-17 11:10:21.565 [IsaManage.dll] type=SvrReplyAgt serial=12629651 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</ASM>
+

@@ -1,0 +1,1396 @@
+=== IsaManage.dll : 10 targets ===
+
+==============================================================================
+// IsiSendEx  0x100175c0  (log function name)
+// range 0x100175c0 - 0x10017771  size=433
+int __cdecl IsiSendEx(const char *a1, int a2, _DWORD *a3, int a4, int a5)
+{
+  DWORD CurrentThreadId; // edi
+  int v7; // edi
+  LPVOID *p_lpMem; // eax
+  int v9; // esi
+  _DWORD *v10; // ecx
+  const void *v11; // esi
+  const char *v12; // eax
+  int v13; // [esp-40h] [ebp-48h]
+  int v14; // [esp-18h] [ebp-20h]
+  LPVOID lpMem; // [esp+4h] [ebp-4h] BYREF
+
+  lpMem = nullptr;
+  if ( a4 && !sub_1002C550("SvrOnline") )
+  {
+    sub_10037B20(
+      1,
+      "If_Packet.c",
+      (int)"IsiSendEx",
+      68,
+      (int)"[IsiSend] Send Packet TradeCode:[%s] error, it's Offline now, can't send online data!",
+      (int)a1);
+    sub_100380F0(
+      1,
+      "If_Packet.c",
+      "IsiSendEx",
+      68,
+      "[IsiSend] Send Packet TradeCode:[%s] error, it's Offline now, can't send online data!",
+      a1);
+    return 0;
+  }
+  CurrentThreadId = GetCurrentThreadId();
+  v7 = GetTickCount() + CurrentThreadId;
+  Sleep(0x32u);
+  if ( a4 && a3 )
+    p_lpMem = &lpMem;
+  else
+    p_lpMem = nullptr;
+  v9 = sub_10028650((int)a1, v7, a2, a4, (int)p_lpMem, a5);
+  if ( !v9 )
+  {
+    sub_10037B20(
+      1,
+      "If_Packet.c",
+      (int)"IsiSendEx",
+      79,
+      (int)"[IsiSend] Send Packet TradeCode:[%s] Serial:[%u] fail...",
+      (int)a1);
+    sub_100380F0(1, "If_Packet.c", "IsiSendEx", 79, "[IsiSend] Send Packet TradeCode:[%s] Serial:[%u] fail...", a1, v7);
+    return 0;
+  }
+  v10 = lpMem;
+  if ( lpMem )
+  {
+    if ( !*(_DWORD *)lpMem )
+    {
+      v11 = (const void *)sub_1002FE60(*((_DWORD *)lpMem + 28), "If_Packet.c", "IsiSendEx", 85);
+      sub_100304E0(v11, "Reply/Msg", v14);
+      sub_10037B20(
+        1,
+        "If_Packet.c",
+        (int)"IsiSendEx",
+        87,
+        (int)"[IsiSend] Send Packet TradeCode:[%s] Serial:[%u] fail = [%s]...",
+        (int)a1);
+      v12 = (const char *)sub_100304E0(v11, "Reply/Msg", v13);
+      sub_100380F0(
+        1,
+        "If_Packet.c",
+        "IsiSendEx",
+        87,
+        "[IsiSend] Send Packet TradeCode:[%s] Serial:[%u] fail = [%s]...",
+        a1,
+        v7,
+        v12);
+      sub_1002FA00(v11);
+      sub_1002AFA0(lpMem);
+      return 0;
+    }
+    *a3 = *((_DWORD *)lpMem + 38);
+    v10[38] = 0;
+    sub_1002AFA0(lpMem);
+  }
+  return v9;
+}
+
+
+==============================================================================
+// StartSvrConnect  0x10017e70  (log function name)
+// range 0x10017e70 - 0x10018467  size=1527
+LPCVOID __usercall IsiNotifyReconnectToSvr@<eax>(int a1@<edi>, _DWORD *a2)
+{
+  bool v2; // zf
+  int v3; // eax
+  int v4; // esi
+  int v5; // eax
+  int v6; // ecx
+  int Db_l; // eax
+  int v8; // eax
+  int v9; // ecx
+  LPVOID *v11; // eax
+  DWORD TickCount; // eax
+  int v13; // eax
+  int v14; // edi
+  const char *v15; // ebx
+  LPCVOID v16; // edi
+  const void *v17; // esi
+  const void *v18; // eax
+  const void *v19; // esi
+  int v20; // [esp-1Ch] [ebp-57Ch]
+  int v21; // [esp-14h] [ebp-574h]
+  int v22; // [esp-10h] [ebp-570h]
+  int v23; // [esp-Ch] [ebp-56Ch]
+  int v24; // [esp-Ch] [ebp-56Ch]
+  const char *v25; // [esp+4h] [ebp-55Ch]
+  int String1; // [esp+8h] [ebp-558h]
+  char *String1a; // [esp+8h] [ebp-558h]
+  LPCVOID lpMem; // [esp+Ch] [ebp-554h] BYREF
+  LPVOID v29; // [esp+10h] [ebp-550h] BYREF
+  char Buffer[1024]; // [esp+14h] [ebp-54Ch] BYREF
+  int v31[67]; // [esp+414h] [ebp-14Ch] BYREF
+  CHAR AddressString[16]; // [esp+520h] [ebp-40h] BYREF
+  __int128 v33; // [esp+530h] [ebp-30h]
+  __int64 v34; // [esp+540h] [ebp-20h]
+  char ArgList[16]; // [esp+548h] [ebp-18h] BYREF
+
+  v23 = a1;
+  *(_OWORD *)ArgList = 0;
+  *(_OWORD *)AddressString = 0;
+  v33 = 0;
+  v34 = 0;
+  memset(v31, 0, 0x104u);
+  lpMem = nullptr;
+  qword_10096ED0 = 0;
+  *(_OWORD *)xmmword_10096ED8 = 0;
+  *(_OWORD *)xmmword_10096D78 = 0;
+  *(_OWORD *)xmmword_10096EB0 = 0;
+  xmmword_10096EC0 = 0;
+  *(_OWORD *)xmmword_10096D88 = 0;
+  xmmword_10096D98 = 0;
+  qword_10096DA8 = 0;
+  v2 = IsiReadDb_l(0, "UseEx") == 1;
+  v29 = (LPVOID)v2;
+  if ( v2 )
+  {
+    IsiGetServerIPv4Ex(ArgList, 16);
+    IsiGetServerIPv6Ex(AddressString, 40);
+    Db_l = IsiReadDb_l(0, "ServerPortEx");
+    v4 = Db_l;
+    if ( Db_l <= 0 || Db_l > 0xFFFF )
+      v4 = 37527;
+    IsiReadDb_s((int)&::AddressString, (char)"WebProtocolEx", (int)v31, 260);
+    v8 = IsiReadDb_l(0, "WebPortEx");
+    if ( v8 <= 0 || v8 > 0xFFFF )
+      sub_10056BD1(v9, (int)"443");
+    IsiReadDb_l(0, "SPAPortEx");
+  }
+  else
+  {
+    IsiGetServerIPv4In(ArgList, 16);
+    IsiGetServerIPv6In(AddressString, 40);
+    v3 = IsiReadDb_l(0, "ServerPortIn");
+    v4 = v3;
+    if ( v3 <= 0 || v3 > 0xFFFF )
+      v4 = 37527;
+    IsiReadDb_s((int)&::AddressString, (char)"WebProtocolIn", (int)v31, 260);
+    v5 = IsiReadDb_l(0, "WebPortIn");
+    if ( v5 <= 0 || v5 > 0xFFFF )
+      sub_10056BD1(v6, (int)"443");
+    IsiReadDb_l(0, "SPAPortIn");
+  }
+  if ( !sub_10034420(ArgList) && !sub_10034500(AddressString) )
+  {
+    sub_10037B20(
+      1,
+      "If_Packet.c",
+      (int)"IsiNotifyReconnectToSvr",
+      418,
+      (int)"[Network] ServerIPv4:[%s] ServerIPv6:[%s] Server IP is incorrect!",
+      (int)ArgList);
+    sub_100380F0(
+      1,
+      "If_Packet.c",
+      "IsiNotifyReconnectToSvr",
+      418,
+      "[Network] ServerIPv4:[%s] ServerIPv6:[%s] Server IP is incorrect!",
+      ArgList,
+      AddressString);
+    return nullptr;
+  }
+  sub_10037B20(
+    3,
+    "If_Packet.c",
+    (int)"IsiNotifyReconnectToSvr",
+    422,
+    (int)"[Network] Get Server Default Connect Address: [%s:%u] or [%s]:%u UseEx:[%d]",
+    (int)ArgList);
+  sub_100380F0(
+    3,
+    "If_Packet.c",
+    "IsiNotifyReconnectToSvr",
+    422,
+    "[Network] Get Server Default Connect Address: [%s:%u] or [%s]:%u UseEx:[%d]",
+    ArgList,
+    v4,
+    AddressString,
+    v4,
+    v29);
+  memset(Buffer, 0, sizeof(Buffer));
+  v29 = nullptr;
+  if ( sub_10038D70(ArgList)
+    || sub_100385D0(ArgList)
+    || sub_10038D90(AddressString)
+    || (String1 = 0, sub_10038640(AddressString)) )
+  {
+    String1 = 1;
+  }
+  sub_10035AF0(HKEY_LOCAL_MACHINE, "SOFTWARE\\ISA", (HKEY)&stru_1008203C);
+  sub_100065C0(
+    Buffer,
+    0x400u,
+    "<Request><IPv4>%s</IPv4><IPv6>%s</IPv6><Priority>IPv4</Priority><Port>%u</Port><WebProtocol>%s</WebProtocol><WebPort"
+    ">%d</WebPort><SPAPort>%d</SPAPort><ForceUseIPv6>%d</ForceUseIPv6></Request>",
+    (char)ArgList);
+  v11 = &v29;
+  if ( !String1 )
+    v11 = nullptr;
+  v22 = (int)v11;
+  TickCount = GetTickCount();
+  sub_10028400(
+    TickCount,
+    (int)"_IsaCtrlCmd",
+    (int)"<Head><Command>NotifyReconnectToSvr</Command></Head>",
+    (int)Buffer,
+    0,
+    v22);
+  if ( !v29 )
+    return nullptr;
+  v13 = sub_1002FE60(*((_DWORD *)v29 + 28), "If_Packet.c", "IsiNotifyReconnectToSvr", 446);
+  v14 = v13;
+  if ( v13 )
+  {
+    String1a = (char *)sub_100304E0(v13, "Reply/Result", v23);
+    v15 = (const char *)sub_100304E0(v14, "Reply/Msg", v21);
+    v25 = (const char *)sub_100304E0(v14, "Reply/IP", v20);
+    if ( String1a && v15 )
+    {
+      if ( !_stricmp(String1a, "True") )
+      {
+        sub_10037B20(
+          3,
+          "If_Packet.c",
+          (int)"IsiNotifyReconnectToSvr",
+          456,
+          (int)"[Network] Connect to Svr:[%s]:%u successful",
+          (int)v25);
+        sub_100380F0(
+          3,
+          "If_Packet.c",
+          "IsiNotifyReconnectToSvr",
+          456,
+          "[Network] Connect to Svr:[%s]:%u successful",
+          v25,
+          v4);
+        lpMem = (LPCVOID)1;
+      }
+      else
+      {
+        sub_10037B20(
+          1,
+          "If_Packet.c",
+          (int)"IsiNotifyReconnectToSvr",
+          461,
+          (int)"[Network] Connect to Svr:[%s/%s]:%u fail = [%s]",
+          (int)ArgList);
+        sub_100380F0(
+          1,
+          "If_Packet.c",
+          "IsiNotifyReconnectToSvr",
+          461,
+          "[Network] Connect to Svr:[%s/%s]:%u fail = [%s]",
+          ArgList,
+          AddressString,
+          v4,
+          v15);
+      }
+    }
+    if ( a2 )
+      *a2 = v14;
+  }
+  sub_1002AFA0(v29);
+  v16 = lpMem;
+  if ( lpMem )
+  {
+    lpMem = nullptr;
+    v17 = (const void *)IsiBuildXmlPacket("HeartTest");
+    IsiSendEx("HeartTest", (int)v17, &lpMem, 1, 3000);
+    if ( v17 )
+      sub_1002FA00(v17);
+    if ( lpMem )
+      sub_1002FA00(lpMem);
+    v18 = (const void *)sub_100303D0("Head", 0, "If_Packet.c", "IsiBuildRequestWebHead", 116);
+    v19 = v18;
+    if ( v18 )
+    {
+      sub_1002FFB0(v18, "AgtReqstAui", "Head/TradeCode", v23);
+      sub_1002FFB0(v19, "SwitchNetwork", "Head/WhatToDo", v24);
+      IsiSendWebPacket(v19, 0, 0);
+      sub_1002FA00(v19);
+      return v16;
+    }
+  }
+  return v16;
+}
+
+
+==============================================================================
+// IsiGetSvrConnInfo  0x10017a10  (log function name)
+// range 0x10017a10 - 0x10017bc8  size=440
+int __usercall IsiGetSvrConnInfo@<eax>(int a1@<ebx>, int a2@<esi>, int a3, _WORD *a4, int a5, _WORD *a6)
+{
+  int v6; // edi
+  DWORD TickCount; // eax
+  const void *v8; // eax
+  const void *v9; // esi
+  const char *v10; // eax
+  const char *v11; // ebx
+  int v12; // eax
+  __int16 v13; // cx
+  char *v14; // ecx
+  int v15; // edx
+  char v16; // al
+  const char *v17; // ecx
+  char v18; // al
+  int v20; // [esp-20h] [ebp-34h]
+  int v21; // [esp-18h] [ebp-2Ch]
+  int v22; // [esp-10h] [ebp-24h]
+  LPVOID lpMem; // [esp+4h] [ebp-10h] BYREF
+  int v25; // [esp+8h] [ebp-Ch]
+  int v26; // [esp+Ch] [ebp-8h]
+  int v27; // [esp+10h] [ebp-4h]
+
+  lpMem = nullptr;
+  v6 = 0;
+  TickCount = GetTickCount();
+  sub_10028400(TickCount, (int)"_IsaCtrlCmd", (int)"<Head><Command>GetSvrConnInfo</Command></Head>", 0, 0, (int)&lpMem);
+  if ( lpMem )
+  {
+    v8 = (const void *)sub_1002FE60(*((_DWORD *)lpMem + 28), "If_Packet.c", "IsiGetSvrConnInfo", 253);
+    v9 = v8;
+    if ( v8 )
+    {
+      v10 = (const char *)sub_100304E0(v8, "Reply/Result", a2);
+      if ( v10 )
+      {
+        if ( !_stricmp(v10, "True") )
+        {
+          v26 = sub_100304E0(v9, "Reply/LocalIP", a1);
+          v11 = (const char *)sub_100304E0(v9, "Reply/ServerIP", v22);
+          v27 = sub_10030580(v9, "Reply/LocalPort", v21);
+          v12 = sub_10030580(v9, "Reply/ServerPort", v20);
+          v25 = v12;
+          if ( v26 )
+          {
+            if ( v11 )
+            {
+              v13 = v27;
+              if ( v27 != -1 && v12 != -1 )
+              {
+                if ( a3 )
+                {
+                  v14 = (char *)v26;
+                  v15 = a3 - v26;
+                  do
+                  {
+                    v16 = *v14++;
+                    v14[v15 - 1] = v16;
+                  }
+                  while ( v16 );
+                  v13 = v27;
+                }
+                if ( a4 )
+                  *a4 = v13;
+                if ( a5 )
+                {
+                  v17 = v11;
+                  do
+                  {
+                    v18 = *v17++;
+                    v17[a5 - (_DWORD)v11 - 1] = v18;
+                  }
+                  while ( v18 );
+                }
+                if ( a6 )
+                  *a6 = v25;
+                v6 = 1;
+                sub_10037B20(
+                  3,
+                  "If_Packet.c",
+                  (int)"IsiGetSvrConnInfo",
+                  281,
+                  (int)"[IsiIsOnline] Get Svr Connect Info Local:[%s:%u] Server:[%s:%u]",
+                  v26);
+                sub_100380F0(
+                  3,
+                  "If_Packet.c",
+                  "IsiGetSvrConnInfo",
+                  281,
+                  "[IsiIsOnline] Get Svr Connect Info Local:[%s:%u] Server:[%s:%u]",
+                  (const char *)v26,
+                  v27,
+                  v11,
+                  v25);
+              }
+            }
+          }
+        }
+      }
+      sub_1002FA00(v9);
+    }
+    sub_1002AFA0(lpMem);
+  }
+  return v6;
+}
+
+
+==============================================================================
+// IsiAddPolicy  0x10018600  (log function name)
+// range 0x10018600 - 0x1001869c  size=156
+int __cdecl IsiAddPolicy(char *Source)
+{
+  if ( !Source )
+    return 0;
+  sub_10037B20(
+    3,
+    "If_PolicyMgr.c",
+    (int)"IsiAddPolicy",
+    284,
+    (int)"[PolicyMgr] Add Policy:[%s] into PolicyManager",
+    (int)Source);
+  sub_100380F0(3, "If_PolicyMgr.c", "IsiAddPolicy", 284, "[PolicyMgr] Add Policy:[%s] into PolicyManager", Source);
+  EnterCriticalSection(&stru_10098580);
+  if ( !sub_10018D10(Source) )
+  {
+    LeaveCriticalSection(&stru_10098580);
+    return 0;
+  }
+  LeaveCriticalSection(&stru_10098580);
+  sub_10019DF0((int)Source);
+  SetEvent(hHandle);
+  ResetEvent(hHandle);
+  return 1;
+}
+
+
+==============================================================================
+// LoadFuncModule  0x100261a0  (log function name)
+// range 0x100261a0 - 0x1002659d  size=1021
+int __fastcall sub_100261A0(unsigned __int8 *Str2, char *Source)
+{
+  int v4; // ebx
+  unsigned __int8 *v5; // esi
+  HMODULE LibraryA; // eax
+  HMODULE v7; // esi
+  DWORD LastError; // eax
+  int IsSystem; // eax
+  const char *v11; // esi
+  const char *v12; // ecx
+  int v13; // esi
+  int i; // edi
+  int j; // edi
+  int v16; // esi
+  const char *v17; // [esp-8h] [ebp-158h]
+  const char *v18; // [esp-4h] [ebp-154h]
+  int v19; // [esp+18h] [ebp-138h]
+  unsigned __int8 *v20; // [esp+1Ch] [ebp-134h]
+  int v21; // [esp+20h] [ebp-130h]
+  FARPROC IsInitFuncModule; // [esp+24h] [ebp-12Ch]
+  HMODULE v23; // [esp+28h] [ebp-128h]
+  void (__stdcall **v24)(int, int, int); // [esp+28h] [ebp-128h]
+  unsigned __int8 *Sourceb; // [esp+2Ch] [ebp-124h]
+  CHAR LibFileName[260]; // [esp+30h] [ebp-120h] BYREF
+  CPPEH_RECORD ms_exc; // [esp+138h] [ebp-18h]
+
+  v20 = nullptr;
+  v4 = 0;
+  memset(LibFileName, 0, sizeof(LibFileName));
+  if ( !dword_10096B30 )
+    return 0;
+  sub_10033BE0(LibFileName, 0x104u);
+  sub_1002C5E0(LibFileName, 260, "\\IsAgent");
+  sub_1002C5E0(LibFileName, 260, (char *)SubBlock);
+  sub_1002C5E0(LibFileName, 260, Source);
+  v5 = dword_10096B34;
+  EnterCriticalSection(&CriticalSection);
+  if ( v5 )
+  {
+    while ( _mbsicmp(v5, Str2) )
+    {
+      v5 = *((unsigned __int8 **)v5 + 66);
+      if ( !v5 )
+        goto LABEL_5;
+    }
+    LeaveCriticalSection(&CriticalSection);
+    return 1;
+  }
+LABEL_5:
+  LeaveCriticalSection(&CriticalSection);
+  IsiUpdateEx(Source, 0);
+  LibraryA = LoadLibraryA(LibFileName);
+  v7 = LibraryA;
+  v23 = LibraryA;
+  if ( !LibraryA )
+  {
+    GetLastError();
+    sub_10037B20(
+      1,
+      "IsaFuncLoad.c",
+      (int)"LoadFuncModule",
+      530,
+      (int)"[IsaFuncLoad] Load Failed: %s error:[%d]",
+      (int)LibFileName);
+    LastError = GetLastError();
+    sub_100380F0(
+      1,
+      "IsaFuncLoad.c",
+      "LoadFuncModule",
+      530,
+      "[IsaFuncLoad] Load Failed: %s error:[%d]",
+      LibFileName,
+      LastError);
+    return 0;
+  }
+  IsInitFuncModule = GetProcAddress(LibraryA, "IsInitFuncModule");
+  if ( IsInitFuncModule )
+  {
+    IsSystem = IsiIsSystem(Str2, Source);
+    v11 = "System Mode";
+    v12 = "System Mode";
+    if ( !IsSystem )
+      v12 = "User Mode";
+    sub_10037B20(3, "IsaFuncLoad.c", (int)"LoadFuncModule", 541, (int)"[IsaFuncLoad] %s Load Func: [%s] [%s]", (int)v12);
+    if ( !IsiIsSystem(Str2, Source) )
+      v11 = "User Mode";
+    sub_100380F0(3, "IsaFuncLoad.c", "LoadFuncModule", 541, "[IsaFuncLoad] %s Load Func: [%s] [%s]", v11, v17, v18);
+    v13 = sub_100367F0(0x10Cu, (int)"IsaFuncLoad.c", (int)"LoadFuncModule", 544);
+    v21 = v13;
+    _mbsnbcpy((unsigned __int8 *)v13, Str2, 0x7Fu);
+    _mbsnbcpy((unsigned __int8 *)(v13 + 128), (const unsigned __int8 *)Source, 0x7Fu);
+    *(_DWORD *)(v13 + 256) = v23;
+    ms_exc.registration.TryLevel = 0;
+    EnterCriticalSection(&CriticalSection);
+    for ( i = 0; ; i = v19 + 1 )
+    {
+      v19 = i;
+      if ( !((int (__stdcall *)(int, _DWORD, _DWORD, _DWORD, _DWORD, _DWORD))IsInitFuncModule)(i, 0, 0, 0, 0, 0) )
+        break;
+      Sourceb = (unsigned __int8 *)sub_100367F0(0x98u, (int)"IsaFuncLoad.c", (int)"LoadFuncModule", 556);
+      v24 = (void (__stdcall **)(int, int, int))(Sourceb + 128);
+      ((void (__stdcall *)(int, unsigned __int8 *, unsigned __int8 *, unsigned __int8 *, unsigned __int8 *, unsigned __int8 *))IsInitFuncModule)(
+        i,
+        Sourceb,
+        Sourceb + 128,
+        Sourceb + 132,
+        Sourceb + 136,
+        Sourceb + 140);
+      (*((void (**)(void))Sourceb + 33))();
+      for ( j = 0; ((int (__stdcall *)(int, _DWORD, _DWORD))*v24)(j, 0, 0); ++j )
+      {
+        v16 = sub_100367F0(0x88u, (int)"IsaFuncLoad.c", (int)"LoadFuncModule", 566);
+        (*v24)(j, v16, v16 + 128);
+        if ( v4 )
+          *(_DWORD *)(v4 + 132) = v16;
+        else
+          *((_DWORD *)Sourceb + 36) = v16;
+        v4 = v16;
+      }
+      v13 = v21;
+      if ( v20 )
+        *((_DWORD *)v20 + 37) = Sourceb;
+      else
+        *(_DWORD *)(v21 + 260) = Sourceb;
+      v20 = Sourceb;
+    }
+    *(_DWORD *)(v13 + 264) = dword_10096B34;
+    dword_10096B34 = (unsigned __int8 *)v13;
+    ms_exc.registration.TryLevel = -2;
+    LeaveCriticalSection(&CriticalSection);
+    return 1;
+  }
+  FreeLibrary(v7);
+  return 0;
+}
+
+
+==============================================================================
+// IsiUpdateEx  0x10022cc0  (log function name)
+// range 0x10022cc0 - 0x100237c5  size=2821
+int __cdecl IsiUpdateEx(char *Str, int a2)
+{
+  char *v2; // esi
+  const char *v3; // ebx
+  char *v4; // edi
+  int result; // eax
+  unsigned __int8 *v6; // eax
+  const char *v7; // esi
+  char *v8; // ecx
+  char *v9; // ecx
+  char *v10; // ecx
+  char v11; // al
+  unsigned int v12; // esi
+  char *v13; // edx
+  int v14; // ecx
+  char v15; // al
+  int v16; // ecx
+  DWORD v17; // eax
+  int v18; // eax
+  unsigned int v19; // esi
+  int v20; // eax
+  void *v21; // esi
+  int v22; // esi
+  int v23; // ebx
+  int i; // esi
+  char *v25; // eax
+  size_t v26; // [esp-4h] [ebp-13FCh]
+  int v27; // [esp+0h] [ebp-13F8h]
+  int v28; // [esp+0h] [ebp-13F8h]
+  int v29; // [esp+10h] [ebp-13E8h]
+  int v30; // [esp+14h] [ebp-13E4h]
+  int v31; // [esp+18h] [ebp-13E0h]
+  unsigned int v32; // [esp+18h] [ebp-13E0h]
+  HANDLE v33; // [esp+1Ch] [ebp-13DCh] BYREF
+  HANDLE hMutex; // [esp+20h] [ebp-13D8h] BYREF
+  int v35; // [esp+24h] [ebp-13D4h]
+  int v36; // [esp+28h] [ebp-13D0h]
+  unsigned int v37; // [esp+2Ch] [ebp-13CCh]
+  int v38[16]; // [esp+30h] [ebp-13C8h] BYREF
+  unsigned __int8 Source[264]; // [esp+70h] [ebp-1388h] BYREF
+  CHAR FileName[264]; // [esp+178h] [ebp-1280h] BYREF
+  int v41[16]; // [esp+280h] [ebp-1178h] BYREF
+  char v42[64]; // [esp+2C0h] [ebp-1138h] BYREF
+  int v43[16]; // [esp+300h] [ebp-10F8h] BYREF
+  CHAR v44[264]; // [esp+340h] [ebp-10B8h] BYREF
+  CHAR v45[264]; // [esp+448h] [ebp-FB0h] BYREF
+  unsigned __int8 Dest[128]; // [esp+550h] [ebp-EA8h] BYREF
+  CHAR v47[264]; // [esp+5D0h] [ebp-E28h] BYREF
+  char ArgList[264]; // [esp+6D8h] [ebp-D20h] BYREF
+  char Destination[1032]; // [esp+7E0h] [ebp-C18h] BYREF
+  char String2[1032]; // [esp+BE8h] [ebp-810h] BYREF
+  char Buffer[1028]; // [esp+FF0h] [ebp-408h] BYREF
+
+  v2 = Str;
+  v3 = nullptr;
+  v36 = a2;
+  v4 = nullptr;
+  v30 = 1;
+  memset(v38, 0, sizeof(v38));
+  memset(v41, 0, sizeof(v41));
+  memset(v42, 0, sizeof(v42));
+  memset(v43, 0, sizeof(v43));
+  memset(ArgList, 0, 0x104u);
+  memset(v47, 0, 0x104u);
+  memset(Source, 0, 0x104u);
+  memset(FileName, 0, 0x104u);
+  memset(v45, 0, 0x104u);
+  memset(v44, 0, 0x104u);
+  memset(Buffer, 0, 0x400u);
+  memset(Dest, 0, sizeof(Dest));
+  hMutex = nullptr;
+  v33 = nullptr;
+  memset(Destination, 0, 0x401u);
+  v31 = 0;
+  v35 = 1;
+  if ( !Str )
+    return 0;
+  IsiReadDb_s((int)&AddressString, (char)"ServerIP", (int)v41, 64);
+  IsiGetWebPort(v42);
+  IsiReadDb_s((int)&AddressString, (char)"WebProtocol", (int)v43, 64);
+  IsiGetWebUrl(ArgList, 260);
+  sub_10033BE0(v47, 0x104u);
+  sub_1002C5E0(v47, 260, "\\IsAgent");
+  if ( !_strnicmp(Str, "http", 4u) )
+  {
+    sub_1002E250((int)Str, (char *)Source);
+    sub_100065C0(Buffer, 0x400u, "%s", (char)Str);
+    v4 = strstr(Str, "://");
+    if ( v4 )
+    {
+      v7 = v4 + 3;
+      v37 = strlen(Str) - strlen(v4) + 3;
+      v8 = strstr(v4 + 3, "/");
+      if ( v8 )
+      {
+        v12 = strlen(Str);
+        v32 = strlen(v8);
+        memset(String2, 0, 0x401u);
+        v26 = v12 - v32 - v37;
+        v2 = Str;
+        strncpy(String2, &Str[v37], v26);
+        v13 = strstr(String2, ":");
+        if ( v13 )
+        {
+          strncpy(Destination, String2, strlen(String2) - strlen(v13));
+          v31 = 1;
+          v6 = Source;
+          v4 = nullptr;
+        }
+        else
+        {
+          v14 = 0;
+          do
+          {
+            v15 = String2[v14++];
+            ArgList[v14 + 263] = v15;
+          }
+          while ( v15 );
+          v31 = 1;
+          v6 = Source;
+          v4 = nullptr;
+        }
+      }
+      else
+      {
+        v9 = strstr(v4 + 3, ":");
+        if ( v9 )
+        {
+          strncpy(Destination, v7, strlen(v4) - strlen(v9) - 3);
+          v2 = Str;
+          v6 = Source;
+          v31 = 1;
+          v4 = nullptr;
+        }
+        else
+        {
+          v10 = (char *)(Destination - v7);
+          do
+          {
+            v11 = *v7++;
+            v7[(_DWORD)v10 - 1] = v11;
+          }
+          while ( v11 );
+          v2 = Str;
+          v6 = Source;
+          v31 = 1;
+          v4 = nullptr;
+        }
+      }
+    }
+    else
+    {
+      v31 = 0;
+      v6 = Source;
+    }
+  }
+  else
+  {
+    if ( !_strnicmp(Str, dword_1007ECF8, 7u) )
+      return 1;
+    sub_1002E250((int)Str, (char *)Source);
+    sub_100065C0(Buffer, 0x400u, "%sdownload/%s", (char)ArgList);
+    v6 = (unsigned __int8 *)Str;
+  }
+  sub_1000EAA0(FileName, 0x104u, (int)v6, v27);
+  sub_100065C0(v44, 0x104u, "%s\\Update\\%s.xml", (char)v47);
+  sub_100065C0(v45, 0x104u, "%s.tmp", (char)FileName);
+  v29 = sub_1002E480(FileName);
+  v16 = sub_10022C30();
+  v17 = 60000;
+  if ( v16 )
+    v17 = 0;
+  if ( !sub_100366C0((int)"UpdateZip", v17, (int)&hMutex) )
+  {
+LABEL_35:
+    if ( !Source[0] )
+    {
+      sub_10037B20(1, "If_Update.c", (int)"IsiUpdateEx", 699, (int)aIsiupdate_0, (int)v2);
+      sub_100380F0(1, "If_Update.c", "IsiUpdateEx", 699, aIsiupdate_0, v2);
+LABEL_82:
+      sub_100367C0(v33);
+      return v30;
+    }
+    sub_1002DF00(Source, Dest);
+    sub_100366C0((int)Dest, 0xEA60u, (int)&v33);
+    v19 = sub_1002DF90(v44);
+    if ( v19 <= 0xC00 )
+    {
+      v4 = (char *)sub_1002FEE0(v44, (int)"If_Update.c", (int)"IsiUpdateEx", 719);
+    }
+    else
+    {
+      sub_10037B20(1, "If_Update.c", (int)"IsiUpdateEx", 713, (int)byte_100843C8, (int)v44);
+      sub_100380F0(1, "If_Update.c", "IsiUpdateEx", 713, byte_100843C8, v44, v19);
+    }
+    v20 = v29;
+    if ( v29 )
+    {
+      if ( !sub_10021FA0(Source) )
+        goto LABEL_75;
+      if ( !v4 )
+      {
+        sub_10037B20(1, "If_Update.c", (int)"IsiUpdateEx", 760, (int)aIsiupdate_1, (int)v44);
+        sub_100380F0(1, "If_Update.c", "IsiUpdateEx", 760, aIsiupdate_1, v44);
+        v30 = 1;
+        goto LABEL_82;
+      }
+      v3 = (const char *)sub_100304E0(v4, "MSAC/Md5");
+      if ( !v3 || !sub_10037770(FileName, (int)v38) )
+      {
+LABEL_75:
+        if ( v4 )
+        {
+          v23 = sub_1002FCE0(v4, "MSAC/DependFile", v28);
+          for ( i = 1; i <= v23; ++i )
+          {
+            v25 = (char *)sub_100304E0(v4, "MSAC/DependFile[%d]", i);
+            if ( v25 )
+            {
+              v30 = IsiUpdateEx(v25, v36);
+              if ( v30 != 1 )
+                break;
+            }
+          }
+LABEL_80:
+          if ( v4 )
+            sub_1002FA00(v4);
+        }
+        goto LABEL_82;
+      }
+      v21 = (void *)sub_1002CD40(v38, 16, 0);
+      if ( !_stricmp((const char *)v21, v3) )
+      {
+        sub_10036850(v21);
+        goto LABEL_75;
+      }
+      sub_10036850(v21);
+      v20 = v29;
+    }
+    v22 = 3;
+    if ( v20 )
+      v22 = 30;
+    while ( 1 )
+    {
+      if ( !sub_100238B0(v22) && (!v31 || !Destination[0] || !sub_10039220(Destination) && !sub_100386B0(Destination)) )
+      {
+        sub_100367C0(v33);
+        return sub_1002E480(FileName);
+      }
+      if ( !sub_1003B980(Buffer, v45) && !sub_1003BA80(Buffer, v45) )
+      {
+        if ( sub_1002E480(FileName) )
+        {
+          v30 = 1;
+        }
+        else
+        {
+          sub_10037B20(1, "If_Update.c", (int)"IsiUpdateEx", 793, (int)aIsiupdate_2, (int)Buffer);
+          sub_100380F0(1, "If_Update.c", "IsiUpdateEx", 793, aIsiupdate_2, Buffer);
+          v30 = 0;
+        }
+        goto LABEL_80;
+      }
+      if ( !v35 )
+        break;
+      if ( !v3 )
+      {
+        if ( !v4 )
+          break;
+        v3 = (const char *)sub_100304E0(v4, "MSAC/Md5");
+        if ( !v3 )
+          break;
+      }
+      if ( !*v3 )
+        break;
+      memset(String2, 0, 0x104u);
+      sub_10037870(v45, (int)String2, 260);
+      if ( !String2[0] || !_stricmp(v3, String2) )
+        break;
+      sub_10037B20(1, "If_Update.c", (int)"IsiUpdateEx", 823, (int)byte_10084424, (int)Source);
+      sub_100380F0(1, "If_Update.c", "IsiUpdateEx", 823, byte_10084424, Source);
+      sub_1002DD10(v45);
+      v30 = 0;
+      v35 = 0;
+    }
+    if ( !sub_1002D540(v45, FileName) )
+    {
+      v30 = 0;
+      goto LABEL_80;
+    }
+    sub_1002DD10(v45);
+    if ( v36 )
+      *(_DWORD *)v36 = 1;
+    sub_10037B20(
+      3,
+      "If_Update.c",
+      (int)"IsiUpdateEx",
+      843,
+      (int)"[IsiUpdate] Update file:[%s] successful",
+      (int)FileName);
+    sub_100380F0(3, "If_Update.c", "IsiUpdateEx", 843, "[IsiUpdate] Update file:[%s] successful", FileName);
+    goto LABEL_75;
+  }
+  if ( !dword_10097440 )
+  {
+    if ( sub_10022C30() && !IsiIsSystem(v28) )
+      goto LABEL_32;
+    v18 = sub_10022C30();
+    if ( sub_100238B0(v18 != 0 ? 30 : 3)
+      || v31 && Destination[0] && (sub_10039220(Destination) || sub_100386B0(Destination)) )
+    {
+      sub_10022390();
+LABEL_32:
+      dword_10097440 = sub_10022C30();
+    }
+  }
+  sub_100367C0(hMutex);
+  if ( dword_10097440 )
+    goto LABEL_35;
+  result = v29;
+  if ( !v29 )
+    goto LABEL_35;
+  return result;
+}
+
+
+==============================================================================
+// CallOneModuleFunc  0x10023a60  (log function name)
+// range 0x10023a60 - 0x10023e85  size=1061
+int __fastcall sub_10023A60(char *Str, const CHAR *a2, int a3, int a4)
+{
+  HMODULE Library; // eax
+  DWORD LastError; // eax
+  FARPROC ProcAddress; // eax
+  char ArgList[260]; // [esp+10h] [ebp-518h] BYREF
+  char String2[260]; // [esp+114h] [ebp-414h] BYREF
+  char Source[260]; // [esp+218h] [ebp-310h] BYREF
+  CHAR LibFileName[260]; // [esp+31Ch] [ebp-20Ch] BYREF
+  char Destination[260]; // [esp+420h] [ebp-108h] BYREF
+
+  memset(String2, 0, sizeof(String2));
+  memset(ArgList, 0, sizeof(ArgList));
+  memset(LibFileName, 0, sizeof(LibFileName));
+  sub_10037B20(2, "If_WebCall.c", (int)"CallOneModuleFunc", 149, (int)byte_100844FC, (int)Str);
+  sub_100380F0(2, "If_WebCall.c", "CallOneModuleFunc", 149, byte_100844FC, Str, a2, a3);
+  sub_1002E250((int)Str, String2);
+  if ( !IsiUpdateEx(Str, 0) )
+  {
+    sub_10037B20(1, "If_WebCall.c", (int)"CallOneModuleFunc", 164, (int)"IsiUpdate:%s failed", (int)Str);
+    sub_100380F0(1, "If_WebCall.c", "CallOneModuleFunc", 164, "IsiUpdate:%s failed", Str);
+    memset(Destination, 0, sizeof(Destination));
+    memset(Source, 0, sizeof(Source));
+    sub_10033BE0(Destination, 0x104u);
+    sub_1002C5E0(Destination, 260, "\\IsAgent");
+    sub_1002E250((int)Str, Source);
+    if ( !Source[0]
+      || (strcat_s(Destination, 0x104u, SubBlock), strcat_s(Destination, 0x104u, Source), !sub_1002E480(Destination)) )
+    {
+      sub_10037B20(1, "If_WebCall.c", (int)"CallOneModuleFunc", 167, (int)byte_1008455C, (int)Str);
+      sub_100380F0(1, "If_WebCall.c", "CallOneModuleFunc", 167, byte_1008455C, Str);
+      return 0;
+    }
+    sub_10037B20(1, "If_WebCall.c", (int)"CallOneModuleFunc", 172, (int)byte_10084580, (int)Str);
+    sub_100380F0(1, "If_WebCall.c", "CallOneModuleFunc", 172, byte_10084580, Str);
+  }
+  if ( !_strnicmp(Str, "HTTP", 4u) || !_stricmp(Str, String2) )
+  {
+    sub_10033BE0(ArgList, 0x104u);
+    sub_1002C5E0(ArgList, 260, "\\IsAgent");
+    sub_100065C0(LibFileName, 0x104u, "%s\\%s", (char)ArgList);
+  }
+  else
+  {
+    if ( _strnicmp(Str, dword_1007ECF8, 7u) )
+    {
+      sub_10037B20(1, "If_WebCall.c", (int)"CallOneModuleFunc", 193, (int)byte_100845A0, (int)Str);
+      sub_100380F0(1, "If_WebCall.c", "CallOneModuleFunc", 193, byte_100845A0, Str);
+      return 0;
+    }
+    sub_100065C0(LibFileName, 0x104u, "%s", (_BYTE)Str + 7);
+  }
+  Library = LoadLibraryExA(LibFileName, nullptr, 8u);
+  if ( Library )
+  {
+    ProcAddress = GetProcAddress(Library, a2);
+    if ( ProcAddress )
+    {
+      return ((int (__stdcall *)(int, int))ProcAddress)(a3, a4);
+    }
+    else
+    {
+      sub_10037B20(1, "If_WebCall.c", (int)"CallOneModuleFunc", 208, (int)byte_100845CC, (int)a2);
+      sub_100380F0(1, "If_WebCall.c", "CallOneModuleFunc", 208, byte_100845CC, a2);
+      return 0;
+    }
+  }
+  else
+  {
+    GetLastError();
+    sub_10037B20(1, "If_WebCall.c", (int)"CallOneModuleFunc", 200, (int)byte_100845B4, (int)LibFileName);
+    LastError = GetLastError();
+    sub_100380F0(1, "If_WebCall.c", "CallOneModuleFunc", 200, byte_100845B4, LibFileName, LastError);
+    return 0;
+  }
+}
+
+
+==============================================================================
+// ConnectSvrAndRedirEx  0x10017e70  (log function name)
+// range 0x10017e70 - 0x10018467  size=1527
+LPCVOID __usercall IsiNotifyReconnectToSvr@<eax>(int a1@<edi>, _DWORD *a2)
+{
+  bool v2; // zf
+  int v3; // eax
+  int v4; // esi
+  int v5; // eax
+  int v6; // ecx
+  int Db_l; // eax
+  int v8; // eax
+  int v9; // ecx
+  LPVOID *v11; // eax
+  DWORD TickCount; // eax
+  int v13; // eax
+  int v14; // edi
+  const char *v15; // ebx
+  LPCVOID v16; // edi
+  const void *v17; // esi
+  const void *v18; // eax
+  const void *v19; // esi
+  int v20; // [esp-1Ch] [ebp-57Ch]
+  int v21; // [esp-14h] [ebp-574h]
+  int v22; // [esp-10h] [ebp-570h]
+  int v23; // [esp-Ch] [ebp-56Ch]
+  int v24; // [esp-Ch] [ebp-56Ch]
+  const char *v25; // [esp+4h] [ebp-55Ch]
+  int String1; // [esp+8h] [ebp-558h]
+  char *String1a; // [esp+8h] [ebp-558h]
+  LPCVOID lpMem; // [esp+Ch] [ebp-554h] BYREF
+  LPVOID v29; // [esp+10h] [ebp-550h] BYREF
+  char Buffer[1024]; // [esp+14h] [ebp-54Ch] BYREF
+  int v31[67]; // [esp+414h] [ebp-14Ch] BYREF
+  CHAR AddressString[16]; // [esp+520h] [ebp-40h] BYREF
+  __int128 v33; // [esp+530h] [ebp-30h]
+  __int64 v34; // [esp+540h] [ebp-20h]
+  char ArgList[16]; // [esp+548h] [ebp-18h] BYREF
+
+  v23 = a1;
+  *(_OWORD *)ArgList = 0;
+  *(_OWORD *)AddressString = 0;
+  v33 = 0;
+  v34 = 0;
+  memset(v31, 0, 0x104u);
+  lpMem = nullptr;
+  qword_10096ED0 = 0;
+  *(_OWORD *)xmmword_10096ED8 = 0;
+  *(_OWORD *)xmmword_10096D78 = 0;
+  *(_OWORD *)xmmword_10096EB0 = 0;
+  xmmword_10096EC0 = 0;
+  *(_OWORD *)xmmword_10096D88 = 0;
+  xmmword_10096D98 = 0;
+  qword_10096DA8 = 0;
+  v2 = IsiReadDb_l(0, "UseEx") == 1;
+  v29 = (LPVOID)v2;
+  if ( v2 )
+  {
+    IsiGetServerIPv4Ex(ArgList, 16);
+    IsiGetServerIPv6Ex(AddressString, 40);
+    Db_l = IsiReadDb_l(0, "ServerPortEx");
+    v4 = Db_l;
+    if ( Db_l <= 0 || Db_l > 0xFFFF )
+      v4 = 37527;
+    IsiReadDb_s((int)&::AddressString, (char)"WebProtocolEx", (int)v31, 260);
+    v8 = IsiReadDb_l(0, "WebPortEx");
+    if ( v8 <= 0 || v8 > 0xFFFF )
+      sub_10056BD1(v9, (int)"443");
+    IsiReadDb_l(0, "SPAPortEx");
+  }
+  else
+  {
+    IsiGetServerIPv4In(ArgList, 16);
+    IsiGetServerIPv6In(AddressString, 40);
+    v3 = IsiReadDb_l(0, "ServerPortIn");
+    v4 = v3;
+    if ( v3 <= 0 || v3 > 0xFFFF )
+      v4 = 37527;
+    IsiReadDb_s((int)&::AddressString, (char)"WebProtocolIn", (int)v31, 260);
+    v5 = IsiReadDb_l(0, "WebPortIn");
+    if ( v5 <= 0 || v5 > 0xFFFF )
+      sub_10056BD1(v6, (int)"443");
+    IsiReadDb_l(0, "SPAPortIn");
+  }
+  if ( !sub_10034420(ArgList) && !sub_10034500(AddressString) )
+  {
+    sub_10037B20(
+      1,
+      "If_Packet.c",
+      (int)"IsiNotifyReconnectToSvr",
+      418,
+      (int)"[Network] ServerIPv4:[%s] ServerIPv6:[%s] Server IP is incorrect!",
+      (int)ArgList);
+    sub_100380F0(
+      1,
+      "If_Packet.c",
+      "IsiNotifyReconnectToSvr",
+      418,
+      "[Network] ServerIPv4:[%s] ServerIPv6:[%s] Server IP is incorrect!",
+      ArgList,
+      AddressString);
+    return nullptr;
+  }
+  sub_10037B20(
+    3,
+    "If_Packet.c",
+    (int)"IsiNotifyReconnectToSvr",
+    422,
+    (int)"[Network] Get Server Default Connect Address: [%s:%u] or [%s]:%u UseEx:[%d]",
+    (int)ArgList);
+  sub_100380F0(
+    3,
+    "If_Packet.c",
+    "IsiNotifyReconnectToSvr",
+    422,
+    "[Network] Get Server Default Connect Address: [%s:%u] or [%s]:%u UseEx:[%d]",
+    ArgList,
+    v4,
+    AddressString,
+    v4,
+    v29);
+  memset(Buffer, 0, sizeof(Buffer));
+  v29 = nullptr;
+  if ( sub_10038D70(ArgList)
+    || sub_100385D0(ArgList)
+    || sub_10038D90(AddressString)
+    || (String1 = 0, sub_10038640(AddressString)) )
+  {
+    String1 = 1;
+  }
+  sub_10035AF0(HKEY_LOCAL_MACHINE, "SOFTWARE\\ISA", (HKEY)&stru_1008203C);
+  sub_100065C0(
+    Buffer,
+    0x400u,
+    "<Request><IPv4>%s</IPv4><IPv6>%s</IPv6><Priority>IPv4</Priority><Port>%u</Port><WebProtocol>%s</WebProtocol><WebPort"
+    ">%d</WebPort><SPAPort>%d</SPAPort><ForceUseIPv6>%d</ForceUseIPv6></Request>",
+    (char)ArgList);
+  v11 = &v29;
+  if ( !String1 )
+    v11 = nullptr;
+  v22 = (int)v11;
+  TickCount = GetTickCount();
+  sub_10028400(
+    TickCount,
+    (int)"_IsaCtrlCmd",
+    (int)"<Head><Command>NotifyReconnectToSvr</Command></Head>",
+    (int)Buffer,
+    0,
+    v22);
+  if ( !v29 )
+    return nullptr;
+  v13 = sub_1002FE60(*((_DWORD *)v29 + 28), "If_Packet.c", "IsiNotifyReconnectToSvr", 446);
+  v14 = v13;
+  if ( v13 )
+  {
+    String1a = (char *)sub_100304E0(v13, "Reply/Result", v23);
+    v15 = (const char *)sub_100304E0(v14, "Reply/Msg", v21);
+    v25 = (const char *)sub_100304E0(v14, "Reply/IP", v20);
+    if ( String1a && v15 )
+    {
+      if ( !_stricmp(String1a, "True") )
+      {
+        sub_10037B20(
+          3,
+          "If_Packet.c",
+          (int)"IsiNotifyReconnectToSvr",
+          456,
+          (int)"[Network] Connect to Svr:[%s]:%u successful",
+          (int)v25);
+        sub_100380F0(
+          3,
+          "If_Packet.c",
+          "IsiNotifyReconnectToSvr",
+          456,
+          "[Network] Connect to Svr:[%s]:%u successful",
+          v25,
+          v4);
+        lpMem = (LPCVOID)1;
+      }
+      else
+      {
+        sub_10037B20(
+          1,
+          "If_Packet.c",
+          (int)"IsiNotifyReconnectToSvr",
+          461,
+          (int)"[Network] Connect to Svr:[%s/%s]:%u fail = [%s]",
+          (int)ArgList);
+        sub_100380F0(
+          1,
+          "If_Packet.c",
+          "IsiNotifyReconnectToSvr",
+          461,
+          "[Network] Connect to Svr:[%s/%s]:%u fail = [%s]",
+          ArgList,
+          AddressString,
+          v4,
+          v15);
+      }
+    }
+    if ( a2 )
+      *a2 = v14;
+  }
+  sub_1002AFA0(v29);
+  v16 = lpMem;
+  if ( lpMem )
+  {
+    lpMem = nullptr;
+    v17 = (const void *)IsiBuildXmlPacket("HeartTest");
+    IsiSendEx("HeartTest", (int)v17, &lpMem, 1, 3000);
+    if ( v17 )
+      sub_1002FA00(v17);
+    if ( lpMem )
+      sub_1002FA00(lpMem);
+    v18 = (const void *)sub_100303D0("Head", 0, "If_Packet.c", "IsiBuildRequestWebHead", 116);
+    v19 = v18;
+    if ( v18 )
+    {
+      sub_1002FFB0(v18, "AgtReqstAui", "Head/TradeCode", v23);
+      sub_1002FFB0(v19, "SwitchNetwork", "Head/WhatToDo", v24);
+      IsiSendWebPacket(v19, 0, 0);
+      sub_1002FA00(v19);
+      return v16;
+    }
+  }
+  return v16;
+}
+
+
+==============================================================================
+// StartAssWebSocketServer  0x100277e0  (log function name)
+// range 0x100277e0 - 0x10027a14  size=564
+int sub_100277E0()
+{
+  int v0; // ebx
+  DWORD TickCount; // eax
+  const void *v2; // eax
+  const void *v3; // esi
+  const char *v4; // edi
+  char *String1; // [esp+Ch] [ebp-40Ch]
+  LPVOID lpMem; // [esp+10h] [ebp-408h] BYREF
+  char Buffer[1024]; // [esp+14h] [ebp-404h] BYREF
+
+  v0 = 0;
+  lpMem = nullptr;
+  memset(Buffer, 0, sizeof(Buffer));
+  sub_10037B20(
+    3,
+    "IsaNetwork.c",
+    (int)"StartAssWebSocketServer",
+    213,
+    (int)"[Network] Start WebSocket Accept Port:[%s:%d]",
+    (int)"127.0.0.1");
+  sub_100380F0(
+    3,
+    "IsaNetwork.c",
+    "StartAssWebSocketServer",
+    213,
+    "[Network] Start WebSocket Accept Port:[%s:%d]",
+    "127.0.0.1",
+    36610);
+  sub_100065C0(
+    Buffer,
+    0x400u,
+    "<Request><WSIP>%s</WSIP><WSPort>%d</WSPort><WSSIP>%s</WSSIP><WSSPort>%d</WSSPort><CertPath>%s</CertPath><KeyPath>%s<"
+    "/KeyPath><KeyPSW>%s</KeyPSW></Request>",
+    (char)"127.0.0.1");
+  TickCount = GetTickCount();
+  sub_10028400(
+    TickCount,
+    (int)"_IsaCtrlCmd",
+    (int)"<Head><Command>StartWebSocketAccept</Command></Head>",
+    (int)Buffer,
+    0,
+    (int)&lpMem);
+  if ( lpMem )
+  {
+    v2 = (const void *)sub_1002FE60(*((_DWORD *)lpMem + 28), "IsaNetwork.c", "StartAssWebSocketServer", 225);
+    v3 = v2;
+    if ( v2 )
+    {
+      String1 = (char *)sub_100304E0(v2, "Reply/Result");
+      v4 = (const char *)sub_100304E0(v3, "Reply/Msg");
+      if ( String1 && v4 )
+      {
+        if ( !_stricmp(String1, "True") )
+        {
+          sub_10037B20(
+            3,
+            "IsaNetwork.c",
+            (int)"StartAssWebSocketServer",
+            234,
+            (int)"[Network] Listen WebSocket Port:[%s:%d] successful",
+            (int)"127.0.0.1");
+          sub_100380F0(
+            3,
+            "IsaNetwork.c",
+            "StartAssWebSocketServer",
+            234,
+            "[Network] Listen WebSocket Port:[%s:%d] successful",
+            "127.0.0.1",
+            36610);
+          v0 = 1;
+        }
+        else
+        {
+          sub_10037B20(
+            1,
+            "IsaNetwork.c",
+            (int)"StartAssWebSocketServer",
+            239,
+            (int)"[Network] Listen WebSocket Port:[%s:%d] fail = [%s]",
+            (int)"127.0.0.1");
+          sub_100380F0(
+            1,
+            "IsaNetwork.c",
+            "StartAssWebSocketServer",
+            239,
+            "[Network] Listen WebSocket Port:[%s:%d] fail = [%s]",
+            "127.0.0.1",
+            36610,
+            v4);
+        }
+      }
+      sub_1002FA00(v3);
+    }
+    sub_1002AFA0(lpMem);
+  }
+  return v0;
+}
+
+
+==============================================================================
+// IsiAddIsfRecv  0x100265a0  (log function name)
+// range 0x100265a0 - 0x10026694  size=244
+void __cdecl IsiAddIsfRecv(unsigned __int8 *Str2, int a2)
+{
+  unsigned __int8 *v2; // esi
+  int v3; // esi
+  unsigned __int8 *v4; // ecx
+
+  if ( dword_10096B30 )
+  {
+    EnterCriticalSection(&CriticalSection);
+    v2 = dword_10096B38;
+    if ( dword_10096B38 )
+    {
+      while ( _mbsicmp(v2, Str2) )
+      {
+        v2 = *((unsigned __int8 **)v2 + 33);
+        if ( !v2 )
+          goto LABEL_5;
+      }
+      *((_DWORD *)v2 + 32) = a2;
+      LeaveCriticalSection(&CriticalSection);
+    }
+    else
+    {
+LABEL_5:
+      v3 = sub_100367F0(0x88u, (int)"IsaFuncLoad.c", (int)"IsiAddIsfRecv", 681);
+      sub_1002C660((char *)v3, 128, (char *)Str2);
+      v4 = dword_10096B38;
+      *(_DWORD *)(v3 + 128) = a2;
+      *(_DWORD *)(v3 + 132) = v4;
+      dword_10096B38 = (unsigned __int8 *)v3;
+      sub_10037B20(
+        3,
+        "IsaFuncLoad.c",
+        (int)"IsiAddIsfRecv",
+        689,
+        (int)"[IsaFuncLoad] Add TradeCode Recv: [%s] [%x]",
+        (int)Str2);
+      sub_100380F0(
+        3,
+        "IsaFuncLoad.c",
+        "IsiAddIsfRecv",
+        689,
+        "[IsaFuncLoad] Add TradeCode Recv: [%s] [%x]",
+        (const char *)Str2,
+        a2);
+      LeaveCriticalSection(&CriticalSection);
+    }
+  }
+}
+

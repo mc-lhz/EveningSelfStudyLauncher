@@ -1,0 +1,105 @@
+=== IsaDriver.dll : 2 targets ===
+
+==============================================================================
+// SetDriverPolicy  0x10006bf0  (log function name)
+// range 0x10006bf0 - 0x10006d48  size=344
+DWORD __stdcall SetDriverPolicy(const char *a1, DWORD dwIoControlCode, HKEY phkResult, BYTE *a4, DWORD a5)
+{
+  const char *v5; // esi
+  int v6; // ecx
+  int v7; // eax
+  void *v8; // eax
+  void *v9; // esi
+  DWORD cbData; // [esp+Ch] [ebp-10Ch]
+  CHAR SubKey[260]; // [esp+10h] [ebp-108h] BYREF
+
+  memset(SubKey, 0, sizeof(SubKey));
+  if ( !a1 || !phkResult )
+    return 0;
+  v5 = "Modify";
+  if ( !a5 )
+    v5 = "Delete";
+  sub_1000ED00(
+    3,
+    "IsaDriver.c",
+    (int)"SetDriverPolicy",
+    256,
+    (int)"[IsaDriver] SetDriverPolicy [%s] Type:[%s] is %s",
+    (int)a1);
+  sub_1000F2D0(
+    3,
+    "IsaDriver.c",
+    "SetDriverPolicy",
+    256,
+    "[IsaDriver] SetDriverPolicy [%s] Type:[%s] is %s",
+    a1,
+    (const char *)phkResult,
+    v5);
+  sub_100010B0(v6, (int)SubKey, (int)"SYSTEM\\CurrentControlSet\\Services\\%s\\Parameters", (int)a1);
+  if ( a5 )
+    v7 = sub_1000E120(HKEY_LOCAL_MACHINE, SubKey, phkResult, a4, 3u, a5);
+  else
+    v7 = sub_1000DCC0(HKEY_LOCAL_MACHINE, SubKey, phkResult);
+  cbData = v7;
+  if ( dwIoControlCode )
+  {
+    v8 = (void *)sub_1000BB10(a1);
+    v9 = v8;
+    if ( v8 )
+    {
+      sub_1000BB90(v8, dwIoControlCode, nullptr, 0);
+      sub_1000B3E0(v9);
+    }
+  }
+  return cbData;
+}
+
+
+==============================================================================
+// UnNeedDriver  0x10006590  (log function name)
+// range 0x10006590 - 0x100066b7  size=295
+int __stdcall UnNeedDriver(char *String1, HKEY phkResult)
+{
+  int v2; // edi
+
+  v2 = 0;
+  if ( !String1 || !phkResult )
+    return 0;
+  sub_1000ED00(
+    3,
+    "IsaDriver.c",
+    (int)"UnNeedDriver",
+    137,
+    (int)"[IsaDriver] UnNeedDriver [%s] Policy:[%s]",
+    (int)String1);
+  sub_1000F2D0(
+    3,
+    "IsaDriver.c",
+    "UnNeedDriver",
+    137,
+    "[IsaDriver] UnNeedDriver [%s] Policy:[%s]",
+    String1,
+    (const char *)phkResult);
+  if ( !_stricmp(String1, "IsdUsb") )
+  {
+    if ( sub_10006EC0((int)"IsdUsb", phkResult) )
+      return sub_10007380();
+  }
+  else if ( !_stricmp(String1, "IsdTdi") )
+  {
+    if ( sub_10006EC0((int)"IsdTdi", phkResult) )
+      return sub_100073F0();
+  }
+  else if ( !_stricmp(String1, "IsdFile_ASM") )
+  {
+    if ( sub_10006EC0((int)"IsdFile_ASM", phkResult) )
+      return sub_10007450();
+  }
+  else if ( !_stricmp(String1, "IsdNet") )
+  {
+    if ( sub_10006EC0((int)"IsdNet", phkResult) )
+      return sub_100074B0();
+  }
+  return v2;
+}
+

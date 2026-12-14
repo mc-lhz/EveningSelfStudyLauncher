@@ -1,0 +1,1202 @@
+# Recv Svr Packet / GetWebProtocolConfig   samples=452
+
+--- 2025-08-12 14:46:31.579 [IsaManage.dll] type=SvrReplyAgt serial=259637 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2025-08-12 14:46:37.024 [IsaManage.dll] type=SvrReplyAgt serial=263989 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2025-12-23 12:01:33.353 [IsaManage.dll] type=SvrReplyAgt serial=6841996 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2025-12-23 12:01:38.747 [IsaManage.dll] type=SvrReplyAgt serial=6844847 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2025-12-23 23:12:16.001 [IsaManage.dll] type=SvrReplyAgt serial=42042 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2025-12-24 07:47:52.339 [IsaManage.dll] type=SvrReplyAgt serial=42298 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2025-12-24 10:08:52.209 [IsaManage.dll] type=SvrReplyAgt serial=41199 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2025-12-24 11:19:46.721 [IsaManage.dll] type=SvrReplyAgt serial=4288637 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2025-12-24 11:19:46.897 [IsaManage.dll] type=SvrReplyAgt serial=4293680 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2025-12-24 13:55:34.307 [IsaManage.dll] type=SvrReplyAgt serial=43495 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2025-12-24 15:00:30.202 [IsaManage.dll] type=SvrReplyAgt serial=3928251 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2025-12-24 15:00:30.330 [IsaManage.dll] type=SvrReplyAgt serial=3930173 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2025-12-25 07:42:14.448 [IsaManage.dll] type=SvrReplyAgt serial=44459 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2025-12-25 11:07:03.892 [IsaManage.dll] type=SvrReplyAgt serial=38528 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2025-12-26 07:49:19.977 [IsaManage.dll] type=SvrReplyAgt serial=46281 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2025-12-26 15:47:04.475 [IsaManage.dll] type=SvrReplyAgt serial=39418 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2025-12-31 07:42:54.113 [IsaManage.dll] type=SvrReplyAgt serial=45367 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2025-12-31 10:12:34.683 [IsaManage.dll] type=SvrReplyAgt serial=45786 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2025-12-31 13:56:27.834 [IsaManage.dll] type=SvrReplyAgt serial=44888 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2026-01-03 12:28:41.959 [IsaManage.dll] type=SvrReplyAgt serial=39823 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2026-01-04 07:48:55.954 [IsaManage.dll] type=SvrReplyAgt serial=43495 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2026-01-04 15:44:27.824 [IsaManage.dll] type=SvrReplyAgt serial=34689 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2026-01-05 07:46:06.190 [IsaManage.dll] type=SvrReplyAgt serial=47032 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2026-01-05 10:09:19.515 [IsaManage.dll] type=SvrReplyAgt serial=42544 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2026-01-05 13:56:04.009 [IsaManage.dll] type=SvrReplyAgt serial=44050 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2026-01-05 15:44:24.729 [IsaManage.dll] type=SvrReplyAgt serial=38724 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2026-01-06 07:48:07.438 [IsaManage.dll] type=SvrReplyAgt serial=43955 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2026-01-06 09:50:50.273 [IsaManage.dll] type=SvrReplyAgt serial=7403363 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2026-01-06 10:08:54.146 [IsaManage.dll] type=SvrReplyAgt serial=43486 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2026-01-06 13:56:20.212 [IsaManage.dll] type=SvrReplyAgt serial=45251 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2026-01-06 17:23:23.000 [IsaManage.dll] type=SvrReplyAgt serial=44034 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2026-01-06 18:44:14.632 [IsaManage.dll] type=SvrReplyAgt serial=4894367 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2026-01-06 18:44:14.823 [IsaManage.dll] type=SvrReplyAgt serial=4891998 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2026-01-07 07:47:34.080 [IsaManage.dll] type=SvrReplyAgt serial=46784 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2026-01-07 12:00:14.098 [IsaManage.dll] type=SvrReplyAgt serial=58261 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2026-01-07 16:00:56.706 [IsaManage.dll] type=SvrReplyAgt serial=14499592 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2026-01-07 16:00:56.831 [IsaManage.dll] type=SvrReplyAgt serial=14505297 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2026-01-08 07:50:40.894 [IsaManage.dll] type=SvrReplyAgt serial=47948 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2026-01-08 11:07:07.319 [IsaManage.dll] type=SvrReplyAgt serial=40610 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+
+--- 2026-01-08 14:48:24.790 [IsaManage.dll] type=SvrReplyAgt serial=33687 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn>10.110.125.20</ControllerAddrIn>
+	<ControllerAddrIPv6In>fc00:0:0:1011::20</ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</ASM>
+

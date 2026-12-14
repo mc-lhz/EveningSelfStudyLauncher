@@ -1,0 +1,327 @@
+=== IsaSvcProtectServer.exe : 2 targets ===
+
+==============================================================================
+// IsAssignServiceInstalled  0x402290  (log function name)
+// range 0x402290 - 0x4024f0  size=608
+unsigned __int8 __thiscall sub_402290(const CHAR *this)
+{
+  SC_HANDLE v1; // ebx
+  SC_HANDLE v3; // eax
+  DWORD v4; // eax
+  DWORD v5; // eax
+  SC_HANDLE v6; // eax
+  int v7; // edi
+  BOOL v8; // eax
+  const char *v9; // edi
+  int v10; // esi
+  DWORD v12; // [esp-4h] [ebp-64h]
+  DWORD v13; // [esp-4h] [ebp-64h]
+  DWORD LastError; // [esp-4h] [ebp-64h]
+  DWORD pcbBytesNeeded; // [esp+Ch] [ebp-54h] BYREF
+  SC_HANDLE hSCObject; // [esp+10h] [ebp-50h]
+  int v17; // [esp+14h] [ebp-4Ch]
+  unsigned __int8 v18; // [esp+1Bh] [ebp-45h]
+  BYTE Buffer[28]; // [esp+1Ch] [ebp-44h] BYREF
+  DWORD dwProcessId; // [esp+38h] [ebp-28h]
+  struct _SERVICE_STATUS ServiceStatus; // [esp+40h] [ebp-20h] BYREF
+
+  v1 = nullptr;
+  v17 = (int)this;
+  v18 = 0;
+  memset(&ServiceStatus, 0, sizeof(ServiceStatus));
+  v3 = OpenSCManagerA(nullptr, nullptr, 0xF003Fu);
+  hSCObject = v3;
+  if ( v3 )
+  {
+    v6 = OpenServiceA(v3, this, 0xF003Fu);
+    v1 = v6;
+    if ( v6 )
+    {
+      if ( StartServiceA(v6, 0, nullptr) )
+      {
+        v7 = 30;
+        while ( 1 )
+        {
+          v8 = QueryServiceStatus(v1, &ServiceStatus);
+          if ( !v8 || ServiceStatus.dwCurrentState == 4 )
+            break;
+          Sleep(0x3E8u);
+          if ( --v7 < 0 )
+            goto LABEL_14;
+        }
+        if ( !v8 )
+        {
+LABEL_14:
+          GetLastError();
+          sub_405D30(
+            1,
+            "IsaSvcProtectServer.cpp",
+            (int)"StartAssignService",
+            510,
+            (int)"------nCount:[%d] QueryServiceStatus error:[%d]------",
+            v7);
+          LastError = GetLastError();
+          sub_406300(
+            1,
+            "IsaSvcProtectServer.cpp",
+            "StartAssignService",
+            510,
+            "------nCount:[%d] QueryServiceStatus error:[%d]------",
+            v7,
+            LastError);
+          goto LABEL_15;
+        }
+        v18 = 1;
+      }
+      else
+      {
+        if ( QueryServiceStatusEx(v1, SC_STATUS_PROCESS_INFO, Buffer, 0x24u, &pcbBytesNeeded) && dwProcessId )
+          sub_403D40(dwProcessId);
+        GetLastError();
+        sub_405D30(
+          1,
+          "IsaSvcProtectServer.cpp",
+          (int)"StartAssignService",
+          491,
+          (int)"------StartService:[%s] failed, error:[%d]------",
+          (int)this);
+        v13 = GetLastError();
+        sub_406300(
+          1,
+          "IsaSvcProtectServer.cpp",
+          "StartAssignService",
+          491,
+          "------StartService:[%s] failed, error:[%d]------",
+          this,
+          v13);
+      }
+    }
+    else
+    {
+      GetLastError();
+      sub_405D30(
+        1,
+        "IsaSvcProtectServer.cpp",
+        (int)"StartAssignService",
+        475,
+        (int)"------OpenService:[%s] failed, error:[%d]------",
+        (int)this);
+      v12 = GetLastError();
+      sub_406300(
+        1,
+        "IsaSvcProtectServer.cpp",
+        "StartAssignService",
+        475,
+        "------OpenService:[%s] failed, error:[%d]------",
+        this,
+        v12);
+    }
+  }
+  else
+  {
+    v4 = GetLastError();
+    sub_405D30(
+      1,
+      "IsaSvcProtectServer.cpp",
+      (int)"StartAssignService",
+      468,
+      (int)"------OpenSCManager failed, error:[%d]------",
+      v4);
+    v5 = GetLastError();
+    sub_406300(
+      1,
+      "IsaSvcProtectServer.cpp",
+      "StartAssignService",
+      468,
+      "------OpenSCManager failed, error:[%d]------",
+      v5);
+  }
+LABEL_15:
+  v9 = "------StartService:[%s] failed------";
+  if ( v18 )
+    v9 = "------StartService:[%s] success------";
+  v10 = 2 * (v18 ^ 1) + 515;
+  sub_405D30(3, "IsaSvcProtectServer.cpp", (int)"StartAssignService", v10, (int)v9, v17);
+  sub_406300(3, "IsaSvcProtectServer.cpp", "StartAssignService", v10, v9, v17);
+  if ( v1 )
+    CloseServiceHandle(v1);
+  if ( hSCObject )
+    CloseServiceHandle(hSCObject);
+  return v18;
+}
+
+
+==============================================================================
+// ProtectWorkThread  0x401ef0  (log function name)
+// range 0x401ef0 - 0x40228c  size=924
+int sub_401EF0()
+{
+  DWORD LastError; // eax
+  DWORD v1; // eax
+  DWORD v2; // eax
+  DWORD v3; // eax
+  DWORD v4; // eax
+  int v5; // ecx
+  int v7; // [esp+0h] [ebp-21Ch]
+  int v8; // [esp+0h] [ebp-21Ch]
+  BYTE Data[260]; // [esp+10h] [ebp-20Ch] BYREF
+  char String1[260]; // [esp+114h] [ebp-108h] BYREF
+
+  sub_405D30(
+    3,
+    "IsaSvcProtectServer.cpp",
+    (int)"ProtectWorkThread",
+    372,
+    (int)"------IsaSvcProtectServer ProtectWorkThread Enter------",
+    v7);
+  sub_406300(
+    3,
+    "IsaSvcProtectServer.cpp",
+    "ProtectWorkThread",
+    372,
+    "------IsaSvcProtectServer ProtectWorkThread Enter------");
+  do
+  {
+    sub_4024F0((int)"IsaSvc_Exe");
+    Sleep(0xEA60u);
+    if ( OpenEventA(0x100000u, 0, "Global\\IsaHelpRemove") )
+      continue;
+    memset(Data, 0, sizeof(Data));
+    sub_404000(HKEY_LOCAL_MACHINE, "SOFTWARE\\ISA", (LPCSTR)&stru_42A458, Data, 260);
+    if ( !Data[0] )
+    {
+      LastError = GetLastError();
+      sub_405D30(
+        1,
+        "IsaSvcProtectServer.cpp",
+        (int)"IsIsaSvrServiceInstalled",
+        633,
+        (int)"------cutil_reg_ReadValueString IsaSvc name failed, error:[%d]------",
+        LastError);
+      v1 = GetLastError();
+      sub_406300(
+        1,
+        "IsaSvcProtectServer.cpp",
+        "IsIsaSvrServiceInstalled",
+        633,
+        "------cutil_reg_ReadValueString IsaSvc name failed, error:[%d]------",
+        v1);
+LABEL_6:
+      sub_405D30(
+        1,
+        "IsaSvcProtectServer.cpp",
+        (int)"ProtectWorkThread",
+        401,
+        (int)"------IsaSvc not installed------",
+        v8);
+      sub_406300(1, "IsaSvcProtectServer.cpp", "ProtectWorkThread", 401, "------IsaSvc not installed------");
+      if ( !(unsigned __int8)sub_4027A0() )
+        continue;
+      goto LABEL_7;
+    }
+    if ( !(unsigned __int8)sub_4024F0((int)Data) )
+      goto LABEL_6;
+LABEL_7:
+    memset(String1, 0, sizeof(String1));
+    sub_404000(HKEY_LOCAL_MACHINE, "SOFTWARE\\ISA", (LPCSTR)&stru_42A458, (LPBYTE)String1, 260);
+    if ( String1[0] )
+    {
+      if ( (unsigned __int8)sub_402600((int)String1) )
+      {
+        v5 = dword_437284++;
+        if ( v5 == 10 )
+        {
+          dword_437284 = 0;
+          sub_405D30(
+            1,
+            "IsaSvcProtectServer.cpp",
+            (int)"ProtectWorkThread",
+            432,
+            (int)"------QueryAssignServiceStatus:[%s] ServiceStatus:[%d]------",
+            (int)String1);
+          sub_406300(
+            1,
+            "IsaSvcProtectServer.cpp",
+            "ProtectWorkThread",
+            432,
+            "------QueryAssignServiceStatus:[%s] ServiceStatus:[%d]------",
+            String1,
+            1);
+        }
+        sub_405D30(
+          3,
+          "IsaSvcProtectServer.cpp",
+          (int)"ProtectWorkThread",
+          437,
+          (int)"------Repair and Start AsmServiceName:[%s] Enter------",
+          (int)String1);
+        sub_406300(
+          3,
+          "IsaSvcProtectServer.cpp",
+          "ProtectWorkThread",
+          437,
+          "------Repair and Start AsmServiceName:[%s] Enter------",
+          String1);
+        if ( !_stricmp(String1, "IsaSvc_Exe") )
+          sub_401C30((char)String1);
+        else
+          sub_402BE0(String1);
+        sub_402290(String1);
+      }
+      else
+      {
+        GetLastError();
+        sub_405D30(
+          1,
+          "IsaSvcProtectServer.cpp",
+          (int)"ProtectWorkThread",
+          425,
+          (int)"------QueryAssignServiceStatus:[%s] failed, error:[%d]------",
+          (int)String1);
+        v4 = GetLastError();
+        sub_406300(
+          1,
+          "IsaSvcProtectServer.cpp",
+          "ProtectWorkThread",
+          425,
+          "------QueryAssignServiceStatus:[%s] failed, error:[%d]------",
+          String1,
+          v4);
+      }
+    }
+    else
+    {
+      v2 = GetLastError();
+      sub_405D30(
+        1,
+        "IsaSvcProtectServer.cpp",
+        (int)"ProtectWorkThread",
+        418,
+        (int)"------cutil_reg_ReadValueString IsaSvc name failed, error:[%d]------",
+        v2);
+      v3 = GetLastError();
+      sub_406300(
+        1,
+        "IsaSvcProtectServer.cpp",
+        "ProtectWorkThread",
+        418,
+        "------cutil_reg_ReadValueString IsaSvc name failed, error:[%d]------",
+        v3);
+    }
+  }
+  while ( dword_437260 );
+  sub_405D30(
+    3,
+    "IsaSvcProtectServer.cpp",
+    (int)"ProtectWorkThread",
+    452,
+    (int)"------IsaSvcProtectServer ProtectWorkThread Leave------",
+    v8);
+  return sub_406300(
+           3,
+           "IsaSvcProtectServer.cpp",
+           "ProtectWorkThread",
+           452,
+           "------IsaSvcProtectServer ProtectWorkThread Leave------");
+}
+

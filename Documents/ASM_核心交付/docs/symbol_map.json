@@ -1,0 +1,879 @@
+{
+ "IsaDriver.dll": {
+  "SetDriverPolicy": {
+   "file": "IsaDriver.c",
+   "lines": [
+    256
+   ],
+   "score": 11152,
+   "addr": "0x10006bf0",
+   "ida_name": "SetDriverPolicy",
+   "refsite": "0x10006c5b",
+   "fmt": "[IsaDriver] SetDriverPolicy [%s] Type:[%s] is %s"
+  },
+  "UnNeedDriver": {
+   "file": "IsaDriver.c",
+   "lines": [
+    137
+   ],
+   "score": 10091,
+   "addr": "0x10006590",
+   "ida_name": "UnNeedDriver",
+   "refsite": "0x100065b0",
+   "fmt": "[IsaDriver] UnNeedDriver [%s] Policy:[%s]"
+  }
+ },
+ "IsaManage.dll": {
+  "UpgradeSettings": {
+   "file": "AgentStart.c",
+   "lines": [
+    2401,
+    2440,
+    2472,
+    2489
+   ],
+   "score": 359,
+   "addr": "0x1000bd20",
+   "ida_name": "sub_1000BD20",
+   "refsite": "0x1000be27",
+   "fmt": "IsiGetServerIPv4In_UnDoDNS ServerIPv4In:[%s]"
+  },
+  "InitMsRunTimeDllsProc": {
+   "file": "IsaFuncLoad.c",
+   "lines": [
+    1070,
+    1078
+   ],
+   "score": 1,
+   "addr": "0x10026a50",
+   "ida_name": "StartAddress",
+   "refsite": "0x10026e00",
+   "fmt": "解压MSRuntime.zip%s, nRet=%d, GetLastErr=%d"
+  },
+  "SetTrackSignal": {
+   "file": "TrackSignal.c",
+   "lines": [
+    121,
+    132
+   ],
+   "score": 3732,
+   "addr": "0x1002c070",
+   "ida_name": "sub_1002C070",
+   "refsite": "0x1002c2e4",
+   "fmt": "SetTrackSignal: [%s], bRet[%d]"
+  },
+  "StartIsaHelpWarden": {
+   "file": "AgentStart.c",
+   "lines": [
+    1599,
+    1623
+   ],
+   "score": 360,
+   "addr": "0x10009d90",
+   "ida_name": "sub_10009D90",
+   "refsite": "0x10009eca",
+   "fmt": "[AgentStart] %s IsaHelp.exe Warden successful"
+  },
+  "IsiUpdateEx": {
+   "file": "If_Update.c",
+   "lines": [
+    713,
+    760,
+    793,
+    843
+   ],
+   "score": 973,
+   "addr": "0x10022cc0",
+   "ida_name": "IsiUpdateEx",
+   "refsite": "0x100235ad",
+   "fmt": "[IsiUpdate] 加载配置文件失败: [%s]"
+  },
+  "InitLangue": {
+   "file": "If_Langue.c",
+   "lines": [
+    30,
+    38
+   ],
+   "score": 1001,
+   "addr": "0x10017120",
+   "ida_name": "sub_10017120",
+   "refsite": "0x10017163",
+   "fmt": "Use User Selected Langue: %s"
+  },
+  "CallOneModuleFunc": {
+   "file": "If_WebCall.c",
+   "lines": [
+    149,
+    200,
+    208
+   ],
+   "score": 438,
+   "addr": "0x10023a60",
+   "ida_name": "sub_10023A60",
+   "refsite": "0x10023db8",
+   "fmt": "模块加载失败: %s, %d"
+  },
+  "IsiAddIsfRecv": {
+   "file": "IsaFuncLoad.c",
+   "lines": [
+    689
+   ],
+   "score": 318,
+   "addr": "0x100265a0",
+   "ida_name": "IsiAddIsfRecv",
+   "refsite": "0x1002661f",
+   "fmt": "[IsaFuncLoad] Add TradeCode Recv: [%s] [%x]"
+  },
+  "StartAssWebServer": {
+   "file": "IsaNetwork.c",
+   "lines": [
+    166,
+    186
+   ],
+   "score": 720,
+   "addr": "0x100275c0",
+   "ida_name": "sub_100275C0",
+   "refsite": "0x100275f7",
+   "fmt": "[Network] Start Web Accept Port:[%s:%d]"
+  },
+  "IsiAddTrayMenuEx": {
+   "file": "If_Tray.c",
+   "lines": [
+    815
+   ],
+   "score": 11,
+   "addr": "0x1001f5a0",
+   "ida_name": "IsiAddTrayMenuEx",
+   "refsite": "0x1001f6da",
+   "fmt": "添加菜单: [%s], %d"
+  },
+  "IsiSetTrayMenu_CallBack": {
+   "file": "If_Tray.c",
+   "lines": [
+    1092
+   ],
+   "score": 376,
+   "addr": "0x100200e0",
+   "ida_name": "IsiSetTrayMenu_CallBack",
+   "refsite": "0x100201b6",
+   "fmt": "设置托盘菜单: [%s]  点击回调函数:[%x], %d"
+  },
+  "LoadAllFuncProc": {
+   "file": "IsaFuncLoad.c",
+   "lines": [
+    91,
+    129,
+    149,
+    199,
+    215,
+    219
+   ],
+   "score": 11851,
+   "addr": "0x100255c0",
+   "ida_name": "sub_100255C0",
+   "refsite": "0x100259c0",
+   "fmt": "Module %d Boot %d"
+  },
+  "LoadFuncModule": {
+   "file": "IsaFuncLoad.c",
+   "lines": [
+    530,
+    541
+   ],
+   "score": 18237,
+   "addr": "0x100261a0",
+   "ida_name": "sub_100261A0",
+   "refsite": "0x10026395",
+   "fmt": "[IsaFuncLoad] %s Load Func: [%s] [%s]"
+  },
+  "StartAssWebSocketServer": {
+   "file": "IsaNetwork.c",
+   "lines": [
+    213,
+    234
+   ],
+   "score": 360,
+   "addr": "0x100277e0",
+   "ida_name": "sub_100277E0",
+   "refsite": "0x10027945",
+   "fmt": "[Network] Listen WebSocket Port:[%s:%d] successful"
+  },
+  "IsiAddPolicy": {
+   "file": "If_PolicyMgr.c",
+   "lines": [
+    284
+   ],
+   "score": 13783,
+   "addr": "0x10018600",
+   "ida_name": "IsiAddPolicy",
+   "refsite": "0x1001860c",
+   "fmt": "[PolicyMgr] Add Policy:[%s] into PolicyManager"
+  },
+  "GetAndUpdatePolicyItem": {
+   "file": "If_PolicyMgr.c",
+   "lines": [
+    1363,
+    1431,
+    1441,
+    1457
+   ],
+   "score": 18,
+   "addr": "0x1001a080",
+   "ida_name": "sub_1001A080",
+   "refsite": "0x1001a359",
+   "fmt": "[PolicyMgr] IsiReadDb(%s) is NULL"
+  },
+  "GetPolicyItem": {
+   "file": "If_PolicyMgr.c",
+   "lines": [
+    1055,
+    1078
+   ],
+   "score": 49,
+   "addr": "0x10019660",
+   "ida_name": "sub_10019660",
+   "refsite": "0x10019693",
+   "fmt": "[PolicyMgr] Start to GetPolicyItem, Name:[%s], ID:[%d], Time:[%s]..."
+  },
+  "StartSvrConnect": {
+   "file": "IsaNetwork.c",
+   "lines": [
+    447
+   ],
+   "score": 1371,
+   "addr": "0x10017e70",
+   "ida_name": "IsiNotifyReconnectToSvr",
+   "refsite": "0x100180d3",
+   "fmt": "[Network] Get Server Default Connect Address: [%s:%u] or [%s]:%u UseEx:[%d]"
+  },
+  "ConnectSvrAndRedirEx": {
+   "file": "IsaNetwork.c",
+   "lines": [
+    595,
+    600
+   ],
+   "score": 405,
+   "addr": "0x10017e70",
+   "ida_name": "L_StartSvrConnect",
+   "refsite": "0x100182a1",
+   "fmt": "[Network] Connect to Svr:[%s]:%u successful"
+  },
+  "AgentUpdateThread": {
+   "file": "AgentStart.c",
+   "lines": [
+    402,
+    441,
+    481,
+    484
+   ],
+   "score": 357,
+   "addr": "0x10007040",
+   "ida_name": "sub_10007040",
+   "refsite": "0x100073df",
+   "fmt": "-----bIsaSvcProtectServerUpdated:[%d]------"
+  },
+  "DelTrackSignal": {
+   "file": "TrackSignal.c",
+   "lines": [
+    175,
+    184
+   ],
+   "score": 104,
+   "addr": "0x1002c340",
+   "ida_name": "sub_1002C340",
+   "refsite": "0x1002c45e",
+   "fmt": "DelTrackSignal: [%s] bRet[%d]"
+  },
+  "DetectDASCIpByHttpEx": {
+   "file": "If_DASC_Detect.cpp",
+   "lines": [
+    226,
+    230
+   ],
+   "score": 13,
+   "addr": "0x1000fca0",
+   "ida_name": "sub_1000FCA0",
+   "refsite": "0x1000feaf",
+   "fmt": "recv Error:%d"
+  },
+  "IsiSendEx": {
+   "file": "If_Packet.c",
+   "lines": [
+    68,
+    79,
+    87
+   ],
+   "score": 4982,
+   "addr": "0x100175c0",
+   "ida_name": "IsiSendEx",
+   "refsite": "0x100175e5",
+   "fmt": "[IsiSend] Send Packet TradeCode:[%s] error, it's Offline now, can't send online data!"
+  },
+  "IsiSetTrayMessage_CallBack": {
+   "file": "If_Tray.c",
+   "lines": [
+    2188
+   ],
+   "score": 187,
+   "addr": "0x10021d40",
+   "ida_name": "IsiSetTrayMessage_CallBack",
+   "refsite": "0x10021df8",
+   "fmt": "设置托盘消息回调: %x %x, %d"
+  },
+  "IsiSetTrayMenu_EventName": {
+   "file": "If_Tray.c",
+   "lines": [
+    970
+   ],
+   "score": 7036,
+   "addr": "0x1001fb70",
+   "ida_name": "IsiSetTrayMenu_EventName",
+   "refsite": "0x1001fc77",
+   "fmt": "设置菜单事件: [%s]->[%s], %d"
+  },
+  "InstallProtectServer": {
+   "file": "ProtectWork.c",
+   "lines": [
+    73,
+    77,
+    98
+   ],
+   "score": 1,
+   "addr": "0x1002b6c0",
+   "ida_name": "sub_1002B6C0",
+   "refsite": "0x1002b8c3",
+   "fmt": "------QueryAssignServiceStatus:[%s] failed, error:[%d]------"
+  },
+  "StartAssignService": {
+   "file": "ProtectWork.c",
+   "lines": [
+    170
+   ],
+   "score": 1,
+   "addr": "0x1002bb80",
+   "ida_name": "sub_1002BB80",
+   "refsite": "0x1002bd36",
+   "fmt": "------StartService:[%s] success------"
+  },
+  "lock_RefreshPolicyItemOption": {
+   "file": "If_PolicyMgr.c",
+   "lines": [
+    756
+   ],
+   "score": 10337,
+   "addr": "0x10018ec0",
+   "ida_name": "sub_10018EC0",
+   "refsite": "0x10018ef7",
+   "fmt": "[PolicyMgr] Start to Refresh Policy[%s_%s] Option..."
+  },
+  "ProcTaskDispatch": {
+   "file": "If_TaskMgr.cpp",
+   "lines": [
+    1510
+   ],
+   "score": 1523,
+   "addr": "0x1001da90",
+   "ida_name": "__IsNonwritableInCurrentImage",
+   "refsite": "0x1001daca",
+   "fmt": "[TaskMgr] Start to run task of type: %s"
+  },
+  "TimeUpdateThread": {
+   "file": "If_PolicyMgr.c",
+   "lines": [
+    552
+   ],
+   "score": 20405,
+   "addr": "0x10018a50",
+   "ida_name": "sub_10018A50",
+   "refsite": "0x10018ad8",
+   "fmt": "[PolicyMgr] Notify Policy:[%s] is Changed"
+  },
+  "To_GetWebProtocolConfig": {
+   "file": "AgentStart.c",
+   "lines": [
+    2170,
+    2227,
+    2363
+   ],
+   "score": 624,
+   "addr": "0x1000ac20",
+   "ida_name": "sub_1000AC20",
+   "refsite": "0x1000ae2d",
+   "fmt": "ServerIP Old IPv4In:[%s] IPv4Ex:[%s] IPv6In:[%s] IPv6Ex:[%s], New IPv4In:[%s] IPv4Ex:[%s] IPv6In:[%s] IPv6Ex:[%s] ReConnectToSvr:[%d] IsOnline:[%d]"
+  },
+  "IsiDelTrayMenu": {
+   "file": "If_Tray.c",
+   "lines": [
+    885
+   ],
+   "score": 9,
+   "addr": "0x1001f8c0",
+   "ida_name": "IsiDelTrayMenu",
+   "refsite": "0x1001f9b0",
+   "fmt": "删除菜单: [%s],%d"
+  },
+  "IsiSetTrayMenu_Icon": {
+   "file": "If_Tray.c",
+   "lines": [
+    1195
+   ],
+   "score": 131,
+   "addr": "0x10020420",
+   "ida_name": "IsiSetTrayMenu_Icon",
+   "refsite": "0x10020534",
+   "fmt": "设置托盘菜单: [%s]  图标路径:[%s], %d"
+  },
+  "RunFuncRemoveOfName": {
+   "file": "IsaFuncLoad.c",
+   "lines": [
+    862,
+    873
+   ],
+   "score": 13,
+   "addr": "0x100261a0",
+   "ida_name": "L_LoadFuncModule",
+   "refsite": "0x10026395",
+   "fmt": "[IsaFuncLoad] %s Load Func: [%s] [%s]"
+  },
+  "IsiPutFileEx": {
+   "file": "If_FileTransfer.c",
+   "lines": [
+    2057,
+    2128,
+    2239,
+    2250
+   ],
+   "score": 15,
+   "addr": "0x10022cc0",
+   "ida_name": "L_IsiUpdateEx",
+   "refsite": "0x1002310b",
+   "fmt": "%sdownload/%s"
+  },
+  "CheckGrayUpdateTaskIsChanged": {
+   "file": "If_PolicyMgr.c",
+   "lines": [
+    1680,
+    1698
+   ],
+   "score": 1,
+   "addr": "0x1001ab90",
+   "ida_name": "sub_1001AB90",
+   "refsite": "0x1001abf9",
+   "fmt": "IsiReadDb _PolicyList failed, error:[%d]"
+  },
+  "TalkToReply": {
+   "file": "IsaNetwork.c",
+   "lines": [
+    959
+   ],
+   "score": 48,
+   "addr": "0x10028d10",
+   "ida_name": "sub_10028D10",
+   "refsite": "0x10028d66",
+   "fmt": "[Network] Cannot find Serial:[%d] in Recv Queue"
+  },
+  "SendOfflineThread": {
+   "file": "IsaNetwork.c",
+   "lines": [
+    1777,
+    1803,
+    1836
+   ],
+   "score": 38,
+   "addr": "0x1002a2d0",
+   "ida_name": "sub_1002A2D0",
+   "refsite": "0x1002a5c9",
+   "fmt": "[Network] Send offline %d [%s] data sucess"
+  },
+  "IsiGetLangue": {
+   "file": "If_Langue.c",
+   "lines": [
+    117
+   ],
+   "score": 2159,
+   "addr": "0x100174b0",
+   "ida_name": "IsiGetLangue",
+   "refsite": "0x10017552",
+   "fmt": "Current Langue : %s"
+  },
+  "IsiSetLangue": {
+   "file": "If_Langue.c",
+   "lines": [
+    88
+   ],
+   "score": 391,
+   "addr": "0x10017240",
+   "ida_name": "IsiSetLangue",
+   "refsite": "0x10017457",
+   "fmt": "Langue Have Not Changed: %s"
+  },
+  "IsiSetHideMenuItem": {
+   "file": "If_Tray.c",
+   "lines": [
+    2091
+   ],
+   "score": 1,
+   "addr": "0x10021b60",
+   "ida_name": "IsiSetHideMenuItem",
+   "refsite": "0x10021c78",
+   "fmt": "隐藏菜单列表: %s, %d"
+  },
+  "SvrReqstAgtThread": {
+   "file": "IsaNetwork.c",
+   "lines": [
+    1348
+   ],
+   "score": 96,
+   "addr": "0x10029a50",
+   "ida_name": "sub_10029A50",
+   "refsite": "0x10029a9b",
+   "fmt": "Get %s Packet, TradeCode: %s Serial: %u"
+  },
+  "IsiGetSvrConnInfo": {
+   "file": "If_Packet.c",
+   "lines": [
+    281
+   ],
+   "score": 3885,
+   "addr": "0x10017a10",
+   "ida_name": "IsiGetSvrConnInfo",
+   "refsite": "0x10017b5c",
+   "fmt": "[IsiIsOnline] Get Svr Connect Info Local:[%s:%u] Server:[%s:%u]"
+  },
+  "IsiReadDb_s": {
+   "file": "If_Database.c",
+   "lines": [
+    490,
+    576
+   ],
+   "score": 1,
+   "addr": "0x10011b60",
+   "ida_name": "IsiReadDb_s",
+   "refsite": "0x1001212a",
+   "fmt": "打开文件失败: %s, Try Count:[%d], err=%d"
+  },
+  "SendIsaCtrlCmd": {
+   "file": "If_AgentCtrl.cpp",
+   "lines": [
+    38,
+    67
+   ],
+   "score": 19,
+   "addr": "0x1000c750",
+   "ida_name": "sub_1000C750",
+   "refsite": "0x1000c769",
+   "fmt": "[AgentCtrl] IsaCtrlCmd: %s"
+  },
+  "WaitForReply": {
+   "file": "IsaNetwork.c",
+   "lines": [
+    897
+   ],
+   "score": 41,
+   "addr": "0x10028ba0",
+   "ida_name": "sub_10028BA0",
+   "refsite": "0x10028ccd",
+   "fmt": "TransferToPipe Serial:[%d], wait for reply error..."
+  },
+  "IsAssignServiceInstalled": {
+   "file": "ProtectWork.c",
+   "lines": [
+    201
+   ],
+   "score": 1,
+   "addr": "0x1002b6c0",
+   "ida_name": "L_InstallProtectServer",
+   "refsite": "0x1002b78b",
+   "fmt": "------OpenSCManager failed, error:[%d]------"
+  },
+  "IsiDeleteDb": {
+   "file": "If_Database.c",
+   "lines": [
+    955
+   ],
+   "score": 5,
+   "addr": "0x100127d0",
+   "ida_name": "IsiDeleteDb",
+   "refsite": "0x10012a7d",
+   "fmt": "删除文件失败: %s"
+  }
+ },
+ "IsaSvcProtectServer.exe": {
+  "ProtectWorkThread": {
+   "file": "IsaSvcProtectServer.cpp",
+   "lines": [
+    372,
+    432
+   ],
+   "score": 4479,
+   "addr": "0x401ef0",
+   "ida_name": "sub_401EF0",
+   "refsite": "0x402176",
+   "fmt": "------QueryAssignServiceStatus:[%s] ServiceStatus:[%d]------"
+  },
+  "IsAssignServiceInstalled": {
+   "file": "IsaSvcProtectServer.cpp",
+   "lines": [
+    553
+   ],
+   "score": 51154,
+   "addr": "0x402290",
+   "ida_name": "sub_402290",
+   "refsite": "0x40233c",
+   "fmt": "------OpenService:[%s] failed, error:[%d]------"
+  }
+ },
+ "ZtpModuleFunc.dll": {
+  "StartWorkThread": {
+   "file": "dllmain.cpp",
+   "lines": [
+    562,
+    570,
+    578,
+    588,
+    610,
+    617
+   ],
+   "score": 283,
+   "addr": "0x10060cb0",
+   "ida_name": "sub_10060CB0",
+   "famhit": 2,
+   "fam": 1,
+   "fmt": "启动进程%s去除残留信息成功",
+   "evidence": "启动进程%s去除残留信息成功"
+  },
+  "CNetUtil::CheckIfIsZtpUser": {
+   "file": "CNetUtil.cpp",
+   "lines": [
+    233,
+    239
+   ],
+   "score": 1,
+   "addr": "0x1000dca0",
+   "ida_name": "sub_1000DCA0",
+   "famhit": 2,
+   "fam": 1,
+   "fmt": "CheckIfIsZtpUser-Response:%s",
+   "evidence": "CheckIfIsZtpUser-Response:%s"
+  },
+  "CZtpVPNHelper::UpdateTun2Socks": {
+   "file": "CZtpVPNHelper.cpp",
+   "lines": [
+    507,
+    515,
+    520
+   ],
+   "score": 507,
+   "addr": "0x10056690",
+   "ida_name": "sub_10056690",
+   "famhit": 2,
+   "fam": 1,
+   "fmt": "TUN2Socks-本次更新结果:AllRet:%d; EXE:%d,%d; DLL:%d,%d",
+   "evidence": "TUN2Socks-本次更新结果:AllRet:%d; EXE:%d,%d; DLL:%d,%d"
+  },
+  "SetLoginRet": {
+   "file": "ZtpLoginRetFunc.cpp",
+   "lines": [
+    100,
+    206
+   ],
+   "score": 823,
+   "addr": "0x10063bb0",
+   "ida_name": "SetLoginRet",
+   "famhit": 2,
+   "fam": 1,
+   "fmt": "SetLoginRet-请求参数%s",
+   "evidence": "SetLoginRet-请求参数%s"
+  },
+  "DealAdapterAddrChangeEvent": {
+   "file": "dllmain.cpp",
+   "lines": [
+    348,
+    357,
+    366,
+    370,
+    375,
+    398
+   ],
+   "score": 52941,
+   "addr": "0x10060210",
+   "ida_name": "sub_10060210",
+   "famhit": 2,
+   "fam": 1,
+   "fmt": "NotifyAdapterChange-地址:%s最合适网卡-IF:%d, Name:%s, Type:%d, OperStatus:%d, IP:%s",
+   "evidence": "NotifyAdapterChange-地址:%s最合适网卡-IF:%d, Name:%s, Type:%d, OperStatus:%d, IP:%s"
+  },
+  "CZtpVPNHelper::InvokeIsaProxy": {
+   "file": "CZtpVPNHelper.cpp",
+   "lines": [
+    551
+   ],
+   "score": 885,
+   "addr": "0x10060cb0",
+   "ida_name": "L_StartWorkThread",
+   "famhit": 2,
+   "fam": 1,
+   "fmt": "启动进程%s去除残留信息成功",
+   "evidence": "启动进程%s去除残留信息成功"
+  },
+  "GetAdaptersAddr": {
+   "file": "dllmain.cpp",
+   "lines": [
+    325
+   ],
+   "score": 149526,
+   "addr": "0x1005fe00",
+   "ida_name": "sub_1005FE00",
+   "famhit": 2,
+   "fam": 1,
+   "fmt": "NotifyAdapterChange-获取到物理网卡:%s, IfIndex:%d, Type:%d IP:%s",
+   "evidence": "NotifyAdapterChange-获取到物理网卡:%s, IfIndex:%d, Type:%d IP:%s"
+  },
+  "PostSPAToServer": {
+   "file": "ZtpSPAFunc.cpp",
+   "lines": [
+    419,
+    431,
+    499,
+    576
+   ],
+   "score": 670,
+   "addr": "0x10067830",
+   "ida_name": "PostSPAToServer",
+   "famhit": 2,
+   "fam": 1,
+   "fmt": "PostSPA结果:0x%x, CurLinkable:%d",
+   "evidence": "PostSPA结果:0x%x, CurLinkable:%d"
+  },
+  "CNetUtil::ResolveDomainByQuery": {
+   "file": "CNetUtil.cpp",
+   "lines": [
+    359
+   ],
+   "score": 670,
+   "addr": "0x1000e450",
+   "ida_name": "sub_1000E450",
+   "famhit": 2,
+   "fam": 1,
+   "fmt": "找到域名:%s解析后的IP:%s",
+   "evidence": "找到域名:%s解析后的IP:%s"
+  },
+  "TestServerLinkable": {
+   "file": "ZtpSPAFunc.cpp",
+   "lines": [
+    35,
+    42,
+    46,
+    235
+   ],
+   "score": 674,
+   "addr": "0x10065790",
+   "ida_name": "sub_10065790",
+   "famhit": 2,
+   "fam": 1,
+   "fmt": "TestServerLinkable-解析外网域名%s IP为%s",
+   "evidence": "TestServerLinkable-解析外网域名%s IP为%s"
+  },
+  "CNetUtil::TestRemoteTCPPort": {
+   "file": "CNetUtil.cpp",
+   "lines": [
+    41
+   ],
+   "score": 664,
+   "addr": "0x10066780",
+   "ida_name": "sub_10066780",
+   "famhit": 2,
+   "fam": 1,
+   "fmt": "TestRemoteTCPPort-IP:%s, Port:%d, Result:%d, CostTime:%dms, MaxTime:%dms",
+   "evidence": "TestRemoteTCPPort-IP:%s, Port:%d, Result:%d, CostTime:%dms, MaxTime:%dms"
+  },
+  "CNetUtil::CheckEnvNetworkStatus": {
+   "file": "CNetUtil.cpp",
+   "lines": [
+    128
+   ],
+   "score": 177,
+   "addr": "0x1000dca0",
+   "ida_name": "L_CNetUtil_CheckIfIsZtpUser",
+   "refsite": "0x1000de7a",
+   "fmt": "HttpPost failed, error:[%d]"
+  },
+  "IsNoNeedToSwitch": {
+   "file": "dllmain.cpp",
+   "lines": [
+    42,
+    74
+   ],
+   "score": 671,
+   "addr": "0x1005ee10",
+   "ida_name": "sub_1005EE10",
+   "famhit": 2,
+   "fam": 1,
+   "fmt": "NotifyAdapterChange-bCurLinkable:%d, bLastLinkable:%d",
+   "evidence": "NotifyAdapterChange-bCurLinkable:%d, bLastLinkable:%d"
+  },
+  "CZtpPolicyHelper::StartDealingPolicy": {
+   "file": "CZtpPolicyHelper.cpp",
+   "lines": [
+    40,
+    51,
+    60
+   ],
+   "score": 22,
+   "addr": "0x1004d420",
+   "ida_name": "___std_stacktrace_to_string@16_1",
+   "famhit": 2,
+   "fam": 1,
+   "fmt": "WaitSafeCheck错误:%d",
+   "evidence": "WaitSafeCheck错误:%d"
+  },
+  "CZtpPolicyHelper::TimerToSPACallback": {
+   "file": "CZtpPolicyHelper.cpp",
+   "lines": [
+    674
+   ],
+   "score": 17244,
+   "addr": "0x10050500",
+   "ida_name": "sub_10050500",
+   "famhit": 2,
+   "fam": 1,
+   "fmt": "触发-TimerOrWaitFired:%d, NeedSPA:%d",
+   "evidence": "触发-TimerOrWaitFired:%d, NeedSPA:%d"
+  },
+  "CZtpPolicyHelper::PolicyDealingThread": {
+   "file": "CZtpPolicyHelper.cpp",
+   "lines": [
+    752,
+    758,
+    768,
+    782,
+    791
+   ],
+   "score": 10054,
+   "addr": "0x10050b80",
+   "ida_name": "sub_10050B80",
+   "famhit": 2,
+   "fam": 1,
+   "fmt": "本次安检获取策略%s失败, %dms后重新开始下一轮安检",
+   "evidence": "本次安检获取策略%s失败, %dms后重新开始下一轮安检"
+  },
+  "TestInExToChange": {
+   "file": "dllmain.cpp",
+   "lines": [
+    118,
+    124,
+    132,
+    137,
+    143,
+    291
+   ],
+   "score": 654,
+   "addr": "0x1005f0d0",
+   "ida_name": "sub_1005F0D0",
+   "famhit": 2,
+   "fam": 1,
+   "fmt": "NotifyAdapterChange-TestInExToChange Enter:%s",
+   "evidence": "NotifyAdapterChange-TestInExToChange Enter:%s"
+  }
+ }
+}

@@ -1,0 +1,1784 @@
+# Recv Svr Packet / GetAgentPolicyList   samples=1376
+
+--- 2025-08-12 14:44:12.499 [IsaManage.dll] type=SvrReplyAgt serial=39290 len=470
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-07-28 10:40:46</PolicyTime>
+	<SvrNowTime>2025-08-12 14:42:58</SvrNowTime>
+	<PolicyItems>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-08-08 18:27:20</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-08-12 14:44:12.686 [IsaManage.dll] type=SvrReplyAgt serial=43162 len=470
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-07-28 10:40:46</PolicyTime>
+	<SvrNowTime>2025-08-12 14:42:58</SvrNowTime>
+	<PolicyItems>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-08-08 18:27:20</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-08-12 14:46:33.108 [IsaManage.dll] type=SvrReplyAgt serial=260583 len=470
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-07-28 10:40:46</PolicyTime>
+	<SvrNowTime>2025-08-12 14:46:33</SvrNowTime>
+	<PolicyItems>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-08-08 18:27:20</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-08 20:35:08.214 [IsaManage.dll] type=SvrReplyAgt serial=32072 len=530
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-08 20:32:31</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-08 20:35:08.401 [IsaManage.dll] type=SvrReplyAgt serial=35061 len=530
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-08 20:32:31</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-09 07:47:42.454 [IsaManage.dll] type=SvrReplyAgt serial=27575 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-09 07:45:05</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-09 07:47:42.570 [IsaManage.dll] type=SvrReplyAgt serial=28579 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-09 07:45:05</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-09 08:47:42.750 [IsaManage.dll] type=SvrReplyAgt serial=3628735 len=533
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-09 08:45:05</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-09 09:47:42.946 [IsaManage.dll] type=SvrReplyAgt serial=7228907 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-09 09:45:05</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-09 09:56:35.290 [IsaManage.dll] type=SvrReplyAgt serial=28595 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-09 09:53:58</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-09 09:56:35.478 [IsaManage.dll] type=SvrReplyAgt serial=31175 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-09 09:53:58</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-09 10:56:35.671 [IsaManage.dll] type=SvrReplyAgt serial=3631378 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-09 10:53:58</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-09 11:56:35.842 [IsaManage.dll] type=SvrReplyAgt serial=7231581 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-09 11:53:58</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-09 13:55:50.902 [IsaManage.dll] type=SvrReplyAgt serial=27901 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-09 13:53:13</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-09 13:55:51.090 [IsaManage.dll] type=SvrReplyAgt serial=29940 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-09 13:53:13</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-09 14:55:51.252 [IsaManage.dll] type=SvrReplyAgt serial=3630159 len=531
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-09 14:53:13</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-10 07:46:26.141 [IsaManage.dll] type=SvrReplyAgt serial=27490 len=533
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-10 07:43:47</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-10 07:46:26.266 [IsaManage.dll] type=SvrReplyAgt serial=28815 len=533
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-10 07:43:47</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-10 08:46:26.462 [IsaManage.dll] type=SvrReplyAgt serial=3628986 len=533
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-10 08:43:47</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-10 09:46:26.611 [IsaManage.dll] type=SvrReplyAgt serial=7229158 len=531
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-10 09:43:48</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-10 10:46:26.820 [IsaManage.dll] type=SvrReplyAgt serial=10829315 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-10 10:43:48</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-10 11:46:27.025 [IsaManage.dll] type=SvrReplyAgt serial=14429518 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-10 11:43:48</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-10 13:55:12.763 [IsaManage.dll] type=SvrReplyAgt serial=27751 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-10 13:52:33</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-10 13:55:12.945 [IsaManage.dll] type=SvrReplyAgt serial=26276 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-10 13:52:34</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-10 14:55:13.132 [IsaManage.dll] type=SvrReplyAgt serial=3626494 len=531
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-10 14:52:34</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-10 15:55:13.327 [IsaManage.dll] type=SvrReplyAgt serial=7226666 len=531
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-10 15:52:34</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-10 16:55:13.545 [IsaManage.dll] type=SvrReplyAgt serial=10826869 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-10 16:52:34</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-10 17:55:13.752 [IsaManage.dll] type=SvrReplyAgt serial=14427088 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-10 17:52:35</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-11 07:49:12.861 [IsaManage.dll] type=SvrReplyAgt serial=28257 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-11 07:46:32</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-11 07:49:13.049 [IsaManage.dll] type=SvrReplyAgt serial=24053 len=533
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-11 07:46:33</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-11 08:49:13.265 [IsaManage.dll] type=SvrReplyAgt serial=3624272 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-11 08:46:33</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-11 09:49:13.431 [IsaManage.dll] type=SvrReplyAgt serial=7224491 len=533
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-11 09:46:33</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-11 09:54:45.532 [IsaManage.dll] type=SvrReplyAgt serial=28004 len=531
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-11 09:52:05</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-11 09:54:45.657 [IsaManage.dll] type=SvrReplyAgt serial=29637 len=531
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-11 09:52:05</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-11 10:17:20.878 [IsaManage.dll] type=SvrReplyAgt serial=29077 len=529
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-11 10:14:40</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-11 10:17:21.065 [IsaManage.dll] type=SvrReplyAgt serial=31545 len=530
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-11 10:14:41</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-11 11:17:21.246 [IsaManage.dll] type=SvrReplyAgt serial=3631748 len=530
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-11 11:14:41</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-11 14:48:32.370 [IsaManage.dll] type=SvrReplyAgt serial=29764 len=531
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-11 14:45:52</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-11 14:48:32.502 [IsaManage.dll] type=SvrReplyAgt serial=32257 len=531
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-11 14:45:52</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+
+--- 2025-12-11 15:48:32.691 [IsaManage.dll] type=SvrReplyAgt serial=3632413 len=531
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>厦门第一中学</RoleName>
+	<PolicyTime>2025-11-21 12:48:39</PolicyTime>
+	<SvrNowTime>2025-12-11 15:45:52</SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time>2025-08-26 15:50:31</Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 00:00:00</Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time>2025-11-24 14:02:27</Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</ASM>
+

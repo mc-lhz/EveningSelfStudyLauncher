@@ -1,0 +1,520 @@
+# Send Svr Packet / GetAgentPolicyList   samples=1333
+
+--- 2025-08-12 14:44:12.405 [IsaManage.dll] type=AgtReqstSvr serial=39290 len=246
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+</ASM>
+
+--- 2025-08-12 14:44:12.561 [IsaManage.dll] type=AgtReqstSvr serial=43162 len=246
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+</ASM>
+
+--- 2025-08-12 14:46:33.045 [IsaManage.dll] type=AgtReqstSvr serial=260583 len=286
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID>5986</UserID>
+	<Token>f4f9b8387658559a604732209a1c9d71</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-08 20:35:08.120 [IsaManage.dll] type=AgtReqstSvr serial=32072 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-08 20:35:08.277 [IsaManage.dll] type=AgtReqstSvr serial=35061 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-09 07:47:42.338 [IsaManage.dll] type=AgtReqstSvr serial=27575 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-09 07:47:42.507 [IsaManage.dll] type=AgtReqstSvr serial=28579 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-09 08:47:42.659 [IsaManage.dll] type=AgtReqstSvr serial=3628735 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-09 09:47:42.836 [IsaManage.dll] type=AgtReqstSvr serial=7228907 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-09 09:56:35.212 [IsaManage.dll] type=AgtReqstSvr serial=28595 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-09 09:56:35.353 [IsaManage.dll] type=AgtReqstSvr serial=31175 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-09 10:56:35.562 [IsaManage.dll] type=AgtReqstSvr serial=3631378 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-09 11:56:35.763 [IsaManage.dll] type=AgtReqstSvr serial=7231581 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-09 13:55:50.777 [IsaManage.dll] type=AgtReqstSvr serial=27901 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-09 13:55:50.964 [IsaManage.dll] type=AgtReqstSvr serial=29940 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-09 14:55:51.174 [IsaManage.dll] type=AgtReqstSvr serial=3630159 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-10 07:46:26.079 [IsaManage.dll] type=AgtReqstSvr serial=27490 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-10 07:46:26.204 [IsaManage.dll] type=AgtReqstSvr serial=28815 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-10 08:46:26.369 [IsaManage.dll] type=AgtReqstSvr serial=3628986 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-10 09:46:26.549 [IsaManage.dll] type=AgtReqstSvr serial=7229158 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-10 10:46:26.695 [IsaManage.dll] type=AgtReqstSvr serial=10829315 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-10 11:46:26.899 [IsaManage.dll] type=AgtReqstSvr serial=14429518 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-10 13:55:12.662 [IsaManage.dll] type=AgtReqstSvr serial=27751 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-10 14:55:13.038 [IsaManage.dll] type=AgtReqstSvr serial=3626494 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-10 15:55:13.218 [IsaManage.dll] type=AgtReqstSvr serial=7226666 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-10 16:55:13.420 [IsaManage.dll] type=AgtReqstSvr serial=10826869 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-10 17:55:13.627 [IsaManage.dll] type=AgtReqstSvr serial=14427088 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-11 07:49:12.752 [IsaManage.dll] type=AgtReqstSvr serial=28257 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-11 07:49:12.924 [IsaManage.dll] type=AgtReqstSvr serial=24053 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-11 08:49:13.140 [IsaManage.dll] type=AgtReqstSvr serial=3624272 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-11 09:49:13.352 [IsaManage.dll] type=AgtReqstSvr serial=7224491 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-11 09:54:45.470 [IsaManage.dll] type=AgtReqstSvr serial=28004 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-11 09:54:45.595 [IsaManage.dll] type=AgtReqstSvr serial=29637 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-11 10:17:20.768 [IsaManage.dll] type=AgtReqstSvr serial=29077 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-11 10:17:20.940 [IsaManage.dll] type=AgtReqstSvr serial=31545 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-11 11:17:21.152 [IsaManage.dll] type=AgtReqstSvr serial=3631748 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-11 14:48:32.317 [IsaManage.dll] type=AgtReqstSvr serial=29764 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-11 14:48:32.439 [IsaManage.dll] type=AgtReqstSvr serial=32257 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-11 15:48:32.575 [IsaManage.dll] type=AgtReqstSvr serial=3632413 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
+--- 2025-12-11 16:48:32.776 [IsaManage.dll] type=AgtReqstSvr serial=7232601 len=256
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+

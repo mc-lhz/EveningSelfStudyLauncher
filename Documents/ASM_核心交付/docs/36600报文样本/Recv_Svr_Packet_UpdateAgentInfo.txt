@@ -1,0 +1,442 @@
+# Recv Svr Packet / UpdateAgentInfo   samples=698
+
+--- 2025-08-12 14:44:10.898 [IsaManage.dll] type=SvrReplyAgt serial=37680 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-08-12 14:44:23.749 [IsaManage.dll] type=SvrReplyAgt serial=57099 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-08-12 14:46:17.606 [IsaManage.dll] type=SvrReplyAgt serial=172755 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-08 20:35:06.229 [IsaManage.dll] type=SvrReplyAgt serial=30135 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-08 20:35:12.014 [IsaManage.dll] type=SvrReplyAgt serial=38442 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-09 07:47:42.091 [IsaManage.dll] type=SvrReplyAgt serial=27231 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-09 07:47:45.974 [IsaManage.dll] type=SvrReplyAgt serial=33810 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-09 09:56:34.165 [IsaManage.dll] type=SvrReplyAgt serial=27485 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-09 09:56:39.781 [IsaManage.dll] type=SvrReplyAgt serial=35115 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-09 13:55:50.277 [IsaManage.dll] type=SvrReplyAgt serial=27276 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-09 13:55:55.220 [IsaManage.dll] type=SvrReplyAgt serial=31934 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-10 07:46:25.829 [IsaManage.dll] type=SvrReplyAgt serial=26927 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-10 07:46:29.408 [IsaManage.dll] type=SvrReplyAgt serial=32384 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-10 13:55:12.108 [IsaManage.dll] type=SvrReplyAgt serial=27095 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-10 13:55:16.327 [IsaManage.dll] type=SvrReplyAgt serial=34087 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-11 07:49:12.424 [IsaManage.dll] type=SvrReplyAgt serial=27804 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-11 07:49:16.533 [IsaManage.dll] type=SvrReplyAgt serial=34518 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-11 09:54:45.032 [IsaManage.dll] type=SvrReplyAgt serial=27520 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-11 09:54:49.284 [IsaManage.dll] type=SvrReplyAgt serial=33824 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-11 10:17:20.128 [IsaManage.dll] type=SvrReplyAgt serial=28311 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-11 10:17:24.745 [IsaManage.dll] type=SvrReplyAgt serial=36348 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-11 14:48:31.838 [IsaManage.dll] type=SvrReplyAgt serial=29185 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-11 14:48:36.022 [IsaManage.dll] type=SvrReplyAgt serial=31996 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-12 07:47:48.856 [IsaManage.dll] type=SvrReplyAgt serial=28349 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-12 07:47:52.654 [IsaManage.dll] type=SvrReplyAgt serial=34562 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-12 15:22:51.669 [IsaManage.dll] type=SvrReplyAgt serial=30058 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-12 15:22:56.030 [IsaManage.dll] type=SvrReplyAgt serial=37241 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-12 16:33:29.603 [IsaManage.dll] type=SvrReplyAgt serial=28147 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-12 16:33:33.584 [IsaManage.dll] type=SvrReplyAgt serial=34164 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-15 07:47:01.699 [IsaManage.dll] type=SvrReplyAgt serial=29034 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-15 07:47:05.389 [IsaManage.dll] type=SvrReplyAgt serial=32737 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-15 11:07:30.130 [IsaManage.dll] type=SvrReplyAgt serial=28695 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-15 11:07:34.244 [IsaManage.dll] type=SvrReplyAgt serial=34544 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-15 15:42:46.928 [IsaManage.dll] type=SvrReplyAgt serial=29316 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-15 15:42:51.240 [IsaManage.dll] type=SvrReplyAgt serial=35280 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-15 22:04:24.689 [IsaManage.dll] type=SvrReplyAgt serial=30014 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-15 22:04:29.813 [IsaManage.dll] type=SvrReplyAgt serial=36918 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-16 07:29:44.028 [IsaManage.dll] type=SvrReplyAgt serial=29149 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-16 07:29:47.904 [IsaManage.dll] type=SvrReplyAgt serial=29159 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+
+--- 2025-12-16 13:54:42.005 [IsaManage.dll] type=SvrReplyAgt serial=29306 len=202
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<Registered>1</Registered>
+	<Result>0</Result>
+</ASM>
+

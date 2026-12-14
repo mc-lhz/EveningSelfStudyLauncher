@@ -1,0 +1,482 @@
+# Recv Svr Packet / GetDeviceStateOfNet   samples=460
+
+--- 2025-12-09 07:50:08.169 [IsaManage.dll] type=SvrReplyAgt serial=176965 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-09 07:47:30</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-09 09:59:00.862 [IsaManage.dll] type=SvrReplyAgt serial=176933 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-09 09:56:23</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-09 13:58:13.902 [IsaManage.dll] type=SvrReplyAgt serial=174192 len=255
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-09 13:55:36</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-09 13:58:25.687 [IsaManage.dll] type=SvrReplyAgt serial=185989 len=255
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-09 13:55:48</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-10 07:49:38.698 [IsaManage.dll] type=SvrReplyAgt serial=223456 len=253
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-10 07:47:00</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-10 10:45:16.899 [IsaManage.dll] type=SvrReplyAgt serial=10761628 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-10 10:42:38</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-10 13:57:36.823 [IsaManage.dll] type=SvrReplyAgt serial=175369 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-10 13:54:57</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-10 16:33:01.019 [IsaManage.dll] type=SvrReplyAgt serial=9439060 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-10 16:30:22</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-11 07:51:38.920 [IsaManage.dll] type=SvrReplyAgt serial=177747 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-11 07:48:58</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-11 09:56:25.029 [IsaManage.dll] type=SvrReplyAgt serial=130301 len=255
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-11 09:53:44</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-11 09:56:36.707 [IsaManage.dll] type=SvrReplyAgt serial=142020 len=255
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-11 09:53:56</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-11 10:18:25.008 [IsaManage.dll] type=SvrReplyAgt serial=96570 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-11 10:15:45</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-11 10:18:36.681 [IsaManage.dll] type=SvrReplyAgt serial=108242 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-11 10:15:56</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-11 14:50:55.859 [IsaManage.dll] type=SvrReplyAgt serial=175997 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-11 14:48:15</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-12 07:50:13.500 [IsaManage.dll] type=SvrReplyAgt serial=176182 len=255
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-12 07:47:32</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-12 15:25:14.680 [IsaManage.dll] type=SvrReplyAgt serial=176329 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-12 15:22:32</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-12 16:35:11.737 [IsaManage.dll] type=SvrReplyAgt serial=133088 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-12 16:32:30</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-12 16:35:23.406 [IsaManage.dll] type=SvrReplyAgt serial=144744 len=255
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-12 16:32:41</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-15 07:47:39.643 [IsaManage.dll] type=SvrReplyAgt serial=69927 len=255
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-15 07:44:53</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-15 07:48:36.006 [IsaManage.dll] type=SvrReplyAgt serial=126333 len=253
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-15 07:45:50</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-15 11:09:09.376 [IsaManage.dll] type=SvrReplyAgt serial=130621 len=255
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-15 11:06:23</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-15 11:09:21.222 [IsaManage.dll] type=SvrReplyAgt serial=142480 len=255
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-15 11:06:35</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-15 15:45:10.759 [IsaManage.dll] type=SvrReplyAgt serial=176103 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-15 15:42:24</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-15 22:05:26.825 [IsaManage.dll] type=SvrReplyAgt serial=95042 len=253
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-15 22:02:40</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>NormalAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-16 07:34:59.383 [IsaManage.dll] type=SvrReplyAgt serial=347697 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-16 07:32:12</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-16 13:56:19.118 [IsaManage.dll] type=SvrReplyAgt serial=129750 len=255
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-16 13:53:31</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-16 13:56:31.014 [IsaManage.dll] type=SvrReplyAgt serial=141625 len=255
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-16 13:53:43</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-17 07:45:49.608 [IsaManage.dll] type=SvrReplyAgt serial=133859 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-17 07:43:00</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-17 07:46:01.281 [IsaManage.dll] type=SvrReplyAgt serial=145499 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-17 07:43:12</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-17 10:12:32.030 [IsaManage.dll] type=SvrReplyAgt serial=175341 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-17 10:09:43</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-18 07:50:50.179 [IsaManage.dll] type=SvrReplyAgt serial=95965 len=253
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-18 07:48:00</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>NormalAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-18 07:51:52.352 [IsaManage.dll] type=SvrReplyAgt serial=158168 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-18 07:49:02</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-18 11:06:07.751 [IsaManage.dll] type=SvrReplyAgt serial=177051 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-18 11:03:17</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-18 14:53:48.807 [IsaManage.dll] type=SvrReplyAgt serial=133522 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-18 14:50:58</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-18 14:54:00.494 [IsaManage.dll] type=SvrReplyAgt serial=145162 len=253
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-18 14:51:09</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-19 07:46:42.743 [IsaManage.dll] type=SvrReplyAgt serial=130988 len=255
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-19 07:43:51</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-19 07:46:54.470 [IsaManage.dll] type=SvrReplyAgt serial=142707 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-19 07:44:02</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-19 11:05:17.928 [IsaManage.dll] type=SvrReplyAgt serial=94295 len=253
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-19 11:02:26</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>NormalAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-19 11:06:50.090 [IsaManage.dll] type=SvrReplyAgt serial=186436 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-19 11:03:58</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+
+--- 2025-12-19 15:46:20.498 [IsaManage.dll] type=SvrReplyAgt serial=176822 len=255
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<ASM>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime>2025-12-19 15:43:28</ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</ASM>
+

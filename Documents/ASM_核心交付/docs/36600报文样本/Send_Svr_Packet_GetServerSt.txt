@@ -1,0 +1,12 @@
+# Send Svr Packet / GetServerSt   samples=1
+
+--- 2026-10-27 20:34:53.062 [IsaManage.dll] type=None serial=None len=None
+TRA 2026-10-27 20:34:53.062 5288(9668) [IsaHelp.exe] HardInfo.cpp(GetHardInfoByName:358) ------GetHardInfoByName Leave------Code>GetServerState</TradeCode>
+	<ServerID>8ec5d6b7-7082-11f0-98c6-08357117bdfe</ServerID>
+	<UserID></UserID>
+	<Token></Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</ASM>
+
